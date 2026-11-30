@@ -54,7 +54,12 @@
       "hook": "Deine Hausbank ist nicht immer die beste.",
       "lead": "Bulle",
       "core": "Banken sind bei unterschiedlichen Zinsbindungen (10/15/20 J.) und Beleihungen (90/100 %) unterschiedlich stark – vergleichen.",
-      "status": "open"
+      "status": "scheduled",
+      "video": "videos/e079-5.mp4",
+      "posted_for": "2026-12-01 08:00",
+      "slot": "morgens",
+      "draft": true,
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8265727&openWithPostUuid=-4542809885981129938"
     },
     {
       "id": "e079-6",
