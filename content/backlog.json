@@ -41,7 +41,12 @@
       "hook": "Diese Wohnung ist schon vermietet – perfekt?",
       "lead": "Bagger",
       "core": "Warnzeichen bei Vertriebsimmobilien: überhöhte Miete, 'eingekaufte' Mieter. Gutachter vor dem Kauf.",
-      "status": "open"
+      "status": "scheduled",
+      "video": "videos/e079-4.mp4",
+      "posted_for": "2026-11-30 18:00",
+      "slot": "abends",
+      "draft": true,
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8265727&openWithPostUuid=3648551870402678139"
     },
     {
       "id": "e079-5",
