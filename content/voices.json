@@ -1,0 +1,6 @@
+{
+  "Bulle": {"voice_id": "UWIS1FSyElVr3TaO2JYD", "name": "Viktor", "tag_line": "vo_static/tag_bulle.mp3"},
+  "Bagger": {"voice_id": "Cx9eG8CNCDtCPeLiemtm", "name": "Holger", "tag_line": "vo_static/tag_bagger.mp3"},
+  "model_id": "eleven_v4",
+  "speed_atempo": 1.12
+}

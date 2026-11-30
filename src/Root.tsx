@@ -1,0 +1,35 @@
+import React from 'react';
+import {Composition} from 'remotion';
+import {Cashflow, defaultCashflowProps, cashflowDuration} from './Cashflow';
+import {Video1, v1Defaults, v1Duration} from './Video1';
+import {Short, shortDuration} from './Short';
+import {short1} from './Short1';
+import {short2} from './Short2';
+
+export const RemotionRoot: React.FC = () => (
+  <>
+  <Composition id="Short" component={Short as any} width={1080} height={1920} fps={30} durationInFrames={shortDuration(short1)} defaultProps={short1 as any} calculateMetadata={({props}) => ({durationInFrames: shortDuration(props as any)})} />
+  <Composition id="Short2" component={Short as any} width={1080} height={1920} fps={30} durationInFrames={shortDuration(short2)} defaultProps={short2 as any} />
+  <Composition id="Short1" component={Short as any} width={1080} height={1920} fps={30} durationInFrames={shortDuration(short1)} defaultProps={short1 as any} />
+  <Composition
+    id="Video1"
+    component={Video1 as any}
+    width={1080}
+    height={1920}
+    fps={30}
+    durationInFrames={v1Duration(v1Defaults)}
+    defaultProps={v1Defaults as any}
+    calculateMetadata={({props}) => ({durationInFrames: v1Duration(props as any)})}
+  />
+  <Composition
+    id="Cashflow"
+    component={Cashflow}
+    width={1080}
+    height={1920}
+    fps={30}
+    durationInFrames={cashflowDuration(defaultCashflowProps)}
+    defaultProps={defaultCashflowProps}
+    calculateMetadata={({props}) => ({durationInFrames: cashflowDuration(props as any)})}
+  />
+  </>
+);

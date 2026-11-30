@@ -1,0 +1,14 @@
+{
+  "episodes_done": [79],
+  "next_episode_hint": "Ältestes noch nicht verarbeitetes Folge im Feed https://immocation.podigee.io/feed/mp3 (Feed endet bei Nr. 79, 02.11.2020; danach aufsteigend).",
+  "ideas": [
+    {"id": "e079-1", "episode": 79, "hook": "Mehr Tilgung ist immer besser? Nicht, wenn du noch eine zweite Wohnung willst.", "lead": "Bulle", "core": "Bank rechnet nur ca. 75 % der Miete an; hohe Tilgung frisst Bonität. Lösung: niedrige Tilgung + Sondertilgungsrecht.", "status": "posted-manually", "video": "short1_tilgung_bonitaet.mp4"},
+    {"id": "e079-2", "episode": 79, "hook": "Die Bank hat mir 3,4 % angeboten – Sache geritzt!", "lead": "Bagger", "core": "Unverbindliches Angebot ist keine Zusage; nach Prüfung von Bonität/Objekt kann der Zins steigen.", "status": "done", "video": "short2_unverbindliches_angebot.mp4"},
+    {"id": "e079-3", "episode": 79, "hook": "Wie viel musst du verdienen für die erste Wohnung?", "lead": "Bulle", "core": "Viele Banken wollen ein Mindest-Netto sehen; laufende Kreditraten (z. B. Auto) werden abgezogen.", "status": "open"},
+    {"id": "e079-4", "episode": 79, "hook": "Diese Wohnung ist schon vermietet – perfekt?", "lead": "Bagger", "core": "Warnzeichen bei Vertriebsimmobilien: überhöhte Miete, 'eingekaufte' Mieter. Gutachter vor dem Kauf.", "status": "open"},
+    {"id": "e079-5", "episode": 79, "hook": "Deine Hausbank ist nicht immer die beste.", "lead": "Bulle", "core": "Banken sind bei unterschiedlichen Zinsbindungen (10/15/20 J.) und Beleihungen (90/100 %) unterschiedlich stark – vergleichen.", "status": "open"},
+    {"id": "e079-6", "episode": 79, "hook": "5 Finanzierungen, 1 Tabelle.", "lead": "Bulle", "core": "Varianten in einer Matrix vergleichen: Zins, Tilgung, Zinsbindung, Rate. Überleitung zur App.", "status": "open"},
+    {"id": "e079-7", "episode": 79, "hook": "Mieteinnahmen aufs Girokonto? Fehler.", "lead": "Bagger", "core": "Eigenes Konto für die Vermietung: Überblick, Rücklagen, einfachere Steuer.", "status": "open"},
+    {"id": "e079-8", "episode": 79, "hook": "Die perfekte Finanzierung gibt es nicht.", "lead": "Bulle", "core": "Die beste Finanzierung passt zum eigenen Ziel (z. B. schuldenfrei mit 50), nicht nur der niedrigste Zins.", "status": "open"}
+  ]
+}

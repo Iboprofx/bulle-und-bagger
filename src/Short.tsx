@@ -1,0 +1,168 @@
+import React from 'react';
+import {AbsoluteFill, Audio, Img, OffthreadVideo, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig, Easing} from 'remotion';
+import {Background, Cta, Fade, Voice, fr, Line} from './Cashflow';
+
+const FONT = '"Inter Display", "Inter", sans-serif';
+const C = {white: '#fff', muted: 'rgba(255,255,255,0.65)', orange: '#ff8a2a', green: '#34d399', red: '#ff6b6b', yellow: '#ffcc00', card: 'rgba(255,255,255,0.09)', bg1: '#0b1838'};
+
+export type Scene =
+  | {type: 'hook'; lines: Line[]; text: string; clip: string; clipStart?: number}
+  | {type: 'number'; lines: Line[]; label: string; from?: string; value: string; color?: string; sub?: string; revealAt?: number}
+  | {type: 'compare'; lines: Line[]; title: string; items: {label: string; value: string; color: string; sub?: string; at: number}[]}
+  | {type: 'tip'; lines: Line[]; title: string; bullets: string[]; revealAt?: number}
+  | {type: 'cta'; lines: Line[]; text: string};
+
+export type ShortProps = {scenes: Scene[]; url: string};
+
+const GAP = 6;
+const PAD = 10;
+const sceneLen = (s: Scene) => s.lines.reduce((a, l) => a + fr(l.dur) + GAP, 0) + PAD + (s.type === 'cta' ? 30 : 0);
+const lineStarts = (s: Scene) => s.lines.map((_, i) => s.lines.slice(0, i).reduce((a, l) => a + fr(l.dur) + GAP, 0));
+export const shortDuration = (p: ShortProps) => p.scenes.reduce((a, s) => a + sceneLen(s), 0);
+
+// Kleiner Sprecher-Avatar, der bei jedem Sprecherwechsel einblendet
+const SpeakerTag: React.FC<{who: 'Bulle' | 'Bagger'}> = ({who}) => {
+  const f = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const p = spring({frame: f, fps, config: {damping: 12}});
+  const isB = who === 'Bulle';
+  return (
+    <div style={{position: 'absolute', bottom: 200, [isB ? 'left' : 'right']: 50, display: 'flex', alignItems: 'center', gap: 14, flexDirection: isB ? 'row' : 'row-reverse', transform: `scale(${p})`, transformOrigin: isB ? 'left center' : 'right center'}}>
+      <Img src={staticFile(isB ? 'bulle.png' : 'bagger.png')} style={{width: 150, height: 150, objectFit: 'cover', objectPosition: 'top', borderRadius: 999, border: `6px solid ${isB ? C.orange : C.yellow}`}} />
+      <div style={{fontFamily: FONT, background: isB ? C.orange : C.yellow, color: '#141414', fontWeight: 800, fontSize: 34, padding: '8px 22px', borderRadius: 999}}>{isB ? 'BULLE · FINANZEN' : 'BAGGER · IMMOBILIE'}</div>
+    </div>
+  );
+};
+
+const Hook: React.FC<{s: Extract<Scene, {type: 'hook'}>}> = ({s}) => {
+  const f = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const t = spring({frame: f - 4, fps, config: {damping: 10}});
+  return (
+    <AbsoluteFill style={{background: '#000'}}>
+      <OffthreadVideo src={staticFile(s.clip)} startFrom={Math.round((s.clipStart || 0) * fps)} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} />
+      <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(0,0,0,0.0) 40%, rgba(5,11,28,0.9) 100%)'}} />
+      <div style={{position: 'absolute', bottom: 330, left: 50, right: 50, textAlign: 'center', fontFamily: FONT, transform: `scale(${t})`}}>
+        <div style={{color: C.white, fontSize: 104, fontWeight: 900, lineHeight: 1.02, whiteSpace: 'pre-line', textShadow: '0 8px 30px rgba(0,0,0,0.8)'}}>{s.text}</div>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+const NumberScene: React.FC<{s: Extract<Scene, {type: 'number'}>}> = ({s}) => {
+  const f = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const a = spring({frame: f, fps, config: {damping: 12}});
+  const R = s.revealAt ?? 25;
+  const b = spring({frame: f - R, fps, config: {damping: 11}});
+  return (
+    <AbsoluteFill style={{fontFamily: FONT, alignItems: 'center', justifyContent: 'center'}}>
+      <div style={{color: C.muted, fontSize: 52, fontWeight: 700, opacity: a, marginTop: -200}}>{s.label}</div>
+      {s.from && (
+        <div style={{color: C.white, fontSize: 130, fontWeight: 800, opacity: a, position: 'relative', marginTop: 20}}>
+          {s.from}
+          <div style={{position: 'absolute', left: -10, right: -10, top: '52%', height: 12, background: C.red, transform: `scaleX(${interpolate(f, [R - 8, R + 2], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})})`, transformOrigin: 'left', borderRadius: 6}} />
+        </div>
+      )}
+      <div style={{color: s.color || C.green, fontSize: s.value.length > 7 ? 130 : 210, fontWeight: 900, transform: `scale(${s.from || s.revealAt ? b : a})`, opacity: s.from || s.revealAt ? b : a}}>{s.value}</div>
+      {s.sub && <div style={{color: C.white, fontSize: 46, fontWeight: 600, textAlign: 'center', maxWidth: 900, whiteSpace: 'pre-line', opacity: s.from || s.revealAt ? b : a}}>{s.sub}</div>}
+    </AbsoluteFill>
+  );
+};
+
+const Compare: React.FC<{s: Extract<Scene, {type: 'compare'}>}> = ({s}) => {
+  const f = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  return (
+    <AbsoluteFill style={{fontFamily: FONT, alignItems: 'center'}}>
+      <div style={{position: 'absolute', top: 470, width: '100%', textAlign: 'center', color: C.white, fontSize: 60, fontWeight: 800, whiteSpace: 'pre-line'}}>{s.title}</div>
+      <div style={{position: 'absolute', top: 690, display: 'flex', flexDirection: 'column', gap: 40, width: 920}}>
+        {s.items.map((it, i) => {
+          const p = spring({frame: f - it.at, fps, config: {damping: 13}});
+          return (
+            <div key={i} style={{background: C.card, borderRadius: 40, padding: '30px 40px', border: `4px solid ${it.color}`, opacity: p, transform: `translateX(${(1 - p) * (i % 2 ? 300 : -300)}px)`}}>
+              <div style={{color: C.muted, fontSize: 40, fontWeight: 700}}>{it.label}</div>
+              <div style={{color: it.color, fontSize: 110, fontWeight: 900, lineHeight: 1.05}}>{it.value}</div>
+              {it.sub && <div style={{color: C.white, fontSize: 34, fontWeight: 500}}>{it.sub}</div>}
+            </div>
+          );
+        })}
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+const Tip: React.FC<{s: Extract<Scene, {type: 'tip'}>}> = ({s}) => {
+  const f = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const a = spring({frame: f, fps, config: {damping: 12}});
+  return (
+    <AbsoluteFill style={{fontFamily: FONT, alignItems: 'center'}}>
+      <div style={{position: 'absolute', top: 420, textAlign: 'center', opacity: a}}>
+        <span style={{background: C.green, color: '#0b1838', fontWeight: 900, fontSize: 40, padding: '10px 28px', borderRadius: 999}}>PROFI-TIPP</span>
+        <div style={{color: C.white, fontSize: 72, fontWeight: 900, marginTop: 24, whiteSpace: 'pre-line', lineHeight: 1.1}}>{s.title}</div>
+      </div>
+      <div style={{position: 'absolute', top: 820, width: 900, display: 'flex', flexDirection: 'column', gap: 26}}>
+        {s.bullets.map((b, i) => {
+          const p = spring({frame: f - (s.revealAt ?? 15) - i * 18, fps, config: {damping: 13}});
+          return (
+            <div key={i} style={{display: 'flex', gap: 22, alignItems: 'center', background: C.card, borderRadius: 30, padding: '24px 30px', opacity: p, transform: `translateY(${(1 - p) * 30}px)`}}>
+              <div style={{width: 56, height: 56, borderRadius: 999, background: C.green, color: '#0b1838', fontSize: 38, fontWeight: 900, display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0}}>✓</div>
+              <div style={{color: C.white, fontSize: 44, fontWeight: 700}}>{b}</div>
+            </div>
+          );
+        })}
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+const SceneView: React.FC<{s: Scene; url: string}> = ({s, url}) => {
+  if (s.type === 'hook') return <Hook s={s} />;
+  if (s.type === 'number') return <NumberScene s={s} />;
+  if (s.type === 'compare') return <Compare s={s} />;
+  if (s.type === 'tip') return <Tip s={s} />;
+  return <Cta p={{ctaText: s.text, url} as any} />;
+};
+
+export const Short: React.FC<ShortProps> = (p) => {
+  let t = 0;
+  const total = shortDuration(p);
+  const blocks = p.scenes.map((s) => {
+    const from = t;
+    const len = sceneLen(s);
+    t += len;
+    return {s, from, len};
+  });
+  let lastSpeaker: string | null = null;
+  return (
+    <AbsoluteFill>
+      <Background />
+      {blocks.map(({s, from, len}, i) => (
+        <Sequence key={i} from={from} durationInFrames={len}>
+          <Fade dur={len}>
+            <SceneView s={s} url={p.url} />
+          </Fade>
+        </Sequence>
+      ))}
+      {blocks.map(({s, from}, i) =>
+        lineStarts(s).map((ls, j) => {
+          const line = s.lines[j];
+          const showTag = s.type !== 'hook' && s.type !== 'cta' && line.speaker !== lastSpeaker;
+          lastSpeaker = line.speaker;
+          return (
+            <React.Fragment key={`${i}-${j}`}>
+              <Voice line={line} from={from + ls + 4} />
+              {showTag && (
+                <Sequence from={from + ls} durationInFrames={fr(line.dur) + GAP + 4}>
+                  <SpeakerTag who={line.speaker} />
+                </Sequence>
+              )}
+            </React.Fragment>
+          );
+        })
+      )}
+      <Audio src={staticFile('music.mp3')} loop volume={(f) => 0.09 * interpolate(f, [0, 10, total - 30, total], [0, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})} />
+    </AbsoluteFill>
+  );
+};

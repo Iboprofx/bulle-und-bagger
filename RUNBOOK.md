@@ -1,0 +1,45 @@
+# Bulle & Bagger – täglicher Lauf
+
+Ein Lauf erzeugt **ein** Short aus der nächsten offenen Idee und plant es in Metricool ein.
+
+## 0. Setup (jede frische Session)
+```bash
+git clone https://github.com/Iboprofx/bulle-und-bagger.git && cd bulle-und-bagger
+npm ci
+pip install --break-system-packages -q faster-whisper   # nur falls eine Folge transkribiert werden muss
+```
+Rendern: `npx remotion render src/index.ts Short out/<id>.mp4 --props=content/shorts/<id>.json --browser-executable=/usr/bin/google-chrome --codec=h264 --concurrency=2`
+(Fehlt Chrome: `npx remotion browser ensure`.)
+
+## 1. Thema wählen
+- `content/backlog.json` → erste Idee mit `status: "open"`.
+- Keine offene Idee mehr → nächste Folge aus `https://immocation.podigee.io/feed/mp3` (älteste, deren Nummer nicht in `episodes_done` steht; Feed per WebFetch lesen, MP3 per curl laden), mit `python3 pipeline/transcribe.py ep.mp3 ep.txt` transkribieren (dauert ~9 Min. pro 34 Min. Audio), 5–8 neue Ideen in den Backlog schreiben, Folge in `episodes_done` eintragen.
+
+## 2. Skript schreiben
+Format wie `content/shorts/e079-2.json`: Szenen `hook` → `number` → `compare` → `tip` → `cta`, 30–45 s, 7–9 Zeilen.
+Regeln:
+- Nur das **Thema** aus dem Podcast übernehmen. Keine Zitate, keine Nacherzählung von Fällen, **eigene Beispielzahlen**.
+- Rechnungen nachrechnen (Python), Steuer-/Rechtsregeln per WebSearch auf den aktuellen Stand prüfen. Im Zweifel Idee überspringen (`status: "skipped"`, Grund notieren).
+- Hook ≤ 6 Wörter im Bild. Bulle = Finanzen, Bagger = Immobilie. Zahlen im Sprechtext ausschreiben („drei Komma vier Prozent“), im Untertitel als Ziffern.
+- Hook-Clip: `hf/bulle.mp4` (clipStart 1.2) wenn Bulle führt, `hf/bagger.mp4` (clipStart 3.2) wenn Bagger führt.
+- CTA immer auf die App: „… in unserer App. Link im Profil.“ – url `immoevaluator.de`.
+
+## 3. Stimmen (ElevenLabs-Connector)
+- Stimmen/Modell aus `content/voices.json`. `creative_generate_speech`, `generations_count: 1`, **eine Zeile nach der anderen** (~8 s Pause), nie parallel.
+- URLs via `creative_get_generations`, nach `public/vo/orig/<id>-<n>.mp3` laden, mit `pipeline/prep_audio.sh` nach `public/vo/<id>-<n>.mp3`; ausgegebene Dauer + 0,1 s als `dur` eintragen.
+- Bei „busy“: keine weitere Generierung in diesem Turn, per `send_later` (1–2 Min.) fortsetzen.
+
+## 4. Rendern & prüfen
+- Spec speichern unter `content/shorts/<id>.json`, rendern (s. o.).
+- 6–8 Kontrollbilder mit `ffmpeg -i … -ss <t> -frames:v 1` ziehen und ansehen: Text überlappt nicht, Zahlen erscheinen zur richtigen Zeit, keine leeren Szenen.
+
+## 5. Veröffentlichen
+- Video als Asset an ein GitHub-Release hängen: `gh release create <id> out/<id>.mp4 -R Iboprofx/bulle-und-bagger --title "<id>" --notes "<Hook>"`; öffentliche URL: `https://github.com/Iboprofx/bulle-und-bagger/releases/download/<id>/<id>.mp4`.
+- Metricool (Brand `bulleundbagger`, blogId 8265727): **`createScheduledPostForReview`** (Freigabe durch Ibis), Termin heute 18:00 Europe/Berlin (liegt es in der Vergangenheit: morgen 18:00).
+  - providers: instagram (REEL, isAiGenerated true), tiktok (isAigc true), youtube (type short, title = Hook, madeForKids false, isAiGeneratedContent true, category EDUCATION), facebook (REEL) – Facebook nur, wenn in `getBrandSettings` verbunden.
+  - Text: 1–2 Sätze + 4–6 Hashtags + „Keine Steuer-, Anlage- oder Finanzierungsberatung. Vereinfachte Beispielrechnung.“
+- Backlog: `status: "scheduled"`, `video`, `posted_for` (Datum), Metricool-`plannerUrl`.
+
+## 6. Abschluss
+- `git add content && git commit -m "Short <id>" && git push` (Specs + Backlog, keine Audio/Videos).
+- Kurze Meldung an Ibis: Thema, Link zum Video, Metricool-Link zur Freigabe.

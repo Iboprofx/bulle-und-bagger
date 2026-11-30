@@ -1,0 +1,111 @@
+{
+  "url": "immoevaluator.de",
+  "scenes": [
+    {
+      "type": "hook",
+      "lines": [
+        {
+          "src": "vo/s2b1.mp3",
+          "speaker": "Bagger",
+          "text": "Die Bank hat mir 3,4 % angeboten – Sache geritzt!",
+          "dur": 3.91
+        }
+      ],
+      "text": "3,4 % –\nSICHER?",
+      "clip": "hf/bagger.mp4",
+      "clipStart": 3.2
+    },
+    {
+      "type": "number",
+      "lines": [
+        {
+          "src": "vo/s2b2.mp3",
+          "speaker": "Bulle",
+          "text": "Vorsicht. Ist das schon geprüft – oder nur unverbindlich?",
+          "dur": 3.7
+        },
+        {
+          "src": "vo/s2b3.mp3",
+          "speaker": "Bagger",
+          "text": "Äh … unverbindlich.",
+          "dur": 2.14
+        },
+        {
+          "src": "vo/s2b4.mp3",
+          "speaker": "Bulle",
+          "text": "Dann ist es nur eine Indikation. Erst wenn die Bank Bonität und Objekt geprüft hat, steht der Zins.",
+          "dur": 5.46
+        }
+      ],
+      "label": "Status deines Angebots:",
+      "value": "INDIKATION",
+      "color": "#ffcc00",
+      "sub": "≠ verbindliche Zusage\nerst nach Prüfung von Bonität & Objekt",
+      "revealAt": 203
+    },
+    {
+      "type": "compare",
+      "lines": [
+        {
+          "src": "vo/s2b5.mp3",
+          "speaker": "Bulle",
+          "text": "Bewertet sie die Wohnung niedriger, kommt ein Risikoaufschlag. Aus 3,4 werden schnell 3,6 %. Bei 200.000 € sind das rund 4.000 € in zehn Jahren.",
+          "dur": 10.6
+        }
+      ],
+      "title": "Wenn die Bank\nnachträglich aufschlägt",
+      "items": [
+        {
+          "label": "Unverbindlich angeboten",
+          "value": "3,4 %",
+          "color": "#34d399",
+          "sub": "200.000 € Kredit",
+          "at": 30
+        },
+        {
+          "label": "Nach Prüfung",
+          "value": "3,6 %",
+          "color": "#ff6b6b",
+          "sub": "+33 €/Monat · ≈ 4.000 € in 10 Jahren",
+          "at": 150
+        }
+      ]
+    },
+    {
+      "type": "tip",
+      "lines": [
+        {
+          "src": "vo/s2b6.mp3",
+          "speaker": "Bagger",
+          "text": "Also erst feiern, wenn’s unterschrieben ist?",
+          "dur": 2.27
+        },
+        {
+          "src": "vo/s2b7.mp3",
+          "speaker": "Bulle",
+          "text": "Genau. Und immer mehrere Banken vergleichen.",
+          "dur": 2.9
+        }
+      ],
+      "title": "Erst feiern,\nwenn’s unterschrieben ist",
+      "bullets": [
+        "Geprüftes Angebot abwarten",
+        "Mehrere Banken anfragen",
+        "Erst nach Unterschrift feiern"
+      ],
+      "revealAt": 85
+    },
+    {
+      "type": "cta",
+      "lines": [
+        {
+          "src": "vo/s2b8.mp3",
+          "speaker": "Bagger",
+          "text": "Vergleiche deine Finanzierung in unserer App. Link im Profil.",
+          "dur": 3.1
+        }
+      ],
+      "text": "Vergleiche deine Finanzierung\nin unserer App."
+    }
+  ]
+}
