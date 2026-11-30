@@ -1,0 +1,31 @@
+{
+  "url": "immoevaluator.de",
+  "scenes": [
+    {"type": "hook", "lines": [{"src": "vo/e079-3-1.mp3", "speaker": "Bulle", "text": "Wie viel musst du eigentlich verdienen für die erste Wohnung?", "dur": 2.66}],
+     "text": "WIE VIEL\nNETTO?", "clip": "hf/bulle.mp4", "clipStart": 1.2},
+    {"type": "number", "lines": [
+      {"src": "vo/e079-3-2.mp3", "speaker": "Bagger", "text": "Na, ein festes Mindestgehalt halt, oder?", "dur": 2.45},
+      {"src": "vo/e079-3-3.mp3", "speaker": "Bulle", "text": "Nicht unbedingt. Die Bank schaut vor allem, was nach allen Ausgaben übrig bleibt.", "dur": 4.51}],
+     "label": "Entscheidend ist dein", "value": "ÜBERSCHUSS", "color": "#34d399",
+     "sub": "Netto – Miete – Lebenshaltung – Kreditraten", "revealAt": 110},
+    {"type": "compare", "lines": [
+      {"src": "vo/e079-3-4.mp3", "speaker": "Bulle", "text": "Beispiel: 2.800 € netto, 900 € eigene Miete, 800 € Lebenshaltung. Dazu 350 € Autokredit – bleiben nur 750 €.", "dur": 11.18}],
+     "title": "2.800 € netto –\nwas bleibt übrig?",
+     "items": [
+      {"label": "Ohne Autokredit", "value": "1.100 €", "color": "#34d399", "sub": "2.800 – 900 Miete – 800 Lebenshaltung", "at": 160},
+      {"label": "Mit Autokredit", "value": "750 €", "color": "#ff6b6b", "sub": "– 350 € Rate jeden Monat", "at": 270}]},
+    {"type": "number", "lines": [
+      {"src": "vo/e079-3-5.mp3", "speaker": "Bagger", "text": "Moment – das Auto frisst so viel?", "dur": 2.32},
+      {"src": "vo/e079-3-6.mp3", "speaker": "Bulle", "text": "Bei rund 4 % Zins und 2 % Tilgung entsprechen 350 € Rate etwa 70.000 € Darlehen.", "dur": 7.0}],
+     "label": "350 € Rate entsprechen ca.", "value": "70.000 €", "color": "#ffcc00",
+     "sub": "Darlehen bei 4 % Zins + 2 % Tilgung", "revealAt": 220},
+    {"type": "tip", "lines": [
+      {"src": "vo/e079-3-7.mp3", "speaker": "Bagger", "text": "Also erst den Autokredit loswerden?", "dur": 2.16},
+      {"src": "vo/e079-3-8.mp3", "speaker": "Bulle", "text": "Am besten. Und vorher selbst die Haushaltsrechnung machen.", "dur": 3.1}],
+     "title": "Vor dem Bankgespräch",
+     "bullets": ["Haushaltsrechnung selbst machen", "Laufende Kredite abbauen", "Puffer für Rücklagen einplanen"],
+     "revealAt": 75},
+    {"type": "cta", "lines": [{"src": "vo/e079-3-9.mp3", "speaker": "Bagger", "text": "Rechne deine erste Wohnung in unserer App durch. Link im Profil.", "dur": 3.34}],
+     "text": "Rechne deine erste Wohnung\nin unserer App durch."}
+  ]
+}
