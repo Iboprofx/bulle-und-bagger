@@ -1,5 +1,5 @@
 import React from 'react';
-import {AbsoluteFill, Audio, Img, OffthreadVideo, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig, Easing} from 'remotion';
+import {AbsoluteFill, Audio, Img, Loop, OffthreadVideo, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig, Easing} from 'remotion';
 import {Background, Cta, Fade, Voice, fr, Line} from './Cashflow';
 import {Jingle, JingleStinger, jingleDefaults} from './Jingle';
 
@@ -12,7 +12,7 @@ export type Scene =
   | {type: 'compare'; lines: Line[]; title: string; items: {label: string; value: string; color: string; sub?: string; at: number}[]}
   | {type: 'tip'; lines: Line[]; title: string; bullets: string[]; revealAt?: number; badge?: string; badgeColor?: string; icon?: string}
   | {type: 'jingle'; lines: Line[]; variant: 'stinger' | 'full'; dur: number}
-  | {type: 'debt'; lines: Line[]; title: string; start: number; from: number; to: number; a: DebtSide; b: DebtSide; note?: string}
+  | {type: 'debt'; lines: Line[]; title: string; start: number; from: number; to: number; a: DebtSide; b: DebtSide; note?: string; mode?: 'paid' | 'sum'}
   | {type: 'cta'; lines: Line[]; text: string};
 
 export type DebtSide = {label: string; values: number[]; color: string; dig: number};
@@ -70,7 +70,9 @@ const ContractHook: React.FC<{s: Extract<Scene, {type: 'hook'}>}> = ({s}) => {
   return (
     <AbsoluteFill style={{background: '#000', transform: `translate(${sx}px, ${sy}px)`, fontFamily: FONT}}>
       <AbsoluteFill style={{transform: 'scale(1.1)', filter: 'blur(10px) brightness(0.45)'}}>
-        <OffthreadVideo src={staticFile(s.clip)} startFrom={Math.round((s.clipStart || 0) * fps)} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} />
+        <Loop durationInFrames={Math.round((5 - (s.clipStart || 0)) * fps) - 2}>
+          <OffthreadVideo src={staticFile(s.clip)} startFrom={Math.round((s.clipStart || 0) * fps)} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} />
+        </Loop>
       </AbsoluteFill>
       <AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', transform: `scale(${push})`}}>
         <div style={{width: 860, background: '#f6f1e6', borderRadius: 14, padding: '56px 60px 50px', transform: 'rotate(-2deg)', boxShadow: '0 40px 90px rgba(0,0,0,0.7)', color: '#1d2433', position: 'relative', marginTop: -170}}>
@@ -241,11 +243,13 @@ const Debt: React.FC<{s: Extract<Scene, {type: 'debt'}>}> = ({s}) => {
   const yr = Math.floor(t);
   const val = (v: number[]) => v[Math.min(yr, n)] + (v[Math.min(yr + 1, n)] - v[Math.min(yr, n)]) * (t - yr);
   const a0 = spring({frame: f, fps, config: {damping: 12}});
-  const maxPaid = Math.max(s.start - s.a.values[n], s.start - s.b.values[n]);
+  const sum = s.mode === 'sum';
+  const amount = (v: number) => (sum ? v : s.start - v);
+  const maxPaid = Math.max(amount(s.a.values[n]), amount(s.b.values[n]));
   const H = 390, BOTTOM = 1170;
   const side = (d: DebtSide, x: number) => {
     const rest = val(d.values);
-    const paid = s.start - rest;
+    const paid = amount(rest);
     const h = Math.max(8, (paid / maxPaid) * H);
     const wob = Math.sin(f * (0.3 + 0.35 * d.dig)) * (3 + 8 * d.dig);
     const size = 100 + 110 * d.dig;
@@ -255,7 +259,7 @@ const Debt: React.FC<{s: Extract<Scene, {type: 'debt'}>}> = ({s}) => {
         <Img src={staticFile('bagger.png')} style={{position: 'absolute', left: 170 - size / 2, top: BOTTOM - h - size + 14, width: size, height: size, borderRadius: 999, objectFit: 'cover', objectPosition: 'top', border: `5px solid ${C.yellow}`, transform: `rotate(${wob}deg)`}} />
         <div style={{position: 'absolute', top: BOTTOM - h - size - 72, width: 340, textAlign: 'center', color: d.color, fontSize: 58, fontWeight: 900}}>{eur(paid)}</div>
         <div style={{position: 'absolute', top: BOTTOM + 16, width: 340, textAlign: 'center', color: C.white, fontSize: 38, fontWeight: 800}}>{d.label}</div>
-        <div style={{position: 'absolute', top: BOTTOM + 64, width: 340, textAlign: 'center', color: C.muted, fontSize: 32, fontWeight: 600}}>Rest: {eur(rest)}</div>
+        {!sum && <div style={{position: 'absolute', top: BOTTOM + 64, width: 340, textAlign: 'center', color: C.muted, fontSize: 32, fontWeight: 600}}>Rest: {eur(rest)}</div>}
       </div>
     );
   };
@@ -265,6 +269,7 @@ const Debt: React.FC<{s: Extract<Scene, {type: 'debt'}>}> = ({s}) => {
       <div style={{position: 'absolute', top: 360, width: '100%', textAlign: 'center', color: C.yellow, fontSize: 84, fontWeight: 900}}>Jahr {Math.min(n, Math.round(t))}</div>
       {side(s.a, 290)}
       {side(s.b, 790)}
+      {s.note && <div style={{position: 'absolute', top: BOTTOM + 70, width: '100%', textAlign: 'center', color: C.muted, fontSize: 34, fontWeight: 600}}>{s.note}</div>}
     </AbsoluteFill>
   );
 };
@@ -306,7 +311,7 @@ export const Short: React.FC<ShortProps> = (p) => {
           lastSpeaker = line.speaker;
           return (
             <React.Fragment key={`${i}-${j}`}>
-              <Voice line={line} from={from + ls + 4} />
+              <Voice line={s.type === 'cta' ? {...line, capTop: 1480} : line} from={from + ls + 4} />
               {showTag && (
                 <Sequence from={from + ls} durationInFrames={fr(line.dur) + GAP + 4}>
                   <SpeakerTag who={line.speaker} />

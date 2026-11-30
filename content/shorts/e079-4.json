@@ -1,30 +1,34 @@
 {
-  "url": "immoevaluator.de",
-  "scenes": [
-    {"type": "hook", "lines": [{"src": "vo/e079-4-1.mp3", "speaker": "Bagger", "text": "Die Wohnung ist schon vermietet – perfekt, oder?", "dur": 2.45}],
-     "text": "SCHON\nVERMIETET?", "clip": "hf/bagger.mp4", "clipStart": 3.2},
-    {"type": "number", "lines": [
-      {"src": "vo/e079-4-2.mp3", "speaker": "Bulle", "text": "Nicht so schnell. Der Mieter zahlt 1.000 € – üblich sind im Viertel eher 750 €.", "dur": 5.32},
-      {"src": "vo/e079-4-3.mp3", "speaker": "Bagger", "text": "Ist doch gut für mich?", "dur": 1.01}],
-     "label": "Miete laut Exposé", "value": "1.000 €", "color": "#ffcc00",
-     "sub": "ortsüblich: ca. 750 €", "revealAt": 45},
-    {"type": "compare", "lines": [
-      {"src": "vo/e079-4-4.mp3", "speaker": "Bulle", "text": "Nur solange er bleibt. Bei 240.000 € Kaufpreis sind das 5 % Bruttorendite. Mit der üblichen Miete nur 3,75 %.", "dur": 8.8}],
-     "title": "240.000 € Kaufpreis –\nwelche Rendite?",
-     "items": [
-      {"label": "Mit 1.000 € Miete", "value": "5,0 %", "color": "#34d399", "sub": "12.000 € / 240.000 €", "at": 95},
-      {"label": "Mit 750 € Miete", "value": "3,75 %", "color": "#ff6b6b", "sub": "9.000 € / 240.000 €", "at": 190}]},
-    {"type": "number", "lines": [
-      {"src": "vo/e079-4-5.mp3", "speaker": "Bagger", "text": "Und was heißt das für den Kaufpreis?", "dur": 2.06},
-      {"src": "vo/e079-4-6.mp3", "speaker": "Bulle", "text": "Für 5 % dürfte sie nur 180.000 € kosten. Du zahlst 60.000 € zu viel.", "dur": 5.61}],
-     "label": "Bei 5 % Rendite zu viel bezahlt:", "value": "60.000 €", "color": "#ff6b6b",
-     "sub": "240.000 € statt 180.000 €", "revealAt": 150},
-    {"type": "tip", "lines": [
-      {"src": "vo/e079-4-7.mp3", "speaker": "Bulle", "text": "Darum: Miete mit dem Mietspiegel vergleichen und vor dem Kauf einen unabhängigen Gutachter holen.", "dur": 5.25}],
-     "title": "Vor dem Kauf\nprüfen",
-     "bullets": ["Miete mit Mietspiegel vergleichen", "Mietvertrag & Mietbeginn ansehen", "Unabhängigen Gutachter holen"],
-     "revealAt": 30},
-    {"type": "cta", "lines": [{"src": "vo/e079-4-8.mp3", "speaker": "Bagger", "text": "Rechne die Rendite mit echter Miete in unserer App. Link im Profil.", "dur": 3.47}],
-     "text": "Rechne die Rendite mit\nechter Miete in unserer App."}
-  ]
+ "url": "immoevaluator.de",
+ "scenes": [
+  {"type": "hook", "lines": [
+    {"src": "vo/e079-4b-1.mp3", "speaker": "Bulle", "text": "Halt! Bei dieser Wohnung zahlst du 60.000 € zu viel.", "dur": 3.68},
+    {"src": "vo/e079-4b-2.mp3", "speaker": "Bagger", "text": "Schon vermietet, 1.000 € Miete – wo ist da das Problem?", "dur": 3.31}],
+   "text": "", "kicker": "STOPP", "kickerAt": 4, "clip": "hf/bulle.mp4", "clipStart": 0, "sfx": "sfx/bagger_slam.mp3",
+   "contract": {"bank": "EXPOSÉ · KAPITALANLAGE", "title": "2-Zimmer-Wohnung, vermietet", "rows": [["Kaufpreis", "240.000 €"], ["Miete", "1.000 €/Monat"], ["Rendite", "5,0 %"]], "highlightRow": 1, "highlightAt": 150}},
+  {"type": "compare", "lines": [
+    {"src": "vo/e079-4b-3.mp3", "speaker": "Bulle", "text": "Genau das. Üblich sind im Viertel nur 750 €.", "dur": 3.94}],
+   "title": "Die Miete im Vergleich",
+   "items": [
+    {"label": "Laut Exposé", "value": "1.000 €/Monat", "color": "#ffcc00", "sub": "vom Verkäufer angesetzt", "at": 8},
+    {"label": "Üblich im Viertel", "value": "750 €/Monat", "color": "#34d399", "sub": "z. B. laut Mietspiegel", "at": 60}]},
+  {"type": "number", "lines": [
+    {"src": "vo/e079-4b-4.mp3", "speaker": "Bulle", "text": "Jetzt wird's teuer: Mit der echten Miete fällt deine Rendite von 5 auf 3,75 %.", "dur": 5.87}],
+   "label": "Bruttorendite mit echter Miete", "value": "3,75 %", "color": "#ff6b6b",
+   "sub": "statt 5,0 % laut Exposé", "revealAt": 110},
+  {"type": "debt", "mode": "sum", "lines": [
+    {"src": "vo/e079-4b-5.mp3", "speaker": "Bagger", "text": "Und wenn der Mieter auszieht?", "dur": 1.46},
+    {"src": "vo/e079-4b-6.mp3", "speaker": "Bulle", "text": "Dann bekommst du nur die übliche Miete. In 10 Jahren sind das 30.000 € weniger.", "dur": 4.91}],
+   "title": "Mieteinnahmen", "start": 0, "from": 40, "to": 175,
+   "a": {"label": "Exposé: 1.000 €", "values": [0, 12000, 24000, 36000, 48000, 60000, 72000, 84000, 96000, 108000, 120000], "color": "#ffcc00", "dig": 1},
+   "b": {"label": "Üblich: 750 €", "values": [0, 9000, 18000, 27000, 36000, 45000, 54000, 63000, 72000, 81000, 90000], "color": "#ff6b6b", "dig": 0.35}},
+  {"type": "number", "lines": [
+    {"src": "vo/e079-4b-7.mp3", "speaker": "Bulle", "text": "Für 5 % dürfte sie nur 180.000 € kosten. Solange der Mieter bleibt, merkst du davon nichts.", "dur": 5.79}],
+   "label": "Fairer Preis bei 5 % Rendite", "value": "180.000 €", "color": "#34d399",
+   "sub": "statt 240.000 € → 60.000 € zu viel", "revealAt": 15},
+  {"type": "cta", "lines": [
+    {"src": "vo/e079-4b-8.mp3", "speaker": "Bagger", "text": "Also: Miete immer mit dem Mietspiegel prüfen – und in unserer App mit echter Miete rechnen. Hättest du's gemerkt?", "dur": 6.08}],
+   "text": "Rechne mit der echten Miete –\nin unserer App."},
+  {"type": "jingle", "lines": [], "variant": "full", "dur": 6.1}
+ ]
 }

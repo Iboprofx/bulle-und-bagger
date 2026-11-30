@@ -14,7 +14,7 @@ import {
 } from 'remotion';
 
 // ---- Daten: kommen später automatisch aus dem Skript ----
-export type Line = {src: string; text: string; speaker: 'Bulle' | 'Bagger'; dur: number};
+export type Line = {src: string; text: string; speaker: 'Bulle' | 'Bagger'; dur: number; capTop?: number};
 export type Step = {label: string; sub?: string; value: number; line: Line};
 export type CashflowProps = {
   hookLine: Line;
@@ -357,7 +357,7 @@ export const Caption: React.FC<{line: Line; dur: number}> = ({line, dur}) => {
   const pop = interpolate(f - startK, [0, 4], [0.85, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
   const o = interpolate(f, [dur - 3, dur], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
   return (
-    <div style={{position: 'absolute', top: 1360, left: 50, right: 50, display: 'flex', justifyContent: 'center', opacity: o}}>
+    <div style={{position: 'absolute', top: line.capTop ?? 1360, left: 50, right: 50, display: 'flex', justifyContent: 'center', opacity: o}}>
       <div style={{fontFamily: FONT, textAlign: 'center', fontSize: 82, fontWeight: 900, lineHeight: 1.08, color: C.white, transform: `scale(${pop})`,
         textShadow: '0 0 6px #000, 0 6px 18px rgba(0,0,0,0.9), 3px 3px 0 #000, -3px -3px 0 #000, 3px -3px 0 #000, -3px 3px 0 #000'}}>
         {chunks[idx].split(' ').map((w, k) => (
