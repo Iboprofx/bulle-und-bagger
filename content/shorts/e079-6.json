@@ -49,6 +49,33 @@
    }
   },
   {
+   "type": "jingle",
+   "lines": [],
+   "variant": "stinger",
+   "dur": 2.4
+  },
+  {
+   "type": "tip",
+   "badge": "DAS PROBLEM",
+   "badgeColor": "#ff6b6b",
+   "icon": "!",
+   "lines": [
+    {
+     "src": "vo/e079-6-p1.mp3",
+     "speaker": "Bulle",
+     "text": "Das Problem: Viele vergleichen Kredite nur nach der Monatsrate. Doch eine kleine Rate heißt meistens: Du tilgst kaum – und zahlst viel länger Zinsen.",
+     "dur": 8.54
+    }
+   ],
+   "title": "Nur auf die\nMonatsrate schauen",
+   "bullets": [
+    "Kleine Rate = kaum Tilgung",
+    "Schulden bleiben lange stehen",
+    "Du zahlst viel länger Zinsen"
+   ],
+   "revealAt": 110
+  },
+  {
    "type": "compare",
    "lines": [
     {
@@ -58,7 +85,7 @@
      "dur": 8.38
     }
    ],
-   "title": "250.000 € Darlehen –\nzwei Angebote",
+   "title": "Die Rechnung:\n250.000 €, zwei Angebote",
    "items": [
     {
      "label": "A · 3,3 % Zins · 1 % Tilgung",
@@ -130,7 +157,8 @@
     "Zinskosten bis schuldenfrei",
     "Laufzeit bis 0 €"
    ],
-   "revealAt": 60
+   "revealAt": 60,
+   "badge": "DIE LÖSUNG"
   },
   {
    "type": "cta",
@@ -143,6 +171,12 @@
     }
    ],
    "text": "Stell deine Angebote in\nunserer App nebeneinander."
+  },
+  {
+   "type": "jingle",
+   "lines": [],
+   "variant": "full",
+   "dur": 6.1
   }
  ]
 }

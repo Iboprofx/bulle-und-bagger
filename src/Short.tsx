@@ -1,6 +1,7 @@
 import React from 'react';
 import {AbsoluteFill, Audio, Img, OffthreadVideo, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig, Easing} from 'remotion';
 import {Background, Cta, Fade, Voice, fr, Line} from './Cashflow';
+import {Jingle, JingleStinger, jingleDefaults} from './Jingle';
 
 const FONT = '"Inter Display", "Inter", sans-serif';
 const C = {white: '#fff', muted: 'rgba(255,255,255,0.65)', orange: '#ff8a2a', green: '#34d399', red: '#ff6b6b', yellow: '#ffcc00', card: 'rgba(255,255,255,0.09)', bg1: '#0b1838'};
@@ -9,14 +10,15 @@ export type Scene =
   | {type: 'hook'; lines: Line[]; text: string; clip: string; clipStart?: number; kicker?: string; kickerColor?: string; kickerAt?: number; tag?: string; sfx?: string; contract?: {bank?: string; title: string; rows: [string, string][]; highlightRow?: number; highlightAt?: number}}
   | {type: 'number'; lines: Line[]; label: string; from?: string; value: string; color?: string; sub?: string; revealAt?: number}
   | {type: 'compare'; lines: Line[]; title: string; items: {label: string; value: string; color: string; sub?: string; at: number}[]}
-  | {type: 'tip'; lines: Line[]; title: string; bullets: string[]; revealAt?: number}
+  | {type: 'tip'; lines: Line[]; title: string; bullets: string[]; revealAt?: number; badge?: string; badgeColor?: string; icon?: string}
+  | {type: 'jingle'; lines: Line[]; variant: 'stinger' | 'full'; dur: number}
   | {type: 'cta'; lines: Line[]; text: string};
 
 export type ShortProps = {scenes: Scene[]; url: string};
 
 const GAP = 6;
 const PAD = 10;
-const sceneLen = (s: Scene) => s.lines.reduce((a, l) => a + fr(l.dur) + GAP, 0) + PAD + (s.type === 'cta' ? 30 : 0);
+const sceneLen = (s: Scene) => s.type === 'jingle' ? fr(s.dur) : s.lines.reduce((a, l) => a + fr(l.dur) + GAP, 0) + PAD + (s.type === 'cta' ? 30 : 0);
 const lineStarts = (s: Scene) => s.lines.map((_, i) => s.lines.slice(0, i).reduce((a, l) => a + fr(l.dur) + GAP, 0));
 export const shortDuration = (p: ShortProps) => p.scenes.reduce((a, s) => a + sceneLen(s), 0);
 
@@ -207,16 +209,16 @@ const Tip: React.FC<{s: Extract<Scene, {type: 'tip'}>}> = ({s}) => {
   const a = spring({frame: f, fps, config: {damping: 12}});
   return (
     <AbsoluteFill style={{fontFamily: FONT, alignItems: 'center'}}>
-      <div style={{position: 'absolute', top: 420, textAlign: 'center', opacity: a}}>
-        <span style={{background: C.green, color: '#0b1838', fontWeight: 900, fontSize: 40, padding: '10px 28px', borderRadius: 999}}>PROFI-TIPP</span>
+      <div style={{position: 'absolute', top: 500, textAlign: 'center', opacity: a}}>
+        <span style={{background: s.badgeColor || C.green, color: s.badgeColor ? C.white : '#0b1838', fontWeight: 900, fontSize: 40, padding: '10px 28px', borderRadius: 999}}>{s.badge || 'PROFI-TIPP'}</span>
         <div style={{color: C.white, fontSize: 72, fontWeight: 900, marginTop: 24, whiteSpace: 'pre-line', lineHeight: 1.1}}>{s.title}</div>
       </div>
-      <div style={{position: 'absolute', top: 820, width: 900, display: 'flex', flexDirection: 'column', gap: 26}}>
+      <div style={{position: 'absolute', top: 900, width: 900, display: 'flex', flexDirection: 'column', gap: 26}}>
         {s.bullets.map((b, i) => {
           const p = spring({frame: f - (s.revealAt ?? 15) - i * 18, fps, config: {damping: 13}});
           return (
             <div key={i} style={{display: 'flex', gap: 22, alignItems: 'center', background: C.card, borderRadius: 30, padding: '24px 30px', opacity: p, transform: `translateY(${(1 - p) * 30}px)`}}>
-              <div style={{width: 56, height: 56, borderRadius: 999, background: C.green, color: '#0b1838', fontSize: 38, fontWeight: 900, display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0}}>✓</div>
+              <div style={{width: 56, height: 56, borderRadius: 999, background: s.badgeColor || C.green, color: s.badgeColor ? C.white : '#0b1838', fontSize: 38, fontWeight: 900, display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0}}>{s.icon || '✓'}</div>
               <div style={{color: C.white, fontSize: 44, fontWeight: 700}}>{b}</div>
             </div>
           );
@@ -227,6 +229,7 @@ const Tip: React.FC<{s: Extract<Scene, {type: 'tip'}>}> = ({s}) => {
 };
 
 const SceneView: React.FC<{s: Scene; url: string}> = ({s, url}) => {
+  if (s.type === 'jingle') return s.variant === 'full' ? <Jingle {...jingleDefaults} /> : <JingleStinger />;
   if (s.type === 'hook') return <Hook s={s} />;
   if (s.type === 'number') return <NumberScene s={s} />;
   if (s.type === 'compare') return <Compare s={s} />;
@@ -271,7 +274,7 @@ export const Short: React.FC<ShortProps> = (p) => {
           );
         })
       )}
-      <Audio src={staticFile('music.mp3')} loop volume={(f) => 0.09 * interpolate(f, [0, 10, total - 30, total], [0, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})} />
+      <Audio src={staticFile('music.mp3')} loop volume={(f) => (blocks.some(({s, from, len}) => s.type === 'jingle' && f >= from - 4 && f < from + len) ? 0 : 1) * 0.09 * interpolate(f, [0, 10, total - 30, total], [0, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})} />
     </AbsoluteFill>
   );
 };

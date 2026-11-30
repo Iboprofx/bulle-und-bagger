@@ -49,3 +49,25 @@ export const Jingle: React.FC<JingleProps> = ({audio, t1, t2, t3}) => {
     </AbsoluteFill>
   );
 };
+
+// Kurzer Stinger: nur „… Bulle und Bagger!“ mit Logo-Pop (für den Übergang nach der Hook)
+export const JingleStinger: React.FC<{audio?: string; from?: number}> = ({audio = jingleDefaults.audio, from = jingleDefaults.t3 - 0.12}) => {
+  const f = useCurrentFrame();
+  const {fps, durationInFrames} = useVideoConfig();
+  const fin = spring({frame: f, fps, config: {damping: 9, mass: 0.8}});
+  const flash = interpolate(f, [0, 5], [0.45, 0], {extrapolateRight: 'clamp'});
+  const vol = (fr: number) => interpolate(fr, [durationInFrames - 8, durationInFrames], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  return (
+    <AbsoluteFill>
+      <Background />
+      <AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', flexDirection: 'column', gap: 36, transform: `scale(${interpolate(fin, [0, 1], [2, 1])})`, opacity: Math.min(1, fin * 2)}}>
+        <Img src={staticFile('maskottchen_rund.png')} style={{width: 560, height: 560, borderRadius: 999, border: '14px solid #ff8a2a', boxShadow: '0 30px 80px rgba(0,0,0,0.6)'}} />
+        <div style={{fontFamily: FONT, fontWeight: 900, fontSize: 132, color: '#fff', letterSpacing: -3, lineHeight: 1}}>
+          <span style={{color: '#ff8a2a'}}>Bulle</span> & <span style={{color: '#ffcc00'}}>Bagger</span>
+        </div>
+      </AbsoluteFill>
+      <AbsoluteFill style={{background: '#fff', opacity: flash}} />
+      <Audio src={staticFile(audio)} startFrom={Math.round(from * fps)} volume={vol} />
+    </AbsoluteFill>
+  );
+};
