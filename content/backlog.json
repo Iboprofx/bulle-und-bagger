@@ -57,10 +57,11 @@
       "core": "Banken sind bei unterschiedlichen Zinsbindungen (10/15/20 J.) und Beleihungen (90/100 %) unterschiedlich stark – vergleichen.",
       "status": "scheduled",
       "video": "videos/e079-5.mp4",
-      "posted_for": "2026-12-01 08:00",
-      "slot": "morgens",
-      "draft": true,
-      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8265727&openWithPostUuid=-4542809885981129938"
+      "posted_for": "2026-11-30 18:00",
+      "slot": "abends",
+      "draft": false,
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8265727&openWithPostUuid=-4542809885981129938",
+      "note": "30.11. nachmittags im neuen Format neu gebaut (alte Spec: e079-5-v1.json); auf Ibis' Wunsch von 01.12. 08:00 auf 30.11. 18:00 verschoben und fest eingeplant (autoPublish)."
     },
     {
       "id": "e079-6",
