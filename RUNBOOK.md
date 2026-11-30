@@ -1,6 +1,8 @@
 # Bulle & Bagger – täglicher Lauf
 
-Ein Lauf erzeugt **ein** Short aus der nächsten offenen Idee und plant es in Metricool ein. Es gibt drei Läufe pro Tag (Slots morgens, mittags, abends).
+Ein Lauf erzeugt **ein** Short aus der nächsten offenen Idee und legt es in Metricool als Entwurf ab. Es gibt drei Läufe pro Tag (Slots morgens, mittags, abends).
+
+**Zuerst `docs/STRATEGIE.md` lesen – sie ist verbindlich (Aufbau, Hook-Regeln, Antwort-Check, Caption, Sendeplätze, Videolog) und geht bei Widersprüchen diesem Runbook vor.**
 
 ## 0. Setup (jede frische Session)
 ```bash
@@ -26,7 +28,7 @@ Format (Stand 30.11. nachmittags, nach Reel-Analyse von e079-6 – Ibis hat „J
 | 10–15 s | `number` | **Re-Hook** mit noch krasserer Zahl („Jetzt wird's richtig teuer: 44 Jahre statt 29.“ + klein die Annahme) |
 | 15–23 s | `debt` (Bagger-Duell) | Auflösung mit Bewegung statt Textfolie: zwei Balken „schon abbezahlt“, Jahreszähler, kleiner vs. großer Bagger |
 | 23–29 s | `number` oder `compare` | Greifbare Konsequenz + **Fairness-Satz** (was die andere Variante kostet, z. B. „Dafür zahlst du bei B 250 € mehr im Monat.“) |
-| 29–33 s | `cta` | Lösung in 1 Satz + App + **Frage an die Zuschauer** („Vergleich nie nur die Rate – rechne es in unserer App. Mit wie viel Prozent tilgst du?“) |
+| 29–33 s | `cta` | Kurzer Nutzen in 1 Satz + **Frage an die Zuschauer** („Vergleich nie nur die Rate. Mit wie viel Prozent tilgst du?“). **Kein App-Aufruf, kein „Link im Profil“ im Video** (Strategie). Text im Bild nur die Frage. |
 | danach | `jingle` `full` (dur 6.1) | Sonic Logo am **Ende** (Lautstärke ist an die Stimmen angepasst) |
 Regeln dazu:
 - Kein Logo-/Jingle-Intro, keine stille Pause: das erste Bild ist schon die Situation.
@@ -46,7 +48,7 @@ Regeln:
   - Hook-Clip (unscharfer Hintergrund) ist nur 5 s lang: clipStart + Hook-Dauer ≤ 5 s.
 - Bulle = Finanzen, Bagger = Immobilie. Zahlen im Sprechtext ausschreiben („drei Komma vier Prozent“), im Untertitel als Ziffern.
 - Hook-Clip: `hf/bulle.mp4` wenn Bulle führt, `hf/bagger.mp4` wenn Bagger führt (clipStart nach obiger Regel; bei kurzen Hooks wie bisher 1.2 bzw. 3.2).
-- CTA immer auf die App: „… in unserer App. Link im Profil.“ – url `immoevaluator.de`.
+- CTA: siehe Strategie – im Video **kein** App-Aufruf; die App steht nur in Caption und Profil. Die Auflösung (Warum) kommt frühestens bei 55 % der Sprechzeit, Re-Hook bei 8–14 s.
 
 ## 3. Stimmen (ElevenLabs-Connector)
 - Stimmen/Modell aus `content/voices.json`. `creative_generate_speech`, `generations_count: 1`, **eine Zeile nach der anderen** (~8 s Pause), nie parallel.
@@ -60,12 +62,12 @@ Regeln:
 ## 5. Veröffentlichen
 - Video nach `videos/<id>.mp4` kopieren, committen und pushen (`git -c push.negotiate=true push`). Öffentliche URL: `https://raw.githubusercontent.com/Iboprofx/bulle-und-bagger/main/videos/<id>.mp4` – vor dem Einplanen mit `curl -sI` prüfen (200). (GitHub-Releases sind in Scheduled-Sessions gesperrt.)
 - Metricool (Brand `bulleundbagger`, blogId 8265727): **`createScheduledPost` mit `draft: true`** – als Entwurf zum Slot-Termin ablegen; Ibis plant/veröffentlicht selbst. (`createScheduledPostForReview` geht im Free-Plan nicht: 403.) Nie ohne `draft: true` einplanen.
-  - **Slots:** täglich 08:00, 12:30 und 18:00 Europe/Berlin (Test, welche Uhrzeit besser läuft). Termin = der früheste Slot ab jetzt (mind. 45 Min. in der Zukunft), der im Backlog noch nicht als `posted_for` belegt ist. Pro Slot genau ein Post.
-  - In den Backlog `posted_for` als `YYYY-MM-DD HH:MM` und `slot` (`morgens`/`mittags`/`abends`) schreiben – für die spätere Auswertung nach Uhrzeit.
+  - **Slots (Strategie):** morgens IG/TT/YT 07:00 + Facebook 09:30 (zwei Entwürfe), mittags 12:00 (alle vier), abends 18:00 (alle vier), Europe/Berlin. Termin = frühester Slot ab jetzt (mind. 45 Min. in der Zukunft), der in `content/videolog.csv` noch nicht belegt ist. Pro Slot genau ein Video.
+  - In den Backlog `posted_for` und `slot` schreiben **und** eine Zeile in `content/videolog.csv` (Format siehe Strategie) mit neuer ID `BB-NNN`.
   - providers: instagram (REEL, isAiGenerated true), tiktok (isAigc true), youtube (type short, title = Hook, madeForKids false, isAiGeneratedContent true, category EDUCATION), facebook (REEL) – Facebook nur, wenn in `getBrandSettings` verbunden.
-  - Text: 1–2 Sätze + 4–6 Hashtags + „Keine Steuer-, Anlage- oder Finanzierungsberatung. Vereinfachte Beispielrechnung.“
+  - Text: **Caption-Vorlage aus `docs/STRATEGIE.md`** (Zeile 1 = Hook-Frage ohne Antwort, App-Satz, 3–5 Hashtags ohne Spoiler, Hinweis). YouTube-/TikTok-Titel = Hook-Frage ohne Antwort. Vorher Antwort-Check auf Titel, Caption-Zeile 1 und Hashtags.
 - Backlog: `status: "scheduled"`, `video`, `posted_for` (Datum), Metricool-`plannerUrl`.
 
 ## 6. Abschluss
 - `git add content videos && git commit -m "Short <id>" && git -c push.negotiate=true push` (Specs, Backlog, fertiges Video; keine Einzel-Audios).
-- Kurze Meldung an Ibis: Thema, Link zum Video, Metricool-Link zum Entwurf.
+- Kurze Meldung an Ibis: BB-ID, Hook + Hook-Typ, Slot, Link zum Video, Metricool-Link(s) zum Entwurf, Ergebnis Antwort-Check.
