@@ -333,15 +333,36 @@ export const cashflowDuration = (p: CashflowProps) => {
 };
 
 // Untertitel oben (unten liegt die Plattform-UI)
+// Große Untertitel: 3–4 Wörter gleichzeitig, zeitlich grob an der Stimme (Silben ≈ Zeichen), Zahlen gelb
+const chunkWords = (text: string, max = 4) => {
+  const w = text.split(/\s+/).filter(Boolean);
+  const out: string[] = [];
+  let cur: string[] = [];
+  w.forEach((x) => {
+    cur.push(x);
+    const end = /[.!?:;,–]$/.test(x) || x === '–';
+    if (cur.length >= max || (end && cur.length >= 2)) { out.push(cur.join(' ')); cur = []; }
+  });
+  if (cur.length) out.push(cur.join(' '));
+  return out;
+};
 export const Caption: React.FC<{line: Line; dur: number}> = ({line, dur}) => {
   const f = useCurrentFrame();
-  const o = interpolate(f, [0, 5, dur - 5, dur], [0, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
-  const color = line.speaker === 'Bulle' ? C.orange : '#ffd23f';
+  const chunks = chunkWords(line.text);
+  const weights = chunks.map((c) => c.replace(/\s/g, '').length + 3);
+  const total = weights.reduce((a, b) => a + b, 0);
+  let acc = 0, idx = chunks.length - 1;
+  for (let k = 0; k < chunks.length; k++) { acc += weights[k]; if (f < (acc / total) * dur) { idx = k; break; } }
+  const startK = (weights.slice(0, idx).reduce((a, b) => a + b, 0) / total) * dur;
+  const pop = interpolate(f - startK, [0, 4], [0.85, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  const o = interpolate(f, [dur - 3, dur], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
   return (
-    <div style={{position: 'absolute', top: 215, left: 60, right: 60, display: 'flex', justifyContent: 'center', opacity: o}}>
-      <div style={{fontFamily: FONT, background: 'rgba(0,0,0,0.35)', borderRadius: 28, padding: '18px 30px', textAlign: 'center', maxWidth: 940}}>
-        <span style={{color, fontSize: 34, fontWeight: 800, marginRight: 12}}>{line.speaker}:</span>
-        <span style={{color: C.white, fontSize: 40, fontWeight: 600, lineHeight: 1.25}}>{line.text}</span>
+    <div style={{position: 'absolute', top: 1360, left: 50, right: 50, display: 'flex', justifyContent: 'center', opacity: o}}>
+      <div style={{fontFamily: FONT, textAlign: 'center', fontSize: 82, fontWeight: 900, lineHeight: 1.08, color: C.white, transform: `scale(${pop})`,
+        textShadow: '0 0 6px #000, 0 6px 18px rgba(0,0,0,0.9), 3px 3px 0 #000, -3px -3px 0 #000, 3px -3px 0 #000, -3px 3px 0 #000'}}>
+        {chunks[idx].split(' ').map((w, k) => (
+          <span key={k} style={{color: /\d/.test(w) ? '#ffd23f' : C.white}}>{w}{' '}</span>
+        ))}
       </div>
     </div>
   );

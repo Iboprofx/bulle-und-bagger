@@ -12,8 +12,10 @@ export type Scene =
   | {type: 'compare'; lines: Line[]; title: string; items: {label: string; value: string; color: string; sub?: string; at: number}[]}
   | {type: 'tip'; lines: Line[]; title: string; bullets: string[]; revealAt?: number; badge?: string; badgeColor?: string; icon?: string}
   | {type: 'jingle'; lines: Line[]; variant: 'stinger' | 'full'; dur: number}
+  | {type: 'debt'; lines: Line[]; title: string; start: number; from: number; to: number; a: DebtSide; b: DebtSide; note?: string}
   | {type: 'cta'; lines: Line[]; text: string};
 
+export type DebtSide = {label: string; values: number[]; color: string; dig: number};
 export type ShortProps = {scenes: Scene[]; url: string};
 
 const GAP = 6;
@@ -71,7 +73,7 @@ const ContractHook: React.FC<{s: Extract<Scene, {type: 'hook'}>}> = ({s}) => {
         <OffthreadVideo src={staticFile(s.clip)} startFrom={Math.round((s.clipStart || 0) * fps)} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} />
       </AbsoluteFill>
       <AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', transform: `scale(${push})`}}>
-        <div style={{width: 860, background: '#f6f1e6', borderRadius: 14, padding: '56px 60px 50px', transform: 'rotate(-2deg)', boxShadow: '0 40px 90px rgba(0,0,0,0.7)', color: '#1d2433', position: 'relative', marginTop: 60}}>
+        <div style={{width: 860, background: '#f6f1e6', borderRadius: 14, padding: '56px 60px 50px', transform: 'rotate(-2deg)', boxShadow: '0 40px 90px rgba(0,0,0,0.7)', color: '#1d2433', position: 'relative', marginTop: -170}}>
           <div style={{fontSize: 30, letterSpacing: 6, fontWeight: 800, color: '#6b7280'}}>{c.bank || 'BANK'}</div>
           <div style={{fontSize: 62, fontWeight: 900, marginTop: 6, marginBottom: 30}}>{c.title}</div>
           {c.rows.map(([k, v], i) => {
@@ -228,7 +230,47 @@ const Tip: React.FC<{s: Extract<Scene, {type: 'tip'}>}> = ({s}) => {
   );
 };
 
+
+// Bagger-Duell: wie viel vom Schuldenberg ist schon abgetragen? Balken wachsen Jahr für Jahr, Bagger baggert oben drauf (dig = Größe/Tempo)
+const eur = (v: number) => Math.round(v).toLocaleString('de-DE') + ' €';
+const Debt: React.FC<{s: Extract<Scene, {type: 'debt'}>}> = ({s}) => {
+  const f = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const n = s.a.values.length - 1;
+  const t = interpolate(f, [s.from, s.to], [0, n], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  const yr = Math.floor(t);
+  const val = (v: number[]) => v[Math.min(yr, n)] + (v[Math.min(yr + 1, n)] - v[Math.min(yr, n)]) * (t - yr);
+  const a0 = spring({frame: f, fps, config: {damping: 12}});
+  const maxPaid = Math.max(s.start - s.a.values[n], s.start - s.b.values[n]);
+  const H = 390, BOTTOM = 1170;
+  const side = (d: DebtSide, x: number) => {
+    const rest = val(d.values);
+    const paid = s.start - rest;
+    const h = Math.max(8, (paid / maxPaid) * H);
+    const wob = Math.sin(f * (0.3 + 0.35 * d.dig)) * (3 + 8 * d.dig);
+    const size = 100 + 110 * d.dig;
+    return (
+      <div style={{position: 'absolute', left: x - 170, width: 340, top: 0, height: '100%'}}>
+        <div style={{position: 'absolute', top: BOTTOM - h, left: 50, width: 240, height: h, background: `linear-gradient(180deg, ${d.color}, rgba(255,255,255,0.08))`, borderRadius: '24px 24px 12px 12px', boxShadow: `0 0 50px ${d.color}55`}} />
+        <Img src={staticFile('bagger.png')} style={{position: 'absolute', left: 170 - size / 2, top: BOTTOM - h - size + 14, width: size, height: size, borderRadius: 999, objectFit: 'cover', objectPosition: 'top', border: `5px solid ${C.yellow}`, transform: `rotate(${wob}deg)`}} />
+        <div style={{position: 'absolute', top: BOTTOM - h - size - 72, width: 340, textAlign: 'center', color: d.color, fontSize: 58, fontWeight: 900}}>{eur(paid)}</div>
+        <div style={{position: 'absolute', top: BOTTOM + 16, width: 340, textAlign: 'center', color: C.white, fontSize: 38, fontWeight: 800}}>{d.label}</div>
+        <div style={{position: 'absolute', top: BOTTOM + 64, width: 340, textAlign: 'center', color: C.muted, fontSize: 32, fontWeight: 600}}>Rest: {eur(rest)}</div>
+      </div>
+    );
+  };
+  return (
+    <AbsoluteFill style={{fontFamily: FONT, opacity: a0}}>
+      <div style={{position: 'absolute', top: 300, width: '100%', textAlign: 'center', color: C.white, fontSize: 58, fontWeight: 800, whiteSpace: 'pre-line'}}>{s.title}</div>
+      <div style={{position: 'absolute', top: 360, width: '100%', textAlign: 'center', color: C.yellow, fontSize: 84, fontWeight: 900}}>Jahr {Math.min(n, Math.round(t))}</div>
+      {side(s.a, 290)}
+      {side(s.b, 790)}
+    </AbsoluteFill>
+  );
+};
+
 const SceneView: React.FC<{s: Scene; url: string}> = ({s, url}) => {
+  if (s.type === 'debt') return <Debt s={s} />;
   if (s.type === 'jingle') return s.variant === 'full' ? <Jingle {...jingleDefaults} /> : <JingleStinger />;
   if (s.type === 'hook') return <Hook s={s} />;
   if (s.type === 'number') return <NumberScene s={s} />;

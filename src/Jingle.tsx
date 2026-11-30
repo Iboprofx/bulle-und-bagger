@@ -45,7 +45,7 @@ export const Jingle: React.FC<JingleProps> = ({audio, t1, t2, t3}) => {
         </AbsoluteFill>
       )}
       <AbsoluteFill style={{background: '#fff', opacity: flash}} />
-      <Audio src={staticFile(audio)} />
+      <Audio src={staticFile(audio)} volume={0.47} />
     </AbsoluteFill>
   );
 };
@@ -67,7 +67,7 @@ export const JingleStinger: React.FC<{audio?: string; from?: number}> = ({audio 
         </div>
       </AbsoluteFill>
       <AbsoluteFill style={{background: '#fff', opacity: flash}} />
-      <Audio src={staticFile(audio)} startFrom={Math.round(from * fps)} volume={vol} />
+      <Audio src={staticFile(audio)} startFrom={Math.round(from * fps)} volume={(fr) => 0.47 * vol(fr)} />
     </AbsoluteFill>
   );
 };
