@@ -4,7 +4,8 @@ Ein Lauf erzeugt **ein** Short aus der nächsten offenen Idee und plant es in Me
 
 ## 0. Setup (jede frische Session)
 ```bash
-git clone https://github.com/Iboprofx/bulle-und-bagger.git && cd bulle-und-bagger
+# Repo zuerst mit add_repo(owner=Iboprofx, repo=bulle-und-bagger, access=push) anhängen
+git clone --depth 1 https://github.com/Iboprofx/bulle-und-bagger.git && cd bulle-und-bagger
 npm ci
 pip install --break-system-packages -q faster-whisper   # nur falls eine Folge transkribiert werden muss
 ```
@@ -34,12 +35,12 @@ Regeln:
 - 6–8 Kontrollbilder mit `ffmpeg -i … -ss <t> -frames:v 1` ziehen und ansehen: Text überlappt nicht, Zahlen erscheinen zur richtigen Zeit, keine leeren Szenen.
 
 ## 5. Veröffentlichen
-- Video als Asset an ein GitHub-Release hängen: `gh release create <id> out/<id>.mp4 -R Iboprofx/bulle-und-bagger --title "<id>" --notes "<Hook>"`; öffentliche URL: `https://github.com/Iboprofx/bulle-und-bagger/releases/download/<id>/<id>.mp4`.
+- Video nach `videos/<id>.mp4` kopieren, committen und pushen (`git -c push.negotiate=true push`). Öffentliche URL: `https://raw.githubusercontent.com/Iboprofx/bulle-und-bagger/main/videos/<id>.mp4` – vor dem Einplanen mit `curl -sI` prüfen (200). (GitHub-Releases sind in Scheduled-Sessions gesperrt.)
 - Metricool (Brand `bulleundbagger`, blogId 8265727): **`createScheduledPostForReview`** (Freigabe durch Ibis), Termin heute 18:00 Europe/Berlin (liegt es in der Vergangenheit: morgen 18:00).
   - providers: instagram (REEL, isAiGenerated true), tiktok (isAigc true), youtube (type short, title = Hook, madeForKids false, isAiGeneratedContent true, category EDUCATION), facebook (REEL) – Facebook nur, wenn in `getBrandSettings` verbunden.
   - Text: 1–2 Sätze + 4–6 Hashtags + „Keine Steuer-, Anlage- oder Finanzierungsberatung. Vereinfachte Beispielrechnung.“
 - Backlog: `status: "scheduled"`, `video`, `posted_for` (Datum), Metricool-`plannerUrl`.
 
 ## 6. Abschluss
-- `git add content && git commit -m "Short <id>" && git push` (Specs + Backlog, keine Audio/Videos).
+- `git add content videos && git commit -m "Short <id>" && git -c push.negotiate=true push` (Specs, Backlog, fertiges Video; keine Einzel-Audios).
 - Kurze Meldung an Ibis: Thema, Link zum Video, Metricool-Link zur Freigabe.
