@@ -1,0 +1,30 @@
+{
+  "url": "immoevaluator.de",
+  "scenes": [
+    {"type": "hook", "lines": [{"src": "vo/e079-4-1.mp3", "speaker": "Bagger", "text": "Die Wohnung ist schon vermietet – perfekt, oder?", "dur": 2.45}],
+     "text": "SCHON\nVERMIETET?", "clip": "hf/bagger.mp4", "clipStart": 3.2},
+    {"type": "number", "lines": [
+      {"src": "vo/e079-4-2.mp3", "speaker": "Bulle", "text": "Nicht so schnell. Der Mieter zahlt 1.000 € – üblich sind im Viertel eher 750 €.", "dur": 5.32},
+      {"src": "vo/e079-4-3.mp3", "speaker": "Bagger", "text": "Ist doch gut für mich?", "dur": 1.01}],
+     "label": "Miete laut Exposé", "value": "1.000 €", "color": "#ffcc00",
+     "sub": "ortsüblich: ca. 750 €", "revealAt": 45},
+    {"type": "compare", "lines": [
+      {"src": "vo/e079-4-4.mp3", "speaker": "Bulle", "text": "Nur solange er bleibt. Bei 240.000 € Kaufpreis sind das 5 % Bruttorendite. Mit der üblichen Miete nur 3,75 %.", "dur": 8.8}],
+     "title": "240.000 € Kaufpreis –\nwelche Rendite?",
+     "items": [
+      {"label": "Mit 1.000 € Miete", "value": "5,0 %", "color": "#34d399", "sub": "12.000 € / 240.000 €", "at": 95},
+      {"label": "Mit 750 € Miete", "value": "3,75 %", "color": "#ff6b6b", "sub": "9.000 € / 240.000 €", "at": 190}]},
+    {"type": "number", "lines": [
+      {"src": "vo/e079-4-5.mp3", "speaker": "Bagger", "text": "Und was heißt das für den Kaufpreis?", "dur": 2.06},
+      {"src": "vo/e079-4-6.mp3", "speaker": "Bulle", "text": "Für 5 % dürfte sie nur 180.000 € kosten. Du zahlst 60.000 € zu viel.", "dur": 5.61}],
+     "label": "Bei 5 % Rendite zu viel bezahlt:", "value": "60.000 €", "color": "#ff6b6b",
+     "sub": "240.000 € statt 180.000 €", "revealAt": 150},
+    {"type": "tip", "lines": [
+      {"src": "vo/e079-4-7.mp3", "speaker": "Bulle", "text": "Darum: Miete mit dem Mietspiegel vergleichen und vor dem Kauf einen unabhängigen Gutachter holen.", "dur": 5.25}],
+     "title": "Vor dem Kauf\nprüfen",
+     "bullets": ["Miete mit Mietspiegel vergleichen", "Mietvertrag & Mietbeginn ansehen", "Unabhängigen Gutachter holen"],
+     "revealAt": 30},
+    {"type": "cta", "lines": [{"src": "vo/e079-4-8.mp3", "speaker": "Bagger", "text": "Rechne die Rendite mit echter Miete in unserer App. Link im Profil.", "dur": 3.47}],
+     "text": "Rechne die Rendite mit\nechter Miete in unserer App."}
+  ]
+}
