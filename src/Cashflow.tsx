@@ -305,7 +305,7 @@ export const Cta: React.FC<{p: CashflowProps}> = ({p}) => {
     <AbsoluteFill style={{justifyContent: 'center', alignItems: 'center', fontFamily: FONT, gap: 50}}>
       <Img src={staticFile('maskottchen_rund.png')} style={{width: 520, height: 520, borderRadius: 999, transform: `scale(${pop})`, boxShadow: `0 0 0 10px ${C.orange}`}} />
       <div style={{color: C.white, fontSize: 70, fontWeight: 700, textAlign: 'center', whiteSpace: 'pre-line', lineHeight: 1.2, opacity: pop}}>{p.ctaText}</div>
-      <div style={{background: C.orange, color: C.bg1, fontSize: 62, fontWeight: 800, padding: '22px 56px', borderRadius: 999, transform: `scale(${urlIn})`}}>{p.url}</div>
+      {p.url ? <div style={{background: C.orange, color: C.bg1, fontSize: 62, fontWeight: 800, padding: '22px 56px', borderRadius: 999, transform: `scale(${urlIn})`}}>{p.url}</div> : null}
     </AbsoluteFill>
   );
 };

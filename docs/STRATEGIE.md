@@ -23,6 +23,7 @@ Bei Widerspruch zum RUNBOOK gilt diese Datei, außer bei Technik (Render, Upload
 - Alle 2–3 s ein sinnvoller Bildwechsel; das Bild zeigt immer, worüber gesprochen wird. Ein Gedanke pro Video.
 - **Erstes Bild (Standard = Variante A):** Problem, Objekt oder Zahl füllt ≥ 60 % der Fläche; eine Figur handelt direkt damit (Bulle stoppt Vertrag, Bagger kippt Rechnungen aus). Niemand posiert, winkt oder stellt sich vor.
 - Bulle prüft Geldfluss, Finanzierung, Rendite, Steuern. Bagger prüft Haus, Zustand, laufende Kosten, Unterlagen. Eine Figur stellt die Frage des Zuschauers, die andere findet Hinweise; wer mehr weiß, wechselt. Keine Figur ist dauerhaft dumm. Jede Zeile bringt Hinweis, Widerspruch, Irrtum oder Folge – kein Small Talk.
+- In der Spec `"url": ""` setzen – dann zeigt die `cta`-Szene keine URL-Pille, nur die Frage an die Zuschauer.
 - **Kein gesprochener App-Aufruf, kein Follow-Aufruf, kein „Link im Profil“ im Video.** Die App steht nur in Caption und Profil (bis zum CTA-Test T4).
 - Untertitel Wort für Wort bzw. wie bisher in kurzen Häppchen (nicht ändern während der Vorbereitungsphase). Texte im Bild 2–4 Wörter.
 - Lesezonen freihalten: oben 300 px, unten 500 px, links 50 px, rechts in den unteren 850 px 200 px.
