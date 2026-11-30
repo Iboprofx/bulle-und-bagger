@@ -1,6 +1,6 @@
 # Bulle & Bagger – täglicher Lauf
 
-Ein Lauf erzeugt **ein** Short aus der nächsten offenen Idee und plant es in Metricool ein.
+Ein Lauf erzeugt **ein** Short aus der nächsten offenen Idee und plant es in Metricool ein. Es gibt drei Läufe pro Tag (Slots morgens, mittags, abends).
 
 ## 0. Setup (jede frische Session)
 ```bash
@@ -36,7 +36,9 @@ Regeln:
 
 ## 5. Veröffentlichen
 - Video nach `videos/<id>.mp4` kopieren, committen und pushen (`git -c push.negotiate=true push`). Öffentliche URL: `https://raw.githubusercontent.com/Iboprofx/bulle-und-bagger/main/videos/<id>.mp4` – vor dem Einplanen mit `curl -sI` prüfen (200). (GitHub-Releases sind in Scheduled-Sessions gesperrt.)
-- Metricool (Brand `bulleundbagger`, blogId 8265727): **`createScheduledPostForReview`** (Freigabe durch Ibis), Termin: der nächste Tag ab heute, für den im Backlog noch kein Eintrag mit `posted_for` steht, jeweils 18:00 Europe/Berlin (ist heute schon belegt oder 18:00 vorbei → nächster freier Tag). Nie zwei Posts am selben Tag.
+- Metricool (Brand `bulleundbagger`, blogId 8265727): **`createScheduledPostForReview`** (Freigabe durch Ibis).
+  - **Slots:** täglich 08:00, 12:30 und 18:00 Europe/Berlin (Test, welche Uhrzeit besser läuft). Termin = der früheste Slot ab jetzt (mind. 45 Min. in der Zukunft), der im Backlog noch nicht als `posted_for` belegt ist. Pro Slot genau ein Post.
+  - In den Backlog `posted_for` als `YYYY-MM-DD HH:MM` und `slot` (`morgens`/`mittags`/`abends`) schreiben – für die spätere Auswertung nach Uhrzeit.
   - providers: instagram (REEL, isAiGenerated true), tiktok (isAigc true), youtube (type short, title = Hook, madeForKids false, isAiGeneratedContent true, category EDUCATION), facebook (REEL) – Facebook nur, wenn in `getBrandSettings` verbunden.
   - Text: 1–2 Sätze + 4–6 Hashtags + „Keine Steuer-, Anlage- oder Finanzierungsberatung. Vereinfachte Beispielrechnung.“
 - Backlog: `status: "scheduled"`, `video`, `posted_for` (Datum), Metricool-`plannerUrl`.
