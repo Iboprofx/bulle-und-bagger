@@ -2,6 +2,12 @@
  "url": "immoevaluator.de",
  "scenes": [
   {
+   "type": "jingle",
+   "lines": [],
+   "variant": "full",
+   "dur": 6.1
+  },
+  {
    "type": "hook",
    "lines": [
     {
@@ -47,12 +53,6 @@
     "highlightRow": 3,
     "highlightAt": 104
    }
-  },
-  {
-   "type": "jingle",
-   "lines": [],
-   "variant": "stinger",
-   "dur": 2.4
   },
   {
    "type": "tip",
@@ -171,12 +171,6 @@
     }
    ],
    "text": "Stell deine Angebote in\nunserer App nebeneinander."
-  },
-  {
-   "type": "jingle",
-   "lines": [],
-   "variant": "full",
-   "dur": 6.1
   }
  ]
 }

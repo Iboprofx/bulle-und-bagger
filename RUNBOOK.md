@@ -17,14 +17,14 @@ Rendern: `npx remotion render src/index.ts Short out/<id>.mp4 --props=content/sh
 - Keine offene Idee mehr → nächste Folge aus `https://immocation.podigee.io/feed/mp3` (älteste, deren Nummer nicht in `episodes_done` steht; Feed per WebFetch lesen, MP3 per curl laden), mit `python3 pipeline/transcribe.py ep.mp3 ep.txt` transkribieren (dauert ~9 Min. pro 34 Min. Audio), 5–8 neue Ideen in den Backlog schreiben, Folge in `episodes_done` eintragen.
 
 ## 2. Skript schreiben
-Format wie `content/shorts/e079-6.json` (Ibis' Vorgabe 30.11.), 45–60 s:
-1. `hook` (Szenen-Hook, s. u.) – 2 Zeilen
-2. `jingle` variant `stinger` (dur 2.4) – kurzes „Bulle und Bagger!“ mit Logo
-3. **Problem** zuerst erklären: `tip` mit `badge: "DAS PROBLEM"`, `badgeColor: "#ff6b6b"`, `icon: "!"` – Bulle sagt in 1 Zeile klar, worum es geht und warum es ein Problem ist („Das Problem: …“)
-4. **Rechnung/Erklärung**: `compare` (Titel beginnt mit „Die Rechnung:“) und 1–2 `number`
+Format wie `content/shorts/e079-6.json` (Ibis' Vorgabe 30.11., Reihenfolge fest), ca. 45–55 s:
+1. `jingle` variant `full` (dur 6.1) – **immer ganz am Anfang**: „Bulle rechnet, Bagger checkt – Bulle und Bagger!“ (`public/jingle/jingle_v1.mp3`, Musik wird automatisch geduckt)
+2. **Einstieg**: `hook` (Szenen-Hook, s. u.) – 2 Zeilen
+3. **Problem**: `tip` mit `badge: "DAS PROBLEM"`, `badgeColor: "#ff6b6b"`, `icon: "!"` – Bulle sagt in 1 Zeile klar, worum es geht und warum es ein Problem ist („Das Problem: …“)
+4. **Rechnung**: `compare` (Titel beginnt mit „Die Rechnung:“) und 1–2 `number`
 5. **Lösung**: `tip` mit `badge: "DIE LÖSUNG"`
-6. `cta`
-7. `jingle` variant `full` (dur 6.1) – Sonic Logo „Bulle rechnet, Bagger checkt – Bulle und Bagger!“ (`public/jingle/jingle_v1.mp3`, Musik wird automatisch geduckt)
+6. **Schluss**: `cta`
+Kein weiterer Jingle im Video.
 Regeln:
 - Nur das **Thema** aus dem Podcast übernehmen. Keine Zitate, keine Nacherzählung von Fällen, **eigene Beispielzahlen**.
 - Rechnungen nachrechnen (Python), Steuer-/Rechtsregeln per WebSearch auf den aktuellen Stand prüfen. Im Zweifel Idee überspringen (`status: "skipped"`, Grund notieren).

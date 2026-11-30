@@ -252,7 +252,7 @@ export const Short: React.FC<ShortProps> = (p) => {
       <Background />
       {blocks.map(({s, from, len}, i) => (
         <Sequence key={i} from={from} durationInFrames={len}>
-          <Fade dur={len} noIn={i === 0 && s.type === 'hook' && (!!s.kicker || !!s.contract)}>
+          <Fade dur={len} noIn={i === 0}>
             <SceneView s={s} url={p.url} />
           </Fade>
         </Sequence>

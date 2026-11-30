@@ -10,7 +10,7 @@ export const jingleDefaults: JingleProps = {audio: 'jingle/jingle_v1.mp3', t1: 0
 const Half: React.FC<{img: string; label: string; color: string; side: 'left' | 'right'; at: number}> = ({img, label, color, side, at}) => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
-  const p = spring({frame: f - at, fps, config: {damping: 11, mass: 0.7}});
+  const p = spring({frame: f - at + 5, fps, config: {damping: 11, mass: 0.7}});
   const x = interpolate(p, [0, 1], [side === 'left' ? -700 : 700, 0]);
   const beat = 1 + 0.04 * Math.max(0, Math.cos(((f - at) / 15) * Math.PI)); // Puls auf jedem Beat (0,5 s)
   return (
