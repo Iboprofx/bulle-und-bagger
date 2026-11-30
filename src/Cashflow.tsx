@@ -310,9 +310,9 @@ export const Cta: React.FC<{p: CashflowProps}> = ({p}) => {
   );
 };
 
-export const Fade: React.FC<{dur: number; children: React.ReactNode}> = ({dur, children}) => {
+export const Fade: React.FC<{dur: number; noIn?: boolean; children: React.ReactNode}> = ({dur, noIn, children}) => {
   const f = useCurrentFrame();
-  const o = interpolate(f, [0, 8, dur - 8, dur], [0, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  const o = interpolate(f, [0, 8, dur - 8, dur], [noIn ? 1 : 0, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
   return <AbsoluteFill style={{opacity: o}}>{children}</AbsoluteFill>;
 };
 

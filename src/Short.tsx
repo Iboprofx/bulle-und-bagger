@@ -6,7 +6,7 @@ const FONT = '"Inter Display", "Inter", sans-serif';
 const C = {white: '#fff', muted: 'rgba(255,255,255,0.65)', orange: '#ff8a2a', green: '#34d399', red: '#ff6b6b', yellow: '#ffcc00', card: 'rgba(255,255,255,0.09)', bg1: '#0b1838'};
 
 export type Scene =
-  | {type: 'hook'; lines: Line[]; text: string; clip: string; clipStart?: number}
+  | {type: 'hook'; lines: Line[]; text: string; clip: string; clipStart?: number; kicker?: string; kickerColor?: string; kickerAt?: number; tag?: string; sfx?: string}
   | {type: 'number'; lines: Line[]; label: string; from?: string; value: string; color?: string; sub?: string; revealAt?: number}
   | {type: 'compare'; lines: Line[]; title: string; items: {label: string; value: string; color: string; sub?: string; at: number}[]}
   | {type: 'tip'; lines: Line[]; title: string; bullets: string[]; revealAt?: number}
@@ -34,17 +34,66 @@ const SpeakerTag: React.FC<{who: 'Bulle' | 'Bagger'}> = ({who}) => {
   );
 };
 
+// *Wort* im Hook-Text wird gelb hervorgehoben
+const Highlight: React.FC<{text: string}> = ({text}) => (
+  <>
+    {text.split(/(\*[^*]+\*)/g).map((part, i) =>
+      part.startsWith('*') && part.endsWith('*') ? (
+        <span key={i} style={{color: C.yellow}}>{part.slice(1, -1)}</span>
+      ) : (
+        <React.Fragment key={i}>{part}</React.Fragment>
+      )
+    )}
+  </>
+);
+
 const Hook: React.FC<{s: Extract<Scene, {type: 'hook'}>}> = ({s}) => {
   const f = useCurrentFrame();
-  const {fps} = useVideoConfig();
-  const t = spring({frame: f - 4, fps, config: {damping: 10}});
+  const {fps, durationInFrames} = useVideoConfig();
+  if (!s.kicker) {
+    // Alte Variante (für ältere Specs)
+    const t = spring({frame: f - 4, fps, config: {damping: 10}});
+    return (
+      <AbsoluteFill style={{background: '#000'}}>
+        <OffthreadVideo src={staticFile(s.clip)} startFrom={Math.round((s.clipStart || 0) * fps)} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} />
+        <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(0,0,0,0.0) 40%, rgba(5,11,28,0.9) 100%)'}} />
+        <div style={{position: 'absolute', bottom: 330, left: 50, right: 50, textAlign: 'center', fontFamily: FONT, transform: `scale(${t})`}}>
+          <div style={{color: C.white, fontSize: 104, fontWeight: 900, lineHeight: 1.02, whiteSpace: 'pre-line', textShadow: '0 8px 30px rgba(0,0,0,0.8)'}}>{s.text}</div>
+        </div>
+      </AbsoluteFill>
+    );
+  }
+  // Neue Hook: Text steht ab Frame 0 (starkes erstes Bild), Kicker-Zahl knallt rein, Kamera-Push + Shake
+  const K = s.kickerAt ?? 9;
+  const stamp = interpolate(f, [0, 6], [1.12, 1], {extrapolateRight: 'clamp', easing: Easing.out(Easing.back(2))});
+  const kick = spring({frame: f - K, fps, config: {damping: 9, mass: 0.8}});
+  const kickScale = f < K ? 0 : interpolate(kick, [0, 1], [2.4, 1]);
+  const shakeAmt = interpolate(f, [K, K + 10], [16, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  const sx = f >= K ? Math.sin(f * 2.7) * shakeAmt : 0;
+  const sy = f >= K ? Math.cos(f * 3.3) * shakeAmt : 0;
+  const push = interpolate(f, [0, durationInFrames], [1.05, 1.2]);
+  const flash = f < K ? 0 : interpolate(f, [K, K + 4], [0.5, 0], {extrapolateRight: 'clamp'});
   return (
-    <AbsoluteFill style={{background: '#000'}}>
-      <OffthreadVideo src={staticFile(s.clip)} startFrom={Math.round((s.clipStart || 0) * fps)} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} />
-      <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(0,0,0,0.0) 40%, rgba(5,11,28,0.9) 100%)'}} />
-      <div style={{position: 'absolute', bottom: 330, left: 50, right: 50, textAlign: 'center', fontFamily: FONT, transform: `scale(${t})`}}>
-        <div style={{color: C.white, fontSize: 104, fontWeight: 900, lineHeight: 1.02, whiteSpace: 'pre-line', textShadow: '0 8px 30px rgba(0,0,0,0.8)'}}>{s.text}</div>
+    <AbsoluteFill style={{background: '#000', transform: `translate(${sx}px, ${sy}px)`}}>
+      <AbsoluteFill style={{transform: `scale(${push})`}}>
+        <OffthreadVideo src={staticFile(s.clip)} startFrom={Math.round((s.clipStart || 0) * fps)} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} />
+      </AbsoluteFill>
+      <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(0,0,0,0.0) 30%, rgba(5,11,28,0.92) 85%)'}} />
+      <div style={{position: 'absolute', bottom: 300, left: 40, right: 40, textAlign: 'center', fontFamily: FONT, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 22}}>
+        {s.tag && (
+          <div style={{background: C.red, color: C.white, fontWeight: 900, fontSize: 40, letterSpacing: 2, padding: '10px 28px', borderRadius: 12, transform: `scale(${stamp}) rotate(-2deg)`}}>{s.tag}</div>
+        )}
+        <div style={{color: C.white, fontSize: 112, fontWeight: 900, lineHeight: 1.0, whiteSpace: 'pre-line', textShadow: '0 8px 30px rgba(0,0,0,0.9)', transform: `scale(${stamp})`}}>
+          <Highlight text={s.text} />
+        </div>
+        <div style={{color: s.kickerColor || C.red, fontSize: (s.kicker.length > 10 ? 120 : 170), fontWeight: 900, lineHeight: 1, letterSpacing: -4, textShadow: '0 10px 40px rgba(0,0,0,0.9)', transform: `scale(${kickScale}) rotate(-3deg)`}}>{s.kicker}</div>
       </div>
+      <AbsoluteFill style={{background: '#fff', opacity: flash}} />
+      {s.sfx !== '' && (
+        <Sequence from={K}>
+          <Audio src={staticFile(s.sfx || 'sfx/bagger_slam.mp3')} volume={0.55} />
+        </Sequence>
+      )}
     </AbsoluteFill>
   );
 };
@@ -140,7 +189,7 @@ export const Short: React.FC<ShortProps> = (p) => {
       <Background />
       {blocks.map(({s, from, len}, i) => (
         <Sequence key={i} from={from} durationInFrames={len}>
-          <Fade dur={len}>
+          <Fade dur={len} noIn={i === 0 && s.type === 'hook' && !!s.kicker}>
             <SceneView s={s} url={p.url} />
           </Fade>
         </Sequence>

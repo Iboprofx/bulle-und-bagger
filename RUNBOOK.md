@@ -17,12 +17,18 @@ Rendern: `npx remotion render src/index.ts Short out/<id>.mp4 --props=content/sh
 - Keine offene Idee mehr → nächste Folge aus `https://immocation.podigee.io/feed/mp3` (älteste, deren Nummer nicht in `episodes_done` steht; Feed per WebFetch lesen, MP3 per curl laden), mit `python3 pipeline/transcribe.py ep.mp3 ep.txt` transkribieren (dauert ~9 Min. pro 34 Min. Audio), 5–8 neue Ideen in den Backlog schreiben, Folge in `episodes_done` eintragen.
 
 ## 2. Skript schreiben
-Format wie `content/shorts/e079-2.json`: Szenen `hook` → `number` → `compare` → `tip` → `cta`, 30–45 s, 7–9 Zeilen.
+Format wie `content/shorts/e079-6.json`: Szenen `hook` → `number` → `compare` → `tip` → `cta`, 30–45 s, 7–9 Zeilen.
 Regeln:
 - Nur das **Thema** aus dem Podcast übernehmen. Keine Zitate, keine Nacherzählung von Fällen, **eigene Beispielzahlen**.
 - Rechnungen nachrechnen (Python), Steuer-/Rechtsregeln per WebSearch auf den aktuellen Stand prüfen. Im Zweifel Idee überspringen (`status: "skipped"`, Grund notieren).
-- Hook ≤ 6 Wörter im Bild. Bulle = Finanzen, Bagger = Immobilie. Zahlen im Sprechtext ausschreiben („drei Komma vier Prozent“), im Untertitel als Ziffern.
-- Hook-Clip: `hf/bulle.mp4` (clipStart 1.2) wenn Bulle führt, `hf/bagger.mp4` (clipStart 3.2) wenn Bagger führt.
+- **Hook (die ersten 2 Sekunden entscheiden):**
+  - Keine weiche Frage („Schon vermietet?“), sondern eine harte Behauptung mit konkretem Betrag/Verlust oder Widerspruch – z. B. „Die kleinste Rate kann dich 78.000 € kosten“, „Dieser Fehler kostet dich 60.000 €“, „Die Bank sagt Ja – und du zahlst drauf“. Zahl muss aus der eigenen Beispielrechnung stammen (gerundet, „rund“).
+  - Sprechtext ≤ 12 Wörter, Spannung im ersten Satz, keine Einleitung.
+  - Spec-Felder (neue Hook-Optik): `text` ≤ 6 Wörter, Schlüsselwort mit `*…*` gelb markieren; `kicker` = der Betrag (z. B. „+78.000 €“, knallt nach ~0,3 s rein mit Shake + Flash + SFX); `tag` = kurzes rotes Label (z. B. „KREDIT-CHECK“, „KAUF-FALLE“); `sfx` = `sfx/bagger_slam.mp3` (Standard) oder `sfx/bulle_ding.wav`. Ohne `kicker` wird die alte Hook gerendert – immer `kicker` setzen.
+  - Hook-Clip ist nur 5 s lang: `clipStart` so wählen, dass clipStart + Hook-Dauer (+0,5 s) ≤ 5 s.
+  - Beispiel: `content/shorts/e079-6.json`.
+- Bulle = Finanzen, Bagger = Immobilie. Zahlen im Sprechtext ausschreiben („drei Komma vier Prozent“), im Untertitel als Ziffern.
+- Hook-Clip: `hf/bulle.mp4` wenn Bulle führt, `hf/bagger.mp4` wenn Bagger führt (clipStart nach obiger Regel; bei kurzen Hooks wie bisher 1.2 bzw. 3.2).
 - CTA immer auf die App: „… in unserer App. Link im Profil.“ – url `immoevaluator.de`.
 
 ## 3. Stimmen (ElevenLabs-Connector)

@@ -1,0 +1,31 @@
+{
+  "url": "immoevaluator.de",
+  "scenes": [
+    {"type": "hook", "lines": [{"src": "vo/e079-6-1.mp3", "speaker": "Bulle", "text": "Die kleinste Monatsrate kann dich rund 78.000 € mehr Zinsen kosten.", "dur": 4.38}],
+     "tag": "KREDIT-CHECK", "text": "Kleinste Rate,\n*teuerster* Kredit", "kicker": "+78.000 €", "kickerAt": 9,
+     "clip": "hf/bulle.mp4", "clipStart": 0, "sfx": "sfx/bagger_slam.mp3"},
+    {"type": "compare", "lines": [
+      {"src": "vo/e079-6-2.mp3", "speaker": "Bagger", "text": "Quatsch. Ich nehm einfach das Angebot mit der niedrigsten Rate.", "dur": 3.18},
+      {"src": "vo/e079-6-3.mp3", "speaker": "Bulle", "text": "Dann schau mal. 250.000 €: 3,3 % mit 1 % Tilgung – oder 3,5 % mit 2 %.", "dur": 8.38}],
+     "title": "250.000 € Darlehen –\nzwei Angebote",
+     "items": [
+      {"label": "A · 3,3 % Zins · 1 % Tilgung", "value": "896 €/Monat", "color": "#34d399", "sub": "kleinste Rate", "at": 185},
+      {"label": "B · 3,5 % Zins · 2 % Tilgung", "value": "1.146 €/Monat", "color": "#ffcc00", "sub": "250 € mehr pro Monat", "at": 275}]},
+    {"type": "number", "lines": [
+      {"src": "vo/e079-6-4.mp3", "speaker": "Bulle", "text": "Bleibt der Zins gleich, bist du mit der kleinen Rate erst nach 44 Jahren schuldenfrei – statt nach 29.", "dur": 6.16}],
+     "label": "Schuldenfrei mit Angebot A nach", "value": "44 Jahren", "color": "#ff6b6b",
+     "sub": "statt 29 Jahren mit B\n(bei gleichbleibendem Zins)", "revealAt": 75},
+    {"type": "number", "lines": [
+      {"src": "vo/e079-6-5.mp3", "speaker": "Bagger", "text": "15 Jahre länger?! Und was kostet mich das?", "dur": 3.34},
+      {"src": "vo/e079-6-6a.mp3", "speaker": "Bulle", "text": "Rund 78.000 € mehr Zinsen.", "dur": 2.63}],
+     "label": "Mehr Zinsen bis schuldenfrei", "value": "77.814 €", "color": "#ff6b6b",
+     "sub": "225.808 € (A) statt 147.994 € (B)", "revealAt": 112},
+    {"type": "tip", "lines": [
+      {"src": "vo/e079-6-6b.mp3", "speaker": "Bulle", "text": "Darum: nie nur die Rate vergleichen – sondern Restschuld, Zinskosten und Laufzeit in einer Tabelle.", "dur": 6.03}],
+     "title": "Nie nur die\nRate vergleichen",
+     "bullets": ["Restschuld nach Zinsbindung", "Zinskosten bis schuldenfrei", "Laufzeit bis 0 €"],
+     "revealAt": 60},
+    {"type": "cta", "lines": [{"src": "vo/e079-6-7.mp3", "speaker": "Bagger", "text": "Stell deine Angebote in unserer App nebeneinander. Link im Profil.", "dur": 3.65}],
+     "text": "Stell deine Angebote in\nunserer App nebeneinander."}
+  ]
+}
