@@ -67,7 +67,10 @@
       "hook": "5 Finanzierungen, 1 Tabelle.",
       "lead": "Bulle",
       "core": "Varianten in einer Matrix vergleichen: Zins, Tilgung, Zinsbindung, Rate. Überleitung zur App.",
-      "status": "open"
+      "status": "review",
+      "video": "videos/e079-6.mp4",
+      "hook_new": "Kleinste Rate, teuerster Kredit (+78.000 €)",
+      "note": "Vorproduziert am 30.11. mit neuer Hook-Optik; wartet auf Ibis' Freigabe, noch nicht in Metricool."
     },
     {
       "id": "e079-7",
