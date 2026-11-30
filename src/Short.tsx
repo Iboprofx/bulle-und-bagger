@@ -258,7 +258,7 @@ const Debt: React.FC<{s: Extract<Scene, {type: 'debt'}>}> = ({s}) => {
         <div style={{position: 'absolute', top: BOTTOM - h, left: 50, width: 240, height: h, background: `linear-gradient(180deg, ${d.color}, rgba(255,255,255,0.08))`, borderRadius: '24px 24px 12px 12px', boxShadow: `0 0 50px ${d.color}55`}} />
         <Img src={staticFile('bagger.png')} style={{position: 'absolute', left: 170 - size / 2, top: BOTTOM - h - size + 14, width: size, height: size, borderRadius: 999, objectFit: 'cover', objectPosition: 'top', border: `5px solid ${C.yellow}`, transform: `rotate(${wob}deg)`}} />
         <div style={{position: 'absolute', top: BOTTOM - h - size - 72, width: 340, textAlign: 'center', color: d.color, fontSize: 58, fontWeight: 900}}>{eur(paid)}</div>
-        <div style={{position: 'absolute', top: BOTTOM + 16, width: 340, textAlign: 'center', color: C.white, fontSize: 38, fontWeight: 800}}>{d.label}</div>
+        <div style={{position: 'absolute', top: BOTTOM + 16, width: 340, textAlign: 'center', color: C.white, fontSize: 34, fontWeight: 800, whiteSpace: 'nowrap'}}>{d.label}</div>
         {!sum && <div style={{position: 'absolute', top: BOTTOM + 64, width: 340, textAlign: 'center', color: C.muted, fontSize: 32, fontWeight: 600}}>Rest: {eur(rest)}</div>}
       </div>
     );

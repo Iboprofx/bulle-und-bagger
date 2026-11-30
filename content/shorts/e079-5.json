@@ -1,30 +1,34 @@
 {
-  "url": "immoevaluator.de",
-  "scenes": [
-    {"type": "hook", "lines": [{"src": "vo/e079-5-1.mp3", "speaker": "Bulle", "text": "Deine Hausbank ist nicht immer die beste.", "dur": 2.32}],
-     "text": "HAUSBANK =\nBESTE BANK?", "clip": "hf/bulle.mp4", "clipStart": 1.2},
-    {"type": "number", "lines": [
-      {"src": "vo/e079-5-2.mp3", "speaker": "Bagger", "text": "Aber da hab ich doch seit 20 Jahren mein Konto!", "dur": 2.63},
-      {"src": "vo/e079-5-3.mp3", "speaker": "Bulle", "text": "Schön. Trotzdem bietet sie dir 3,9 % – eine andere Bank 3,5 %.", "dur": 5.14}],
-     "label": "Zins: Hausbank → andere Bank", "value": "3,9 → 3,5 %", "color": "#ffcc00",
-     "sub": "300.000 € Darlehen · 10 Jahre fest", "revealAt": 120},
-    {"type": "compare", "lines": [
-      {"src": "vo/e079-5-4.mp3", "speaker": "Bulle", "text": "Bei 300.000 € Darlehen und gleicher Rate hast du nach 10 Jahren bei der günstigeren Bank rund 12.800 € weniger Schulden.", "dur": 8.38}],
-     "title": "Gleiche Rate: 1.475 €/Monat\nRestschuld nach 10 Jahren",
-     "items": [
-      {"label": "Hausbank · 3,9 %", "value": "226.762 €", "color": "#ff6b6b", "sub": "Start: 2 % Tilgung", "at": 90},
-      {"label": "Andere Bank · 3,5 %", "value": "213.940 €", "color": "#34d399", "sub": "gleiche Rate → mehr Tilgung", "at": 170}]},
-    {"type": "number", "lines": [
-      {"src": "vo/e079-5-5.mp3", "speaker": "Bagger", "text": "Fast 13.000 € – nur fürs Vergleichen?", "dur": 3.18},
-      {"src": "vo/e079-5-6.mp3", "speaker": "Bulle", "text": "Genau. Und je nach Zinsbindung oder Beleihung liegt mal die eine, mal die andere Bank vorne.", "dur": 5.17}],
-     "label": "Weniger Restschuld nach 10 Jahren", "value": "12.822 €", "color": "#34d399",
-     "sub": "nur durch 0,4 %-Punkte weniger Zins", "revealAt": 15},
-    {"type": "tip", "lines": [
-      {"src": "vo/e079-5-7.mp3", "speaker": "Bulle", "text": "Darum: mindestens drei Angebote holen – mit gleicher Zinsbindung und gleicher Tilgung.", "dur": 5.17}],
-     "title": "Angebote fair\nvergleichen",
-     "bullets": ["Mindestens 3 Angebote holen", "Gleiche Zinsbindung & Tilgung", "Beleihung mitvergleichen"],
-     "revealAt": 30},
-    {"type": "cta", "lines": [{"src": "vo/e079-5-8.mp3", "speaker": "Bagger", "text": "Vergleiche deine Angebote in unserer App. Link im Profil.", "dur": 3.08}],
-     "text": "Vergleiche deine Angebote\nin unserer App."}
-  ]
+ "url": "immoevaluator.de",
+ "scenes": [
+  {"type": "hook", "lines": [
+    {"src": "vo/e079-5b-1.mp3", "speaker": "Bulle", "text": "Halt! Dieses Angebot deiner Hausbank kostet dich rund 36.000 € extra.", "dur": 5.17},
+    {"src": "vo/e079-5b-2.mp3", "speaker": "Bagger", "text": "Aber da bin ich seit 20 Jahren Kunde – die sind doch fair?", "dur": 3.47}],
+   "text": "", "kicker": "STOPP", "kickerAt": 4, "clip": "hf/bulle.mp4", "clipStart": 0, "sfx": "sfx/bagger_slam.mp3",
+   "contract": {"bank": "DEINE HAUSBANK", "title": "Finanzierungsangebot", "rows": [["Darlehen", "300.000 €"], ["Sollzins", "3,9 % p. a."], ["Monatsrate", "1.475 €"]], "highlightRow": 1, "highlightAt": 60}},
+  {"type": "compare", "lines": [
+    {"src": "vo/e079-5b-3.mp3", "speaker": "Bulle", "text": "Fair vielleicht. Aber eine andere Bank bietet dir 3,5 statt 3,9 %.", "dur": 5.51}],
+   "title": "300.000 € · gleiche Rate\n1.475 €/Monat",
+   "items": [
+    {"label": "Andere Bank", "value": "3,5 %", "color": "#34d399", "sub": "Sollzins p. a.", "at": 60},
+    {"label": "Deine Hausbank", "value": "3,9 %", "color": "#ff6b6b", "sub": "Sollzins p. a.", "at": 115}]},
+  {"type": "number", "lines": [
+    {"src": "vo/e079-5b-4.mp3", "speaker": "Bulle", "text": "Jetzt wird's teuer: Bei gleicher Rate zahlst du bei der Hausbank 2 Jahre länger ab.", "dur": 4.83}],
+   "label": "Länger abzahlen bei der Hausbank", "value": "+2 Jahre", "color": "#ff6b6b",
+   "sub": "27,8 statt 25,8 Jahre\n(bei gleichbleibendem Zins)", "revealAt": 85},
+  {"type": "debt", "lines": [
+    {"src": "vo/e079-5b-5.mp3", "speaker": "Bagger", "text": "Nur wegen 0,4 %?", "dur": 2.11},
+    {"src": "vo/e079-5b-6.mp3", "speaker": "Bulle", "text": "Ja. Nach 10 Jahren hast du bei der anderen Bank schon knapp 13.000 € mehr abbezahlt.", "dur": 5.25}],
+   "title": "Schon abbezahlt", "start": 300000, "from": 60, "to": 215,
+   "a": {"label": "Hausbank 3,9 %", "values": [300000, 293892, 287541, 280938, 274072, 266934, 259513, 251797, 243775, 235434, 226762], "color": "#ff6b6b", "dig": 0.3},
+   "b": {"label": "Andere Bank 3,5 %", "values": [300000, 292683, 285107, 277260, 269135, 260720, 252007, 242983, 233638, 223962, 213940], "color": "#34d399", "dig": 1}},
+  {"type": "number", "lines": [
+    {"src": "vo/e079-5b-7.mp3", "speaker": "Bulle", "text": "Bis zum Ende sind das 36.000 € mehr Zinsen. Treue ist okay – aber nur mit Vergleichsangebot.", "dur": 6.68}],
+   "label": "Mehr Zinsen bis schuldenfrei", "value": "36.226 €", "color": "#ff6b6b",
+   "sub": "191.771 € statt 155.545 €\n(bei gleichbleibendem Zins)", "revealAt": 20},
+  {"type": "cta", "lines": [
+    {"src": "vo/e079-5b-8.mp3", "speaker": "Bagger", "text": "Hol dir ein zweites Angebot und vergleich es in unserer App. Wann hast du zuletzt verglichen?", "dur": 4.51}],
+   "text": "Hol dir ein zweites Angebot –\nund vergleich in unserer App."},
+  {"type": "jingle", "lines": [], "variant": "full", "dur": 6.1}
+ ]
 }
