@@ -1,0 +1,30 @@
+{
+  "url": "immoevaluator.de",
+  "scenes": [
+    {"type": "hook", "lines": [{"src": "vo/e079-5-1.mp3", "speaker": "Bulle", "text": "Deine Hausbank ist nicht immer die beste.", "dur": 2.32}],
+     "text": "HAUSBANK =\nBESTE BANK?", "clip": "hf/bulle.mp4", "clipStart": 1.2},
+    {"type": "number", "lines": [
+      {"src": "vo/e079-5-2.mp3", "speaker": "Bagger", "text": "Aber da hab ich doch seit 20 Jahren mein Konto!", "dur": 2.63},
+      {"src": "vo/e079-5-3.mp3", "speaker": "Bulle", "text": "Schön. Trotzdem bietet sie dir 3,9 % – eine andere Bank 3,5 %.", "dur": 5.14}],
+     "label": "Zins: Hausbank → andere Bank", "value": "3,9 → 3,5 %", "color": "#ffcc00",
+     "sub": "300.000 € Darlehen · 10 Jahre fest", "revealAt": 120},
+    {"type": "compare", "lines": [
+      {"src": "vo/e079-5-4.mp3", "speaker": "Bulle", "text": "Bei 300.000 € Darlehen und gleicher Rate hast du nach 10 Jahren bei der günstigeren Bank rund 12.800 € weniger Schulden.", "dur": 8.38}],
+     "title": "Gleiche Rate: 1.475 €/Monat\nRestschuld nach 10 Jahren",
+     "items": [
+      {"label": "Hausbank · 3,9 %", "value": "226.762 €", "color": "#ff6b6b", "sub": "Start: 2 % Tilgung", "at": 90},
+      {"label": "Andere Bank · 3,5 %", "value": "213.940 €", "color": "#34d399", "sub": "gleiche Rate → mehr Tilgung", "at": 170}]},
+    {"type": "number", "lines": [
+      {"src": "vo/e079-5-5.mp3", "speaker": "Bagger", "text": "Fast 13.000 € – nur fürs Vergleichen?", "dur": 3.18},
+      {"src": "vo/e079-5-6.mp3", "speaker": "Bulle", "text": "Genau. Und je nach Zinsbindung oder Beleihung liegt mal die eine, mal die andere Bank vorne.", "dur": 5.17}],
+     "label": "Weniger Restschuld nach 10 Jahren", "value": "12.822 €", "color": "#34d399",
+     "sub": "nur durch 0,4 %-Punkte weniger Zins", "revealAt": 15},
+    {"type": "tip", "lines": [
+      {"src": "vo/e079-5-7.mp3", "speaker": "Bulle", "text": "Darum: mindestens drei Angebote holen – mit gleicher Zinsbindung und gleicher Tilgung.", "dur": 5.17}],
+     "title": "Angebote fair\nvergleichen",
+     "bullets": ["Mindestens 3 Angebote holen", "Gleiche Zinsbindung & Tilgung", "Beleihung mitvergleichen"],
+     "revealAt": 30},
+    {"type": "cta", "lines": [{"src": "vo/e079-5-8.mp3", "speaker": "Bagger", "text": "Vergleiche deine Angebote in unserer App. Link im Profil.", "dur": 3.08}],
+     "text": "Vergleiche deine Angebote\nin unserer App."}
+  ]
+}
