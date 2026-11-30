@@ -36,7 +36,7 @@ Regeln:
 
 ## 5. Veröffentlichen
 - Video nach `videos/<id>.mp4` kopieren, committen und pushen (`git -c push.negotiate=true push`). Öffentliche URL: `https://raw.githubusercontent.com/Iboprofx/bulle-und-bagger/main/videos/<id>.mp4` – vor dem Einplanen mit `curl -sI` prüfen (200). (GitHub-Releases sind in Scheduled-Sessions gesperrt.)
-- Metricool (Brand `bulleundbagger`, blogId 8265727): **`createScheduledPostForReview`** (Freigabe durch Ibis).
+- Metricool (Brand `bulleundbagger`, blogId 8265727): **`createScheduledPost` mit `draft: true`** – als Entwurf zum Slot-Termin ablegen; Ibis plant/veröffentlicht selbst. (`createScheduledPostForReview` geht im Free-Plan nicht: 403.) Nie ohne `draft: true` einplanen.
   - **Slots:** täglich 08:00, 12:30 und 18:00 Europe/Berlin (Test, welche Uhrzeit besser läuft). Termin = der früheste Slot ab jetzt (mind. 45 Min. in der Zukunft), der im Backlog noch nicht als `posted_for` belegt ist. Pro Slot genau ein Post.
   - In den Backlog `posted_for` als `YYYY-MM-DD HH:MM` und `slot` (`morgens`/`mittags`/`abends`) schreiben – für die spätere Auswertung nach Uhrzeit.
   - providers: instagram (REEL, isAiGenerated true), tiktok (isAigc true), youtube (type short, title = Hook, madeForKids false, isAiGeneratedContent true, category EDUCATION), facebook (REEL) – Facebook nur, wenn in `getBrandSettings` verbunden.
@@ -45,4 +45,4 @@ Regeln:
 
 ## 6. Abschluss
 - `git add content videos && git commit -m "Short <id>" && git -c push.negotiate=true push` (Specs, Backlog, fertiges Video; keine Einzel-Audios).
-- Kurze Meldung an Ibis: Thema, Link zum Video, Metricool-Link zur Freigabe.
+- Kurze Meldung an Ibis: Thema, Link zum Video, Metricool-Link zum Entwurf.
