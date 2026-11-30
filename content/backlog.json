@@ -43,11 +43,11 @@
       "core": "Warnzeichen bei Vertriebsimmobilien: überhöhte Miete, 'eingekaufte' Mieter. Gutachter vor dem Kauf.",
       "status": "scheduled",
       "video": "videos/e079-4.mp4",
-      "posted_for": "2026-11-30 12:30",
-      "slot": "mittags",
-      "draft": true,
+      "posted_for": "2026-11-30 14:20",
+      "slot": "extra",
+      "draft": false,
       "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8265727&openWithPostUuid=-208320841279061900",
-      "note": "30.11. nachmittags im neuen Format neu gebaut (alte Spec: e079-4-v1.json); alter Entwurf war in Metricool nicht mehr vorhanden, neu als Entwurf für 18:00 angelegt."
+      "note": "30.11. nachmittags im neuen Format neu gebaut (alte Spec: e079-4-v1.json); alter Entwurf war in Metricool nicht mehr vorhanden, neu als Entwurf für 18:00 angelegt. Von Ibis live freigegeben, direkt veröffentlicht 14:20."
     },
     {
       "id": "e079-5",
