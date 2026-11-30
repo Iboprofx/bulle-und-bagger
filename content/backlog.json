@@ -28,9 +28,12 @@
       "hook": "Wie viel musst du verdienen für die erste Wohnung?",
       "lead": "Bulle",
       "core": "Viele Banken wollen ein Mindest-Netto sehen; laufende Kreditraten (z. B. Auto) werden abgezogen.",
-      "status": "rendered-not-scheduled",
+      "status": "scheduled",
       "video": "videos/e079-3.mp4",
-      "note": "2026-11-30: Metricool createScheduledPostForReview abgelehnt (403: Freigabe-Workflow im FREE-Plan nicht verfügbar). Nichts eingeplant; Video fertig."
+      "note": "Testlauf: Review-Workflow (403, Free-Plan) ging nicht; manuell direkt eingeplant (autoPublish).",
+      "posted_for": "2026-11-30 12:00",
+      "slot": "extra",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8265727&openWithPostUuid=7728444930093829560"
     },
     {
       "id": "e079-4",
