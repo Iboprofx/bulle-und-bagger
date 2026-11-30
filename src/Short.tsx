@@ -6,7 +6,7 @@ const FONT = '"Inter Display", "Inter", sans-serif';
 const C = {white: '#fff', muted: 'rgba(255,255,255,0.65)', orange: '#ff8a2a', green: '#34d399', red: '#ff6b6b', yellow: '#ffcc00', card: 'rgba(255,255,255,0.09)', bg1: '#0b1838'};
 
 export type Scene =
-  | {type: 'hook'; lines: Line[]; text: string; clip: string; clipStart?: number; kicker?: string; kickerColor?: string; kickerAt?: number; tag?: string; sfx?: string}
+  | {type: 'hook'; lines: Line[]; text: string; clip: string; clipStart?: number; kicker?: string; kickerColor?: string; kickerAt?: number; tag?: string; sfx?: string; contract?: {bank?: string; title: string; rows: [string, string][]; highlightRow?: number; highlightAt?: number}}
   | {type: 'number'; lines: Line[]; label: string; from?: string; value: string; color?: string; sub?: string; revealAt?: number}
   | {type: 'compare'; lines: Line[]; title: string; items: {label: string; value: string; color: string; sub?: string; at: number}[]}
   | {type: 'tip'; lines: Line[]; title: string; bullets: string[]; revealAt?: number}
@@ -47,9 +47,69 @@ const Highlight: React.FC<{text: string}> = ({text}) => (
   </>
 );
 
+// Szenen-Hook: Vertrag liegt zur Unterschrift bereit, Unterschrift wird gezogen – STOPP-Stempel knallt drauf
+const ContractHook: React.FC<{s: Extract<Scene, {type: 'hook'}>}> = ({s}) => {
+  const f = useCurrentFrame();
+  const {fps, durationInFrames} = useVideoConfig();
+  const c = s.contract!;
+  const K = s.kickerAt ?? 10;
+  const H = c.highlightAt ?? 9999;
+  const sign = interpolate(f, [0, K], [0.15, 0.85], {extrapolateRight: 'clamp'});
+  const st = spring({frame: f - K, fps, config: {damping: 10, mass: 0.7}});
+  const stampScale = f < K ? 0 : interpolate(st, [0, 1], [3.2, 1]);
+  const shakeAmt = interpolate(f, [K, K + 12], [22, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  const sx = f >= K ? Math.sin(f * 2.7) * shakeAmt : 0;
+  const sy = f >= K ? Math.cos(f * 3.3) * shakeAmt : 0;
+  const flash = f < K ? 0 : interpolate(f, [K, K + 4], [0.5, 0], {extrapolateRight: 'clamp'});
+  const push = interpolate(f, [0, durationInFrames], [1.0, 1.08]);
+  const hl = spring({frame: f - H, fps, config: {damping: 12}});
+  return (
+    <AbsoluteFill style={{background: '#000', transform: `translate(${sx}px, ${sy}px)`, fontFamily: FONT}}>
+      <AbsoluteFill style={{transform: 'scale(1.1)', filter: 'blur(10px) brightness(0.45)'}}>
+        <OffthreadVideo src={staticFile(s.clip)} startFrom={Math.round((s.clipStart || 0) * fps)} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} />
+      </AbsoluteFill>
+      <AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', transform: `scale(${push})`}}>
+        <div style={{width: 860, background: '#f6f1e6', borderRadius: 14, padding: '56px 60px 50px', transform: 'rotate(-2deg)', boxShadow: '0 40px 90px rgba(0,0,0,0.7)', color: '#1d2433', position: 'relative', marginTop: 60}}>
+          <div style={{fontSize: 30, letterSpacing: 6, fontWeight: 800, color: '#6b7280'}}>{c.bank || 'BANK'}</div>
+          <div style={{fontSize: 62, fontWeight: 900, marginTop: 6, marginBottom: 30}}>{c.title}</div>
+          {c.rows.map(([k, v], i) => {
+            const isHl = c.highlightRow === i;
+            return (
+              <div key={i} style={{display: 'flex', justifyContent: 'space-between', fontSize: 44, padding: '16px 14px', borderBottom: '2px solid #d9d2c2', borderRadius: 10,
+                background: isHl ? `rgba(255,204,0,${0.55 * hl})` : 'transparent', transform: isHl ? `scale(${1 + 0.05 * hl})` : undefined}}>
+                <span style={{color: '#4b5563', fontWeight: 600}}>{k}</span>
+                <span style={{fontWeight: 900}}>{v}</span>
+              </div>
+            );
+          })}
+          <div style={{marginTop: 70, position: 'relative', height: 110}}>
+            <svg width="600" height="110" viewBox="0 0 600 110" style={{position: 'absolute', left: 0, top: 0}}>
+              <path d="M10 80 C 60 10, 90 100, 130 55 S 190 20, 210 70 S 270 95, 300 40 S 360 30, 380 75 S 450 90, 470 50 L 560 60" fill="none" stroke="#1e3a8a" strokeWidth="6" strokeLinecap="round"
+                pathLength={1} strokeDasharray="1" strokeDashoffset={1 - sign} />
+            </svg>
+            <div style={{position: 'absolute', bottom: 0, left: 0, right: 0, borderTop: '3px solid #1d2433', paddingTop: 8, fontSize: 26, color: '#6b7280'}}>Unterschrift Darlehensnehmer</div>
+          </div>
+          <div style={{position: 'absolute', left: 0, right: 0, top: '74%', display: 'flex', justifyContent: 'center'}}>
+            <div style={{transform: `scale(${stampScale}) rotate(-9deg)`, border: '14px solid #e11d2e', color: '#e11d2e', fontSize: 140, fontWeight: 900, letterSpacing: 8, padding: '0 40px', borderRadius: 24, background: 'rgba(246,241,230,0.55)', lineHeight: 1.15}}>
+              {s.kicker || 'STOPP'}
+            </div>
+          </div>
+        </div>
+      </AbsoluteFill>
+      <AbsoluteFill style={{background: '#fff', opacity: flash}} />
+      {s.sfx !== '' && (
+        <Sequence from={K}>
+          <Audio src={staticFile(s.sfx || 'sfx/bagger_slam.mp3')} volume={0.6} />
+        </Sequence>
+      )}
+    </AbsoluteFill>
+  );
+};
+
 const Hook: React.FC<{s: Extract<Scene, {type: 'hook'}>}> = ({s}) => {
   const f = useCurrentFrame();
   const {fps, durationInFrames} = useVideoConfig();
+  if (s.contract) return <ContractHook s={s} />;
   if (!s.kicker) {
     // Alte Variante (für ältere Specs)
     const t = spring({frame: f - 4, fps, config: {damping: 10}});
@@ -189,7 +249,7 @@ export const Short: React.FC<ShortProps> = (p) => {
       <Background />
       {blocks.map(({s, from, len}, i) => (
         <Sequence key={i} from={from} durationInFrames={len}>
-          <Fade dur={len} noIn={i === 0 && s.type === 'hook' && !!s.kicker}>
+          <Fade dur={len} noIn={i === 0 && s.type === 'hook' && (!!s.kicker || !!s.contract)}>
             <SceneView s={s} url={p.url} />
           </Fade>
         </Sequence>

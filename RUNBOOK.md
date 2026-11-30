@@ -21,12 +21,12 @@ Format wie `content/shorts/e079-6.json`: Szenen `hook` → `number` → `compare
 Regeln:
 - Nur das **Thema** aus dem Podcast übernehmen. Keine Zitate, keine Nacherzählung von Fällen, **eigene Beispielzahlen**.
 - Rechnungen nachrechnen (Python), Steuer-/Rechtsregeln per WebSearch auf den aktuellen Stand prüfen. Im Zweifel Idee überspringen (`status: "skipped"`, Grund notieren).
-- **Hook (die ersten 2 Sekunden entscheiden):**
-  - Keine weiche Frage („Schon vermietet?“), sondern eine harte Behauptung mit konkretem Betrag/Verlust oder Widerspruch – z. B. „Die kleinste Rate kann dich 78.000 € kosten“, „Dieser Fehler kostet dich 60.000 €“, „Die Bank sagt Ja – und du zahlst drauf“. Zahl muss aus der eigenen Beispielrechnung stammen (gerundet, „rund“).
-  - Sprechtext ≤ 12 Wörter, Spannung im ersten Satz, keine Einleitung.
-  - Spec-Felder (neue Hook-Optik): `text` ≤ 6 Wörter, Schlüsselwort mit `*…*` gelb markieren; `kicker` = der Betrag (z. B. „+78.000 €“, knallt nach ~0,3 s rein mit Shake + Flash + SFX); `tag` = kurzes rotes Label (z. B. „KREDIT-CHECK“, „KAUF-FALLE“); `sfx` = `sfx/bagger_slam.mp3` (Standard) oder `sfx/bulle_ding.wav`. Ohne `kicker` wird die alte Hook gerendert – immer `kicker` setzen.
-  - Hook-Clip ist nur 5 s lang: `clipStart` so wählen, dass clipStart + Hook-Dauer (+0,5 s) ≤ 5 s.
-  - Beispiel: `content/shorts/e079-6.json`.
+- **Hook (die ersten 2 Sekunden entscheiden) – Ibis' Vorgabe 30.11.:**
+  - Die Hook darf die Antwort **nicht** verraten. Sie muss eine offene Frage im Kopf erzeugen („Warum?“, „Was ist da los?“). Kein Fazit, keine Zahl als Auflösung im Einstieg.
+  - Stil „mitten in der Szene“: Bulle unterbricht Bagger in einem Moment kurz vor einer Entscheidung – z. B. „Halt! Unterschreib das NICHT!“ → Bagger: „Warum? Die Rate ist doch super niedrig!“. Zwei kurze Zeilen (je ≤ 7 Wörter), danach folgt die Auflösung Schritt für Schritt; die große Zahl kommt erst später.
+  - Bild: ein konkretes Objekt der Situation ist ab Frame 0 zu sehen (z. B. Vertrag mit Unterschrift, die gerade gezogen wird), roter Stempel/Störer knallt nach ~0,4 s rein (Shake + Flash + SFX).
+  - Spec (Vertrags-Hook): `contract` = {bank, title, rows: [[Label, Wert], …], highlightRow, highlightAt (Frame, wenn Bagger das Detail nennt)}, `kicker` = Stempeltext (z. B. „STOPP“), `kickerAt` ≈ 12, `sfx` = `sfx/bagger_slam.mp3`, `text` leer. Andere Situationen (Exposé, Mietvertrag, Bankangebot) über dieselben Felder abbilden – nur Titel/Zeilen ändern. Beispiel: `content/shorts/e079-6.json`.
+  - Hook-Clip (unscharfer Hintergrund) ist nur 5 s lang: clipStart + Hook-Dauer ≤ 5 s.
 - Bulle = Finanzen, Bagger = Immobilie. Zahlen im Sprechtext ausschreiben („drei Komma vier Prozent“), im Untertitel als Ziffern.
 - Hook-Clip: `hf/bulle.mp4` wenn Bulle führt, `hf/bagger.mp4` wenn Bagger führt (clipStart nach obiger Regel; bei kurzen Hooks wie bisher 1.2 bzw. 3.2).
 - CTA immer auf die App: „… in unserer App. Link im Profil.“ – url `immoevaluator.de`.
