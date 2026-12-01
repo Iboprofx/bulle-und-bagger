@@ -99,7 +99,14 @@
    "hook": "Die perfekte Finanzierung gibt es nicht.",
    "lead": "Bulle",
    "core": "Die beste Finanzierung passt zum eigenen Ziel (z. B. schuldenfrei mit 50), nicht nur der niedrigste Zins.",
-   "status": "open"
+   "status": "scheduled",
+   "video": "videos/e079-8.mp4",
+   "posted_for": "2026-12-01 12:00",
+   "slot": "mittags",
+   "draft": true,
+   "bb_id": "BB-007",
+   "hook_used": "Halt! Mit diesem Vertrag hast du mit 67 noch über 65.000 € Schulden. / Ich zahl doch 27 Jahre jeden Monat. Wie kann das sein?",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8265727&openWithPostUuid=-846556211985628916"
   }
  ]
 }
