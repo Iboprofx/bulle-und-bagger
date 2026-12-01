@@ -1,0 +1,216 @@
+{
+ "url": "",
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    {
+     "src": "vo/e079-8-1.mp3",
+     "speaker": "Bulle",
+     "text": "Halt! Mit diesem Vertrag hast du mit 67 noch über 65.000 € Schulden.",
+     "dur": 5.25
+    },
+    {
+     "src": "vo/e079-8-2.mp3",
+     "speaker": "Bagger",
+     "text": "Ich zahl doch 27 Jahre jeden Monat. Wie kann das sein?",
+     "dur": 3.52
+    }
+   ],
+   "text": "",
+   "kicker": "STOPP",
+   "kickerAt": 4,
+   "clip": "hf/bulle.mp4",
+   "clipStart": 0,
+   "sfx": "sfx/bagger_slam.mp3",
+   "contract": {
+    "bank": "BEISPIELBANK",
+    "title": "Darlehensvertrag",
+    "rows": [
+     [
+      "Darlehen",
+      "200.000 €"
+     ],
+     [
+      "Sollzins",
+      "3,5 % p. a."
+     ],
+     [
+      "Monatsrate",
+      "833 €"
+     ],
+     [
+      "Alter heute",
+      "40 Jahre"
+     ]
+    ],
+    "highlightRow": 3,
+    "highlightAt": 170,
+    "signLabel": "Unterschrift Kreditnehmer"
+   }
+  },
+  {
+   "type": "number",
+   "lines": [
+    {
+     "src": "vo/e079-8-3.mp3",
+     "speaker": "Bagger",
+     "text": "Ist der Zins zu hoch?",
+     "dur": 1.59
+    }
+   ],
+   "label": "Zins zu hoch?",
+   "value": "3,5 %",
+   "color": "#ffcc00",
+   "sub": "Sollzins p. a.",
+   "revealAt": 12
+  },
+  {
+   "type": "number",
+   "lines": [
+    {
+     "src": "vo/e079-8-4.mp3",
+     "speaker": "Bulle",
+     "text": "Nein. Dabei überweist du bis 67 rund 270.000 € an die Bank.",
+     "dur": 5.27
+    }
+   ],
+   "label": "Bis 67 an die Bank",
+   "value": "270.000 €",
+   "color": "#ff6b6b",
+   "sub": "27 Jahre × 833 € im Monat\nRechenbeispiel, gleichbleibender Zins",
+   "revealAt": 70
+  },
+  {
+   "type": "number",
+   "lines": [
+    {
+     "src": "vo/e079-8-5.mp3",
+     "speaker": "Bagger",
+     "text": "Dann hat sich die Bank verrechnet!",
+     "dur": 1.75
+    },
+    {
+     "src": "vo/e079-8-6.mp3",
+     "speaker": "Bulle",
+     "text": "Auch nicht. Die Rate passt zu deinem Konto, aber nicht zu deinem Ziel.",
+     "dur": 3.94
+    }
+   ],
+   "label": "Rechenfehler der Bank?",
+   "value": "✗ Nein",
+   "color": "#ff6b6b",
+   "sub": "Rate passt zum Konto –\nnicht zum Ziel",
+   "revealAt": 67
+  },
+  {
+   "type": "debt",
+   "lines": [
+    {
+     "src": "vo/e079-8-7.mp3",
+     "speaker": "Bulle",
+     "text": "Nur 1,5 % Tilgung. Für schuldenfrei mit 67 brauchst du rund 2,2 %.",
+     "dur": 5.79
+    },
+    {
+     "src": "vo/e079-8-8.mp3",
+     "speaker": "Bagger",
+     "text": "Also 122 € mehr im Monat – dafür mit 67 schuldenfrei.",
+     "dur": 4.85
+    }
+   ],
+   "title": "Schon abbezahlt",
+   "start": 200000,
+   "from": 20,
+   "to": 296,
+   "a": {
+    "label": "1,5 % · 833 €",
+    "values": [
+     200000,
+     196951,
+     193794,
+     190525,
+     187139,
+     183633,
+     180003,
+     176243,
+     172349,
+     168317,
+     164142,
+     159818,
+     155340,
+     150703,
+     145901,
+     140928,
+     135779,
+     130446,
+     124924,
+     119205,
+     113283,
+     107150,
+     100799,
+     94222,
+     87411,
+     80358,
+     73054,
+     65491
+    ],
+    "color": "#ff6b6b",
+    "dig": 0.3
+   },
+   "b": {
+    "label": "2,2 % · 955 €",
+    "values": [
+     200000,
+     195467,
+     190773,
+     185912,
+     180878,
+     175665,
+     170266,
+     164676,
+     158887,
+     152892,
+     146683,
+     140254,
+     133596,
+     126701,
+     119561,
+     112168,
+     104511,
+     96581,
+     88370,
+     79867,
+     71061,
+     61943,
+     52499,
+     42720,
+     32593,
+     22106,
+     11246,
+     0
+    ],
+    "color": "#34d399",
+    "dig": 1
+   }
+  },
+  {
+   "type": "cta",
+   "lines": [
+    {
+     "src": "vo/e079-8-9.mp3",
+     "speaker": "Bulle",
+     "text": "Erst das Ziel, dann die Rate. Wann willst du schuldenfrei sein?",
+     "dur": 3.84
+    }
+   ],
+   "text": "Wann willst du\nschuldenfrei sein?"
+  },
+  {
+   "type": "jingle",
+   "lines": [],
+   "variant": "full",
+   "dur": 6.1
+  }
+ ]
+}
