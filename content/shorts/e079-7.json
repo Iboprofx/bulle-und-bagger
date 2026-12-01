@@ -1,0 +1,178 @@
+{
+ "url": "",
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    {
+     "src": "vo/e079-7-1.mp3",
+     "speaker": "Bulle",
+     "text": "Halt! 6.000 € Renovierung – und dein Konto ist leer.",
+     "dur": 4.15
+    },
+    {
+     "src": "vo/e079-7-2.mp3",
+     "speaker": "Bagger",
+     "text": "Aber drei Jahre lang kam jeden Monat Miete rein. Wo ist die hin?",
+     "dur": 3.68
+    }
+   ],
+   "text": "",
+   "kicker": "STOPP",
+   "kickerAt": 4,
+   "clip": "hf/bulle.mp4",
+   "clipStart": 0,
+   "sfx": "sfx/bagger_slam.mp3",
+   "contract": {
+    "bank": "MALERBETRIEB BEISPIEL",
+    "title": "Auftrag Renovierung",
+    "rows": [
+     [
+      "Wände streichen",
+      "2.400 €"
+     ],
+     [
+      "Neuer Boden",
+      "3.600 €"
+     ],
+     [
+      "Gesamt",
+      "6.000 €"
+     ]
+    ],
+    "highlightRow": 2,
+    "highlightAt": 20,
+    "signLabel": "Unterschrift Auftraggeber"
+   }
+  },
+  {
+   "type": "compare",
+   "lines": [
+    {
+     "src": "vo/e079-7-3.mp3",
+     "speaker": "Bulle",
+     "text": "750 € Miete, minus Rate und Hausgeld: 170 € übrig. Jeden Monat.",
+     "dur": 6.16
+    }
+   ],
+   "title": "Jeden Monat",
+   "items": [
+    {
+     "label": "Miete",
+     "value": "+750 €",
+     "color": "#34d399",
+     "sub": "kalt, vom Mieter",
+     "at": 10
+    },
+    {
+     "label": "Nach Rate + Hausgeld",
+     "value": "170 € übrig",
+     "color": "#ffcc00",
+     "sub": "Rate 430 € · Hausgeld 150 €",
+     "at": 95
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "lines": [
+    {
+     "src": "vo/e079-7-4.mp3",
+     "speaker": "Bagger",
+     "text": "Moment. Das sind in drei Jahren über 6.000 €! Das hätte doch gereicht.",
+     "dur": 4.83
+    }
+   ],
+   "label": "In 3 Jahren übrig",
+   "value": "6.120 €",
+   "color": "#34d399",
+   "sub": "36 × 170 €\nRechenbeispiel, vor Steuern",
+   "revealAt": 30
+  },
+  {
+   "type": "number",
+   "lines": [
+    {
+     "src": "vo/e079-7-5.mp3",
+     "speaker": "Bagger",
+     "text": "Hat der Mieter etwa nicht gezahlt?",
+     "dur": 1.72
+    },
+    {
+     "src": "vo/e079-7-6.mp3",
+     "speaker": "Bulle",
+     "text": "Doch. Immer pünktlich.",
+     "dur": 1.82
+    }
+   ],
+   "label": "Mieter nicht gezahlt?",
+   "value": "✓ bezahlt",
+   "color": "#34d399",
+   "sub": "36 von 36 Mieten",
+   "revealAt": 62
+  },
+  {
+   "type": "debt",
+   "lines": [
+    {
+     "src": "vo/e079-7-7.mp3",
+     "speaker": "Bulle",
+     "text": "Aber die Miete kam aufs Girokonto. Und ging mit Einkauf und Urlaub einfach mit weg.",
+     "dur": 4.65
+    },
+    {
+     "src": "vo/e079-7-8.mp3",
+     "speaker": "Bagger",
+     "text": "Also ein eigenes Konto nur für die Wohnung. Mehr Geld wird's dadurch nicht – aber ich seh, was übrig bleibt.",
+     "dur": 5.82
+    }
+   ],
+   "title": "Nach 3 Jahren noch da",
+   "start": 0,
+   "from": 30,
+   "to": 300,
+   "mode": "sum",
+   "note": "Rechenbeispiel, vor Steuern",
+   "a": {
+    "label": "Girokonto",
+    "values": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "color": "#ff6b6b",
+    "dig": 0.3
+   },
+   "b": {
+    "label": "Eigenes Mietkonto",
+    "values": [
+     0,
+     2040,
+     4080,
+     6120
+    ],
+    "color": "#34d399",
+    "dig": 1
+   }
+  },
+  {
+   "type": "cta",
+   "lines": [
+    {
+     "src": "vo/e079-7-9.mp3",
+     "speaker": "Bulle",
+     "text": "Landet deine Miete auf einem eigenen Konto?",
+     "dur": 2.24
+    }
+   ],
+   "text": "Landet deine Miete\nauf einem eigenen Konto?"
+  },
+  {
+   "type": "jingle",
+   "lines": [],
+   "variant": "full",
+   "dur": 6.1
+  }
+ ]
+}

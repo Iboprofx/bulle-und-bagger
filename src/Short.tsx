@@ -7,7 +7,7 @@ const FONT = '"Inter Display", "Inter", sans-serif';
 const C = {white: '#fff', muted: 'rgba(255,255,255,0.65)', orange: '#ff8a2a', green: '#34d399', red: '#ff6b6b', yellow: '#ffcc00', card: 'rgba(255,255,255,0.09)', bg1: '#0b1838'};
 
 export type Scene =
-  | {type: 'hook'; lines: Line[]; text: string; clip: string; clipStart?: number; kicker?: string; kickerColor?: string; kickerAt?: number; tag?: string; sfx?: string; contract?: {bank?: string; title: string; rows: [string, string][]; highlightRow?: number; highlightAt?: number}}
+  | {type: 'hook'; lines: Line[]; text: string; clip: string; clipStart?: number; kicker?: string; kickerColor?: string; kickerAt?: number; tag?: string; sfx?: string; contract?: {bank?: string; title: string; rows: [string, string][]; highlightRow?: number; highlightAt?: number; signLabel?: string}}
   | {type: 'number'; lines: Line[]; label: string; from?: string; value: string; color?: string; sub?: string; revealAt?: number}
   | {type: 'compare'; lines: Line[]; title: string; items: {label: string; value: string; color: string; sub?: string; at: number}[]}
   | {type: 'tip'; lines: Line[]; title: string; bullets: string[]; revealAt?: number; badge?: string; badgeColor?: string; icon?: string}
@@ -93,7 +93,7 @@ const ContractHook: React.FC<{s: Extract<Scene, {type: 'hook'}>}> = ({s}) => {
               <path d="M10 80 C 60 10, 90 100, 130 55 S 190 20, 210 70 S 270 95, 300 40 S 360 30, 380 75 S 450 90, 470 50 L 560 60" fill="none" stroke="#1e3a8a" strokeWidth="6" strokeLinecap="round"
                 pathLength={1} strokeDasharray="1" strokeDashoffset={1 - sign} />
             </svg>
-            <div style={{position: 'absolute', bottom: 0, left: 0, right: 0, borderTop: '3px solid #1d2433', paddingTop: 8, fontSize: 26, color: '#6b7280'}}>Unterschrift Darlehensnehmer</div>
+            <div style={{position: 'absolute', bottom: 0, left: 0, right: 0, borderTop: '3px solid #1d2433', paddingTop: 8, fontSize: 26, color: '#6b7280'}}>{c.signLabel || 'Unterschrift Darlehensnehmer'}</div>
           </div>
           <div style={{position: 'absolute', left: 0, right: 0, top: '74%', display: 'flex', justifyContent: 'center'}}>
             <div style={{transform: `scale(${stampScale}) rotate(-9deg)`, border: '14px solid #e11d2e', color: '#e11d2e', fontSize: 140, fontWeight: 900, letterSpacing: 8, padding: '0 40px', borderRadius: 24, background: 'rgba(246,241,230,0.55)', lineHeight: 1.15}}>
