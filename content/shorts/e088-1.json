@@ -1,0 +1,252 @@
+{
+ "url": "",
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    {
+     "src": "vo/e088-1-1.mp3",
+     "speaker": "Bulle",
+     "text": "Halt! Bester Zins – und trotzdem fast 400 € mehr Zinsen im ersten Jahr.",
+     "dur": 5.17
+    },
+    {
+     "src": "vo/e088-1-2.mp3",
+     "speaker": "Bagger",
+     "text": "3,2 statt 3,8 Prozent. Wie kann ich da mehr zahlen?",
+     "dur": 4.2
+    }
+   ],
+   "text": "",
+   "kicker": "STOPP",
+   "kickerAt": 4,
+   "clip": "hf/bulle.mp4",
+   "clipStart": 0,
+   "sfx": "sfx/bagger_slam.mp3",
+   "contract": {
+    "bank": "BEISPIELBANK",
+    "title": "Darlehensangebot A",
+    "rows": [
+     [
+      "Sollzins",
+      "3,2 %"
+     ],
+     [
+      "Zinsbindung",
+      "10 Jahre"
+     ],
+     [
+      "Zinsen 1. Jahr",
+      "7.926 €"
+     ]
+    ],
+    "highlightRow": 2,
+    "highlightAt": 85,
+    "signLabel": "Unterschrift Kreditnehmer"
+   }
+  },
+  {
+   "type": "compare",
+   "lines": [
+    {
+     "src": "vo/e088-1-3.mp3",
+     "speaker": "Bagger",
+     "text": "Hat sich die Bank verrechnet?",
+     "dur": 1.43
+    }
+   ],
+   "title": "Zinsen im 1. Jahr",
+   "items": [
+    {
+     "label": "Wohnung A · 3,2 %",
+     "value": "7.926 €",
+     "color": "#ff6b6b",
+     "sub": "Rechenbeispiel, vor Steuern",
+     "at": 0
+    },
+    {
+     "label": "Wohnung B · 3,8 %",
+     "value": "7.530 €",
+     "color": "#34d399",
+     "sub": "Rechenbeispiel, vor Steuern",
+     "at": 12
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "lines": [
+    {
+     "src": "vo/e088-1-4.mp3",
+     "speaker": "Bulle",
+     "text": "Nein. Und es wird schlimmer: Nach 10 Jahren 3.700 € mehr Zinsen.",
+     "dur": 5.38
+    }
+   ],
+   "label": "Mehr Zinsen bei A nach 10 Jahren",
+   "value": "+3.735 €",
+   "color": "#ff6b6b",
+   "sub": "Rechenbeispiel, vor Steuern\nZins 10 Jahre fest, 2 % Tilgung",
+   "revealAt": 85
+  },
+  {
+   "type": "number",
+   "lines": [
+    {
+     "src": "vo/e088-1-5.mp3",
+     "speaker": "Bagger",
+     "text": "Versteckte Gebühren?",
+     "dur": 1.14
+    }
+   ],
+   "label": "Versteckte Gebühren?",
+   "value": "✗ Nein",
+   "color": "#ff6b6b",
+   "sub": "",
+   "revealAt": 34
+  },
+  {
+   "type": "compare",
+   "lines": [
+    {
+     "src": "vo/e088-1-6.mp3",
+     "speaker": "Bulle",
+     "text": "Auch nicht. Gleiche Größe, gleiche Lage, beide 750 € Miete.",
+     "dur": 4.93
+    }
+   ],
+   "title": "Miete im Monat",
+   "items": [
+    {
+     "label": "Wohnung A",
+     "value": "750 €",
+     "color": "#ffcc00",
+     "sub": "gleiche Größe & Lage",
+     "at": 30
+    },
+    {
+     "label": "Wohnung B",
+     "value": "750 €",
+     "color": "#ffcc00",
+     "sub": "gleiche Größe & Lage",
+     "at": 90
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "lines": [
+    {
+     "src": "vo/e088-1-7.mp3",
+     "speaker": "Bulle",
+     "text": "Aber A kostet 250.000 €, B nur 200.000.",
+     "dur": 4.75
+    }
+   ],
+   "title": "Kaufpreis",
+   "items": [
+    {
+     "label": "Wohnung A",
+     "value": "250.000 €",
+     "color": "#ff6b6b",
+     "sub": "bester Zins: 3,2 %",
+     "at": 25
+    },
+    {
+     "label": "Wohnung B",
+     "value": "200.000 €",
+     "color": "#34d399",
+     "sub": "Zins: 3,8 %",
+     "at": 110
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "lines": [
+    {
+     "src": "vo/e088-1-8.mp3",
+     "speaker": "Bagger",
+     "text": "Also mehr Kredit – mehr Zinsen!",
+     "dur": 2.29
+    }
+   ],
+   "label": "Mehr Kredit bei A",
+   "value": "+50.000 €",
+   "color": "#ff6b6b",
+   "sub": "Annahme: Kaufpreis voll finanziert",
+   "revealAt": 12
+  },
+  {
+   "type": "debt",
+   "lines": [
+    {
+     "src": "vo/e088-1-9.mp3",
+     "speaker": "Bulle",
+     "text": "Nach 10 Jahren: fast 40.000 € mehr Schulden.",
+     "dur": 3.73
+    }
+   ],
+   "title": "Restschuld",
+   "start": 250000,
+   "from": 5,
+   "to": 95,
+   "mode": "sum",
+   "a": {
+    "label": "A · 3,2 %",
+    "values": [
+     250000,
+     244926,
+     239687,
+     234278,
+     228694,
+     222928,
+     216975,
+     210829,
+     204483,
+     197931,
+     191166
+    ],
+    "color": "#ff6b6b",
+    "dig": 0.3
+   },
+   "b": {
+    "label": "B · 3,8 %",
+    "values": [
+     200000,
+     195930,
+     191702,
+     187310,
+     182749,
+     178012,
+     173091,
+     167980,
+     162671,
+     157157,
+     151430
+    ],
+    "color": "#34d399",
+    "dig": 1
+   },
+   "note": "Rechenbeispiel, vor Steuern · Zins fest, 2 % Tilgung"
+  },
+  {
+   "type": "cta",
+   "lines": [
+    {
+     "src": "vo/e088-1-10.mp3",
+     "speaker": "Bagger",
+     "text": "Erst der Preis, dann der Zins. Und du?",
+     "dur": 2.84
+    }
+   ],
+   "text": "Worauf schaust du\nzuerst?"
+  },
+  {
+   "type": "jingle",
+   "lines": [],
+   "variant": "full",
+   "dur": 6.1
+  }
+ ]
+}
