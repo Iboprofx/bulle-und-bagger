@@ -1,0 +1,225 @@
+{
+ "url": "",
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    {
+     "src": "vo/e088-6-1.mp3",
+     "speaker": "Bagger",
+     "text": "Halt! 60 € Minus im Monat. Was passiert, wenn die Miete nicht steigt?",
+     "dur": 4.49
+    },
+    {
+     "src": "vo/e088-6-2.mp3",
+     "speaker": "Bulle",
+     "text": "Dann bleibt's halt bei 60 €.",
+     "dur": 1.8
+    }
+   ],
+   "text": "",
+   "kicker": "STOPP",
+   "kickerAt": 4,
+   "clip": "hf/bagger.mp4",
+   "clipStart": 0,
+   "sfx": "sfx/bagger_slam.mp3",
+   "contract": {
+    "bank": "KALKULATION",
+    "title": "Wohnung · Kauf",
+    "rows": [
+     [
+      "Kaltmiete",
+      "800 €"
+     ],
+     [
+      "Rate + Kosten",
+      "−860 €"
+     ],
+     [
+      "Monatlich",
+      "−60 €"
+     ],
+     [
+      "Plan: Miete",
+      "+2 % pro Jahr"
+     ]
+    ],
+    "highlightRow": 3,
+    "highlightAt": 100,
+    "signLabel": "Rechenbeispiel, vor Steuern"
+   }
+  },
+  {
+   "type": "number",
+   "lines": [
+    {
+     "src": "vo/e088-6-3.mp3",
+     "speaker": "Bagger",
+     "text": "Schön wär's.",
+     "dur": 0.91
+    }
+   ],
+   "label": "Bleibt es bei −60 €?",
+   "value": "✗ Nein",
+   "color": "#ff6b6b",
+   "sub": "",
+   "revealAt": 8
+  },
+  {
+   "type": "number",
+   "lines": [
+    {
+     "src": "vo/e088-6-4.mp3",
+     "speaker": "Bulle",
+     "text": "Meine Rate ist 10 Jahre fest! Was soll da teurer werden?",
+     "dur": 3.47
+    }
+   ],
+   "label": "Rate im Monat",
+   "value": "700 €",
+   "color": "#ffcc00",
+   "sub": "10 Jahre fest · Annahme im Beispiel",
+   "revealAt": 10
+  },
+  {
+   "type": "number",
+   "lines": [
+    {
+     "src": "vo/e088-6-5.mp3",
+     "speaker": "Bulle",
+     "text": "Fällt der Mieter aus?",
+     "dur": 1.3
+    },
+    {
+     "src": "vo/e088-6-6.mp3",
+     "speaker": "Bagger",
+     "text": "Nein. Der zahlt jeden Monat pünktlich.",
+     "dur": 2.56
+    }
+   ],
+   "label": "Mieter fällt aus?",
+   "value": "✗ Nein",
+   "color": "#ff6b6b",
+   "sub": "Miete kommt pünktlich",
+   "revealAt": 45
+  },
+  {
+   "type": "number",
+   "lines": [
+    {
+     "src": "vo/e088-6-12.mp3",
+     "speaker": "Bulle",
+     "text": "Liegt's an der Steuer?",
+     "dur": 1.17
+    },
+    {
+     "src": "vo/e088-6-13.mp3",
+     "speaker": "Bagger",
+     "text": "Nein. Steuern sind hier noch gar nicht eingerechnet.",
+     "dur": 2.95
+    }
+   ],
+   "label": "Liegt's an der Steuer?",
+   "value": "✗ Nein",
+   "color": "#ff6b6b",
+   "sub": "Rechenbeispiel, vor Steuern",
+   "revealAt": 45
+  },
+  {
+   "type": "compare",
+   "lines": [
+    {
+     "src": "vo/e088-6-7.mp3",
+     "speaker": "Bagger",
+     "text": "Aber Verwaltung und Rücklage werden jedes Jahr teurer – deine Miete nicht.",
+     "dur": 4.28
+    }
+   ],
+   "title": "Jahr 1 → Jahr 10",
+   "items": [
+    {
+     "label": "Verwaltung + Rücklage",
+     "value": "160 → 191 €",
+     "color": "#ff6b6b",
+     "sub": "Annahme: +2 % pro Jahr",
+     "at": 10
+    },
+    {
+     "label": "Kaltmiete",
+     "value": "800 → 800 €",
+     "color": "#ffcc00",
+     "sub": "bleibt gleich",
+     "at": 95
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "lines": [
+    {
+     "src": "vo/e088-6-8.mp3",
+     "speaker": "Bulle",
+     "text": "10 Jahre: über 9.000 € aus meiner Tasche!",
+     "dur": 3.5
+    }
+   ],
+   "label": "Minus in 10 Jahren",
+   "value": "−9.023 €",
+   "color": "#ff6b6b",
+   "sub": "Miete bleibt, Kosten +2 %/Jahr\nRechenbeispiel, vor Steuern",
+   "revealAt": 30
+  },
+  {
+   "type": "compare",
+   "lines": [
+    {
+     "src": "vo/e088-6-9.mp3",
+     "speaker": "Bagger",
+     "text": "Und mit Mieterhöhung?",
+     "dur": 1.46
+    },
+    {
+     "src": "vo/e088-6-10.mp3",
+     "speaker": "Bulle",
+     "text": "Gerade mal plus minus null.",
+     "dur": 2.01
+    }
+   ],
+   "title": "10 Jahre zusammen",
+   "items": [
+    {
+     "label": "Miete bleibt",
+     "value": "−9.023 €",
+     "color": "#ff6b6b",
+     "sub": "Rechenbeispiel, vor Steuern",
+     "at": 0
+    },
+    {
+     "label": "Miete +2 % pro Jahr",
+     "value": "+94 €",
+     "color": "#ffcc00",
+     "sub": "Kosten ebenfalls +2 %/Jahr",
+     "at": 50
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "lines": [
+    {
+     "src": "vo/e088-6-11.mp3",
+     "speaker": "Bagger",
+     "text": "Rechne ohne Mieterhöhung. Trägt sich deine Wohnung dann?",
+     "dur": 3.29
+    }
+   ],
+   "text": "Trägt sie sich\nohne Mieterhöhung?"
+  },
+  {
+   "type": "jingle",
+   "lines": [],
+   "variant": "full",
+   "dur": 6.1
+  }
+ ]
+}
