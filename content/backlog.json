@@ -239,7 +239,12 @@
    "core": "Konservativ rechnen: ohne Mietsteigerung, eher unter ortsüblicher Miete. Wenn es dann noch trägt, ist es solide. Folgenszenario mit eigenem Beispiel.",
    "cluster": "Cashflow",
    "faktencheck": "Nur Rechenbeispiel; keine Mietprognosen behaupten.",
-   "status": "open"
+   "status": "scheduled",
+   "video": "videos/e088-6.mp4",
+   "posted_for": "2026-12-03",
+   "slot": "mittags",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8265727&openWithPostUuid=-7107986210863233193",
+   "bb_id": "BB-011"
   }
  ]
 }
