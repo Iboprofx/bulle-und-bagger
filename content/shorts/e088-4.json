@@ -1,0 +1,161 @@
+{
+ "url": "",
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    {
+     "src": "vo/e088-4-1.mp3",
+     "speaker": "Bagger",
+     "text": "Halt! 100 € Rücklage im Monat – ein Drittel deiner Miete ist weg.",
+     "dur": 4.12
+    },
+    {
+     "src": "vo/e088-4-2.mp3",
+     "speaker": "Bulle",
+     "text": "Bei der Stadtwohnung auch 100 – nicht mal ein Zehntel. Wie geht das?",
+     "dur": 4.07
+    }
+   ],
+   "text": "",
+   "kicker": "STOPP",
+   "kickerAt": 4,
+   "clip": "hf/bagger.mp4",
+   "clipStart": 0,
+   "sfx": "sfx/bagger_slam.mp3",
+   "contract": {
+    "bank": "MONATSRECHNUNG",
+    "title": "Wohnung Land · 60 m²",
+    "rows": [
+     [
+      "Kaltmiete",
+      "300 €"
+     ],
+     [
+      "Rücklage Instandhaltung",
+      "−100 €"
+     ],
+     [
+      "Anteil an der Miete",
+      "33 %"
+     ]
+    ],
+    "highlightRow": 2,
+    "highlightAt": 70,
+    "signLabel": "Rechenbeispiel, vor Steuern"
+   }
+  },
+  {
+   "type": "number",
+   "lines": [
+    {
+     "src": "vo/e088-4-3.mp3",
+     "speaker": "Bulle",
+     "text": "Ist meine schlechter in Schuss?",
+     "dur": 1.59
+    },
+    {
+     "src": "vo/e088-4-4.mp3",
+     "speaker": "Bagger",
+     "text": "Nein. Gleich groß, gleicher Zustand.",
+     "dur": 2.63
+    }
+   ],
+   "label": "Schlechter in Schuss?",
+   "value": "✗ Nein",
+   "color": "#ff6b6b",
+   "sub": "beide 60 m², gleicher Zustand",
+   "revealAt": 50
+  },
+  {
+   "type": "number",
+   "lines": [
+    {
+     "src": "vo/e088-4-5.mp3",
+     "speaker": "Bagger",
+     "text": "Und es wird schlimmer: Das sind 4 Monatsmieten im Jahr.",
+     "dur": 3.18
+    }
+   ],
+   "label": "Rücklage im Jahr",
+   "value": "1.200 €",
+   "color": "#ff6b6b",
+   "sub": "= 4 Monatsmieten bei dir\nRechenbeispiel, vor Steuern",
+   "revealAt": 25
+  },
+  {
+   "type": "number",
+   "lines": [
+    {
+     "src": "vo/e088-4-6.mp3",
+     "speaker": "Bulle",
+     "text": "Dann ist die Rücklage zu hoch!",
+     "dur": 1.67
+    },
+    {
+     "src": "vo/e088-4-7.mp3",
+     "speaker": "Bagger",
+     "text": "Nein. Ein Dach kostet überall ähnlich viel.",
+     "dur": 2.76
+    }
+   ],
+   "label": "Rücklage zu hoch?",
+   "value": "20 €/m²",
+   "color": "#ffcc00",
+   "sub": "pro Jahr, in beiden Wohnungen\nAnnahme im Beispiel",
+   "revealAt": 50
+  },
+  {
+   "type": "compare",
+   "lines": [
+    {
+     "src": "vo/e088-4-8.mp3",
+     "speaker": "Bagger",
+     "text": "Aber du kriegst 5 € pro Quadratmeter, die Stadt 20.",
+     "dur": 3.5
+    },
+    {
+     "src": "vo/e088-4-9.mp3",
+     "speaker": "Bulle",
+     "text": "Gleiche Kosten, ein Viertel Miete – bei mir wiegt alles viermal so schwer.",
+     "dur": 4.25
+    }
+   ],
+   "title": "Kaltmiete pro m²",
+   "items": [
+    {
+     "label": "Deine Wohnung",
+     "value": "5 €/m²",
+     "color": "#ff6b6b",
+     "sub": "Rücklage frisst 33 % der Miete",
+     "at": 25
+    },
+    {
+     "label": "Stadtwohnung",
+     "value": "20 €/m²",
+     "color": "#34d399",
+     "sub": "Rücklage frisst 8 % der Miete",
+     "at": 70
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "lines": [
+    {
+     "src": "vo/e088-4-10.mp3",
+     "speaker": "Bagger",
+     "text": "Günstige Lage, mehr Puffer. Wie viel Rücklage planst du?",
+     "dur": 3.63
+    }
+   ],
+   "text": "Wie viel Rücklage\nplanst du?"
+  },
+  {
+   "type": "jingle",
+   "lines": [],
+   "variant": "full",
+   "dur": 6.1
+  }
+ ]
+}
