@@ -61,7 +61,7 @@ Regeln:
 
 ## 5. Veröffentlichen
 - Video nach `videos/<id>.mp4` kopieren, committen und pushen (`git -c push.negotiate=true push`). Öffentliche URL: `https://raw.githubusercontent.com/Iboprofx/bulle-und-bagger/main/videos/<id>.mp4` – vor dem Einplanen mit `curl -sI` prüfen (200). (GitHub-Releases sind in Scheduled-Sessions gesperrt.)
-- Metricool (Brand `bulleundbagger`, blogId 8265727): **`createScheduledPost` mit `draft: true`** – als Entwurf zum Slot-Termin ablegen; Ibis plant/veröffentlicht selbst. (`createScheduledPostForReview` geht im Free-Plan nicht: 403.) Nie ohne `draft: true` einplanen.
+- Metricool (Brand `bulleundbagger`, blogId 8265727): **`createScheduledPost` mit `draft: false`, `autoPublish: true`** – seit 02.12. auf Ibis' Wunsch direkt zum Slot-Termin einplanen (Ibis kann im Metricool-Kalender bis zur Uhrzeit löschen/ändern). (`createScheduledPostForReview` geht im Free-Plan nicht: 403.)
   - **Slots (Strategie):** morgens IG/TT/YT 07:00 + Facebook 09:30 (zwei Entwürfe), mittags 12:00 (alle vier), abends 18:00 (alle vier), Europe/Berlin. Termin = frühester Slot ab jetzt (mind. 45 Min. in der Zukunft), der in `content/videolog.csv` noch nicht belegt ist. Pro Slot genau ein Video.
   - In den Backlog `posted_for` und `slot` schreiben **und** eine Zeile in `content/videolog.csv` (Format siehe Strategie) mit neuer ID `BB-NNN`.
   - providers: instagram (REEL, isAiGenerated true), tiktok (isAigc true), youtube (type short, title = Hook, madeForKids false, isAiGeneratedContent true, category EDUCATION), facebook (REEL) – Facebook nur, wenn in `getBrandSettings` verbunden.

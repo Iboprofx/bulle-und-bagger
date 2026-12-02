@@ -68,7 +68,7 @@ Vereinfachte Beispielrechnung. Keine Steuer-, Anlage- oder Finanzierungsberatung
 | morgens | 07:00 | 09:30 |
 | mittags | 12:00 | 12:00 |
 | abends | 18:00 | 18:00 |
-Morgens deshalb **zwei** Metricool-Entwürfe (IG/TT/YT um 07:00, FB um 09:30), mittags/abends ein Entwurf mit allen vier Netzwerken.
+Morgens deshalb **zwei** Metricool-Posts (IG/TT/YT um 07:00, FB um 09:30), mittags/abends ein Post mit allen vier Netzwerken. Seit 02.12. direkt eingeplant (draft: false, autoPublish: true), nicht mehr als Entwurf.
 
 ## Videolog
 Jedes Video bekommt eine ID `BB-NNN` (nächste freie in `content/videolog.csv`) und eine Zeile dort:
