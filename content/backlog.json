@@ -205,7 +205,14 @@
    "core": "Instandhaltung pro m² ist fast überall ähnlich teuer, die Miete pro m² nicht: bei 5 €/m² Miete wiegen 20 €/m²/Jahr Rücklage viel schwerer als bei 20 €/m². Günstige Lagen brauchen mehr Puffer.",
    "cluster": "Cashflow",
    "faktencheck": "Rechenbeispiel: 20 €/m²/Jahr ÷ (5 €·12) = 33 %, ÷ (20 €·12) = 8 %; Annahmen zeigen.",
-   "status": "open"
+   "status": "scheduled",
+   "video": "videos/e088-4.mp4",
+   "posted_for": "2026-12-02 18:00",
+   "slot": "abends",
+   "draft": true,
+   "bb_id": "BB-009",
+   "hook_used": "Halt! 100 € Rücklage im Monat – ein Drittel deiner Miete ist weg. / Bei der Stadtwohnung auch 100 – nicht mal ein Zehntel. Wie geht das?",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8265727&openWithPostUuid=5431824144194749287"
   },
   {
    "id": "e088-5",
