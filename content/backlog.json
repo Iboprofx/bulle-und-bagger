@@ -175,7 +175,14 @@
    "core": "Toller Finanzierungszins rettet kein zu teures Objekt: Kaufpreis/Bruttomietrendite muss zum Lagerisiko passen. Bild: Super-Angebot für den falschen Wagen (Autohaus-Vergleich nur als eigene Analogie, nicht nacherzählen).",
    "cluster": "Kauf",
    "faktencheck": "Keine Prognos-Klassen nennen; Rendite-Schwellen nur als Beispiel, nicht als Regel.",
-   "status": "open"
+   "status": "scheduled",
+   "video": "videos/e088-1.mp4",
+   "posted_for": "2026-12-03 07:00 (FB 09:30)",
+   "slot": "morgens",
+   "draft": false,
+   "bb_id": "BB-010",
+   "hook_used": "Halt! Bester Zins – und trotzdem fast 400 € mehr Zinsen im ersten Jahr. / 3,2 statt 3,8 Prozent. Wie kann ich da mehr zahlen?",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8265727&openWithPostUuid=6139468042575105475 | https://app.metricool.com/planner/calendar?blogId=8265727&openWithPostUuid=1612372532251935555"
   },
   {
    "id": "e088-2",
