@@ -1,0 +1,184 @@
+{
+ "url": "",
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    {
+     "src": "vo/e085-1-1.mp3",
+     "speaker": "Bulle",
+     "text": "Halt! Gutachten: 300.000 €. Und die Bank rechnet nur mit 255.000.",
+     "dur": 6.26
+    },
+    {
+     "src": "vo/e085-1-2.mp3",
+     "speaker": "Bagger",
+     "text": "Gleiche Wohnung, zwei Werte. Wie geht das?",
+     "dur": 2.82
+    }
+   ],
+   "text": "",
+   "kicker": "STOPP",
+   "kickerAt": 4,
+   "clip": "hf/bulle.mp4",
+   "clipStart": 0,
+   "sfx": "sfx/bagger_slam.mp3",
+   "contract": {
+    "bank": "BEISPIELBANK",
+    "title": "Finanzierungsanfrage",
+    "rows": [
+     [
+      "Kaufpreis",
+      "300.000 €"
+     ],
+     [
+      "Gutachten",
+      "300.000 €"
+     ],
+     [
+      "Wert der Bank",
+      "255.000 €"
+     ]
+    ],
+    "highlightRow": 2,
+    "highlightAt": 110,
+    "signLabel": "Unterschrift Kreditnehmer"
+   }
+  },
+  {
+   "type": "number",
+   "lines": [
+    {
+     "src": "vo/e085-1-3.mp3",
+     "speaker": "Bagger",
+     "text": "Hat sich der Gutachter verrechnet?",
+     "dur": 1.8
+    }
+   ],
+   "label": "Gutachter verrechnet?",
+   "value": "300.000 €",
+   "color": "#ffcc00",
+   "sub": "Marktwert laut Gutachten",
+   "revealAt": 10
+  },
+  {
+   "type": "number",
+   "lines": [
+    {
+     "src": "vo/e085-1-4.mp3",
+     "speaker": "Bulle",
+     "text": "Nein. Aber jetzt wird's teuer: Dir fehlen 45.000 €.",
+     "dur": 4.7
+    }
+   ],
+   "label": "Fehlen dir plötzlich",
+   "value": "45.000 €",
+   "color": "#ff6b6b",
+   "sub": "geplant 300.000 € · Bank gibt 255.000 €\nRechenbeispiel, Annahme",
+   "revealAt": 50
+  },
+  {
+   "type": "number",
+   "lines": [
+    {
+     "src": "vo/e085-1-5.mp3",
+     "speaker": "Bagger",
+     "text": "Dann ist die Wohnung überteuert!",
+     "dur": 1.67
+    },
+    {
+     "src": "vo/e085-1-6.mp3",
+     "speaker": "Bulle",
+     "text": "Auch nicht. Die Bank fragt anders.",
+     "dur": 2.24
+    }
+   ],
+   "label": "Wohnung überteuert?",
+   "value": "✗ Nein",
+   "color": "#ff6b6b",
+   "sub": "Die Bank fragt anders",
+   "revealAt": 58
+  },
+  {
+   "type": "compare",
+   "lines": [
+    {
+     "src": "vo/e085-1-7.mp3",
+     "speaker": "Bulle",
+     "text": "Du fragst: Was ist sie heute wert? Die Bank: Was bringt sie beim Verkauf – vorsichtig, über die ganze Laufzeit?",
+     "dur": 7.21
+    }
+   ],
+   "title": "Zwei Fragen",
+   "items": [
+    {
+     "label": "Du: Was ist sie heute wert?",
+     "value": "300.000 €",
+     "color": "#34d399",
+     "sub": "Marktwert heute",
+     "at": 8
+    },
+    {
+     "label": "Bank: Was bringt sie beim Verkauf?",
+     "value": "255.000 €",
+     "color": "#ffcc00",
+     "sub": "vorsichtig, über die ganze Laufzeit",
+     "at": 75
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "lines": [
+    {
+     "src": "vo/e085-1-8.mp3",
+     "speaker": "Bagger",
+     "text": "Ohne Schwankungen, ohne Hoffnung: der Beleihungswert.",
+     "dur": 3.37
+    }
+   ],
+   "badge": "SO RECHNET DIE BANK",
+   "badgeColor": "#ff8a2a",
+   "title": "Beleihungswert",
+   "bullets": [
+    "ohne Marktschwankungen",
+    "ohne Spekulation"
+   ],
+   "revealAt": 15
+  },
+  {
+   "type": "number",
+   "lines": [
+    {
+     "src": "vo/e085-1-9.mp3",
+     "speaker": "Bulle",
+     "text": "Den Abschlag legt jede Bank selbst fest.",
+     "dur": 2.24
+    }
+   ],
+   "label": "Abschlag in diesem Beispiel",
+   "value": "−15 %",
+   "color": "#ff6b6b",
+   "sub": "je Bank unterschiedlich\nRechenbeispiel",
+   "revealAt": 12
+  },
+  {
+   "type": "cta",
+   "lines": [
+    {
+     "src": "vo/e085-1-10.mp3",
+     "speaker": "Bagger",
+     "text": "Plan mit dem Wert der Bank. Kennst du ihn?",
+     "dur": 2.4
+    }
+   ],
+   "text": "Kennst du den Wert\ndeiner Bank?"
+  },
+  {
+   "type": "jingle",
+   "lines": [],
+   "variant": "full",
+   "dur": 6.1
+  }
+ ]
+}
