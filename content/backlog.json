@@ -205,7 +205,14 @@
    "core": "Finanzierungszusage ≠ gutes Investment (und Absage ≠ schlechter Deal). Bank prüft ihre Sicherheit, nicht deine Rendite.",
    "cluster": "Kauf",
    "faktencheck": "Allgemeine Aussage, keine Quelle nötig; keine Bank schlechtmachen.",
-   "status": "open"
+   "status": "scheduled",
+   "video": "videos/e088-2.mp4",
+   "posted_for": "2026-12-04",
+   "slot": "mittags",
+   "plannerUrl": [
+    "https://app.metricool.com/planner/calendar?blogId=8265727&openWithPostUuid=8996511228913994892"
+   ],
+   "bb_id": "BB-014"
   },
   {
    "id": "e088-3",
