@@ -135,7 +135,15 @@
    "core": "Wohnung als Ersatzsicherheit: Grundschuld im ersten Rang für die neue Bank; zweiter Rang für andere Banken kaum interessant → Immobilie blockiert. Alternative: gezielte Kapitalbeschaffung (Beleihung zur freien Verwendung).",
    "cluster": "Finanzierung",
    "faktencheck": "Rangfolge im Grundbuch: § 879 BGB (gesetze-im-internet.de) prüfen; keine Garantie, dass Banken 2. Rang ablehnen – 'oft'.",
-   "status": "open"
+   "status": "scheduled",
+   "video": "videos/e085-2.mp4",
+   "posted_for": "2026-12-04",
+   "slot": "morgens",
+   "plannerUrl": [
+    "https://app.metricool.com/planner/calendar?blogId=8265727&openWithPostUuid=-7980915107836247948",
+    "https://app.metricool.com/planner/calendar?blogId=8265727&openWithPostUuid=2827637620315275647"
+   ],
+   "bb_id": "BB-013"
   },
   {
    "id": "e085-3",
