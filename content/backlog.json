@@ -145,7 +145,12 @@
    "core": "Schuldzinsen sind nur Werbungskosten bei Vermietung, wenn das Geld nachweislich für die vermietete Immobilie verwendet wird (Mittelverwendung, nicht die Sicherheit entscheidet). Beleihung 'zur freien Verwendung' → nur der Teil, der in Vermietungsobjekt fließt.",
    "cluster": "Steuern",
    "faktencheck": "MUSS geprüft werden: § 9 Abs. 1 Satz 3 Nr. 1 EStG, § 21 EStG; BMF-/BFH-Grundsatz 'Verwendung der Darlehensmittel' (Primärquelle suchen). Ohne Quelle überspringen. Hinweis 'Steuerberater fragen' in Caption.",
-   "status": "open"
+   "status": "scheduled",
+   "video": "videos/e085-3.mp4",
+   "posted_for": "2026-12-03",
+   "slot": "abends",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8265727&openWithPostUuid=2542223258772983372",
+   "bb_id": "BB-012"
   },
   {
    "id": "e085-4",
