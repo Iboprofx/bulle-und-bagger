@@ -1,0 +1,187 @@
+{
+ "url": "",
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    {
+     "src": "vo/e088-2-1.mp3",
+     "speaker": "Bulle",
+     "text": "Halt! Was passiert, wenn du kaufst, nur weil die Bank Ja sagt?",
+     "dur": 3.73
+    },
+    {
+     "src": "vo/e088-2-2.mp3",
+     "speaker": "Bagger",
+     "text": "Die hat doch alles geprüft. Das passt doch!",
+     "dur": 2.22
+    }
+   ],
+   "text": "",
+   "kicker": "STOPP",
+   "kickerAt": 4,
+   "clip": "hf/bulle.mp4",
+   "clipStart": 0,
+   "sfx": "sfx/bagger_slam.mp3",
+   "contract": {
+    "bank": "BANK",
+    "title": "Kreditzusage",
+    "rows": [
+     [
+      "Kaufpreis",
+      "200.000 €"
+     ],
+     [
+      "Kredit",
+      "200.000 €"
+     ],
+     [
+      "Rate",
+      "900 € / Monat"
+     ],
+     [
+      "Entscheidung",
+      "✓ Zugesagt"
+     ]
+    ],
+    "highlightRow": 3,
+    "highlightAt": 80,
+    "signLabel": "Rechenbeispiel, vor Steuern"
+   }
+  },
+  {
+   "type": "compare",
+   "lines": [
+    {
+     "src": "vo/e088-2-3.mp3",
+     "speaker": "Bulle",
+     "text": "850 Miete, 900 Rate, 100 Kosten. Minus 150 € im Monat.",
+     "dur": 6.42
+    }
+   ],
+   "title": "Jeden Monat",
+   "items": [
+    {
+     "label": "Kaltmiete",
+     "value": "+850 €",
+     "color": "#ffcc00",
+     "sub": "Rechenbeispiel, vor Steuern",
+     "at": 3
+    },
+    {
+     "label": "Rate + Kosten",
+     "value": "−1.000 €",
+     "color": "#ff6b6b",
+     "sub": "900 € Rate + 100 € Kosten",
+     "at": 55
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "lines": [
+    {
+     "src": "vo/e088-2-4.mp3",
+     "speaker": "Bagger",
+     "text": "In 10 Jahren 18.000 € – und die Bank sagt trotzdem Ja?",
+     "dur": 3.89
+    }
+   ],
+   "label": "−150 € im Monat · 10 Jahre",
+   "value": "−18.000 €",
+   "color": "#ff6b6b",
+   "sub": "Annahme: Miete und Kosten bleiben gleich\nRechenbeispiel, vor Steuern",
+   "revealAt": 20
+  },
+  {
+   "type": "number",
+   "lines": [
+    {
+     "src": "vo/e088-2-5.mp3",
+     "speaker": "Bulle",
+     "text": "Hat die sich verrechnet?",
+     "dur": 1.3
+    },
+    {
+     "src": "vo/e088-2-6.mp3",
+     "speaker": "Bagger",
+     "text": "Nein. Die hat genau dieselben Zahlen wie wir.",
+     "dur": 2.79
+    }
+   ],
+   "label": "Bank verrechnet?",
+   "value": "✗ Nein",
+   "color": "#ff6b6b",
+   "sub": "gleiche Zahlen",
+   "revealAt": 45
+  },
+  {
+   "type": "compare",
+   "lines": [
+    {
+     "src": "vo/e088-2-7.mp3",
+     "speaker": "Bulle",
+     "text": "Die Bank prüft vor allem: Kannst du die Rate zahlen – notfalls aus deinem Gehalt?",
+     "dur": 4.65
+    },
+    {
+     "src": "vo/e088-2-8.mp3",
+     "speaker": "Bagger",
+     "text": "Ob sich die Wohnung für dich lohnt, ist nicht ihre Frage.",
+     "dur": 2.95
+    }
+   ],
+   "title": "Was die Bank prüft",
+   "items": [
+    {
+     "label": "Kannst du die Rate zahlen?",
+     "value": "✓ geprüft",
+     "color": "#34d399",
+     "sub": "Einkommen, Ausgaben",
+     "at": 15
+    },
+    {
+     "label": "Lohnt sich die Wohnung für dich?",
+     "value": "Deine Frage",
+     "color": "#ffcc00",
+     "sub": "",
+     "at": 150
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "lines": [
+    {
+     "src": "vo/e088-2-9.mp3",
+     "speaker": "Bulle",
+     "text": "Über ein Drittel der Rate ist Tilgung. Das baut Vermögen auf.",
+     "dur": 3.42
+    }
+   ],
+   "label": "Davon Tilgung (Monat 1)",
+   "value": "333 €",
+   "color": "#34d399",
+   "sub": "von 900 € Rate\nRechenbeispiel, vor Steuern",
+   "revealAt": 20
+  },
+  {
+   "type": "cta",
+   "lines": [
+    {
+     "src": "vo/e088-2-10.mp3",
+     "speaker": "Bagger",
+     "text": "Ein Ja der Bank ist kein Ja zur Wohnung. Rechnest du selbst nach?",
+     "dur": 4.02
+    }
+   ],
+   "text": "Rechnest du\nselbst nach?"
+  },
+  {
+   "type": "jingle",
+   "lines": [],
+   "variant": "full",
+   "dur": 6.1
+  }
+ ]
+}
