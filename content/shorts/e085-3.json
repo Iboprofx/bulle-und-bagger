@@ -1,0 +1,215 @@
+{
+ "url": "",
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    {
+     "src": "vo/e085-3-1.mp3",
+     "speaker": "Bulle",
+     "text": "Halt! Fast 2.000 € Zinsen im Jahr – und keinen Cent davon darfst du absetzen.",
+     "dur": 5.3
+    },
+    {
+     "src": "vo/e085-3-2.mp3",
+     "speaker": "Bagger",
+     "text": "Der Kredit hängt doch an meiner vermieteten Wohnung! Wieso nicht?",
+     "dur": 3.21
+    }
+   ],
+   "text": "",
+   "kicker": "STOPP",
+   "kickerAt": 4,
+   "clip": "hf/bulle.mp4",
+   "clipStart": 0,
+   "sfx": "sfx/bagger_slam.mp3",
+   "contract": {
+    "bank": "STEUERERKLÄRUNG",
+    "title": "Kredit · Zinsen",
+    "rows": [
+     [
+      "Kredit",
+      "50.000 €"
+     ],
+     [
+      "Zinsen 1. Jahr",
+      "1.981 €"
+     ],
+     [
+      "Grundschuld",
+      "Mietwohnung"
+     ],
+     [
+      "Absetzbar",
+      "0 €"
+     ]
+    ],
+    "highlightRow": 3,
+    "highlightAt": 95,
+    "signLabel": "Rechenbeispiel, vereinfacht"
+   }
+  },
+  {
+   "type": "compare",
+   "lines": [
+    {
+     "src": "vo/e085-3-3.mp3",
+     "speaker": "Bulle",
+     "text": "Dein Nachbar: gleicher Kredit. Bei ihm senken die Zinsen die Steuer.",
+     "dur": 4.07
+    }
+   ],
+   "title": "Gleicher Kredit",
+   "items": [
+    {
+     "label": "Nachbar",
+     "value": "1.981 €",
+     "color": "#ffcc00",
+     "sub": "Zinsen senken die Steuer",
+     "at": 10
+    },
+    {
+     "label": "Du",
+     "value": "0 €",
+     "color": "#ff6b6b",
+     "sub": "Zinsen zählen nicht",
+     "at": 70
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "lines": [
+    {
+     "src": "vo/e085-3-4.mp3",
+     "speaker": "Bagger",
+     "text": "Bessere Bank? Besserer Zins?",
+     "dur": 2.22
+    },
+    {
+     "src": "vo/e085-3-5b.mp3",
+     "speaker": "Bulle",
+     "text": "Gleiche Bank, gleicher Zins.",
+     "dur": 1.82
+    }
+   ],
+   "label": "Bessere Bank?",
+   "value": "✗ Nein",
+   "color": "#ff6b6b",
+   "sub": "gleiche Bank · 4 % Zins",
+   "revealAt": 60
+  },
+  {
+   "type": "number",
+   "lines": [
+    {
+     "src": "vo/e085-3-6.mp3",
+     "speaker": "Bagger",
+     "text": "Dann mehr Miete?",
+     "dur": 1.54
+    },
+    {
+     "src": "vo/e085-3-7.mp3",
+     "speaker": "Bulle",
+     "text": "Hat damit nichts zu tun.",
+     "dur": 1.35
+    }
+   ],
+   "label": "Mehr Miete?",
+   "value": "✗ Nein",
+   "color": "#ff6b6b",
+   "sub": "",
+   "revealAt": 50
+  },
+  {
+   "type": "compare",
+   "lines": [
+    {
+     "src": "vo/e085-3-8.mp3",
+     "speaker": "Bulle",
+     "text": "Das Finanzamt fragt nicht, woran der Kredit hängt – sondern wofür das Geld ausgegeben wurde.",
+     "dur": 5.09
+    }
+   ],
+   "title": "Finanzamt fragt",
+   "items": [
+    {
+     "label": "Woran hängt der Kredit?",
+     "value": "zählt nicht",
+     "color": "#ff6b6b",
+     "sub": "z. B. Grundschuld",
+     "at": 15
+    },
+    {
+     "label": "Wofür floss das Geld?",
+     "value": "entscheidet",
+     "color": "#ffcc00",
+     "sub": "",
+     "at": 95
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "lines": [
+    {
+     "src": "vo/e085-3-9.mp3",
+     "speaker": "Bagger",
+     "text": "Er hat damit seine Mietwohnung renoviert. Ich mein Auto bezahlt.",
+     "dur": 3.18
+    }
+   ],
+   "title": "Wofür?",
+   "items": [
+    {
+     "label": "Nachbar",
+     "value": "Mietwohnung",
+     "color": "#ffcc00",
+     "sub": "renoviert · Vermietung",
+     "at": 5
+    },
+    {
+     "label": "Du",
+     "value": "Auto",
+     "color": "#ff6b6b",
+     "sub": "privat",
+     "at": 60
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "lines": [
+    {
+     "src": "vo/e085-3-10b.mp3",
+     "speaker": "Bulle",
+     "text": "Bei 35 % Steuersatz: fast 700 € im Jahr.",
+     "dur": 3.84
+    }
+   ],
+   "label": "Steuer-Unterschied im Jahr",
+   "value": "694 €",
+   "color": "#ffcc00",
+   "sub": "Annahme: 35 % Steuersatz\nRechenbeispiel, vereinfacht · keine Steuerberatung",
+   "revealAt": 20
+  },
+  {
+   "type": "cta",
+   "lines": [
+    {
+     "src": "vo/e085-3-11.mp3",
+     "speaker": "Bagger",
+     "text": "Und du – wofür ist dein Kreditgeld geflossen?",
+     "dur": 2.71
+    }
+   ],
+   "text": "Wofür floss\ndein Kredit?"
+  },
+  {
+   "type": "jingle",
+   "lines": [],
+   "variant": "full",
+   "dur": 6.1
+  }
+ ]
+}
