@@ -1,0 +1,197 @@
+{
+ "url": "",
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    {
+     "src": "vo/e085-2-1.mp3",
+     "speaker": "Bulle",
+     "text": "Halt! 200.000 € wert, null Schulden – und die neue Bank will sie nicht als Sicherheit.",
+     "dur": 5.93
+    },
+    {
+     "src": "vo/e085-2-2.mp3",
+     "speaker": "Bagger",
+     "text": "Die ist doch abbezahlt! Wieso will die keiner?",
+     "dur": 2.56
+    }
+   ],
+   "text": "",
+   "kicker": "STOPP",
+   "kickerAt": 4,
+   "clip": "hf/bulle.mp4",
+   "clipStart": 0,
+   "sfx": "sfx/bagger_slam.mp3",
+   "contract": {
+    "bank": "FINANZIERUNGSANFRAGE",
+    "title": "Sicherheit: Wohnung 1",
+    "rows": [
+     [
+      "Wert (Gutachten)",
+      "200.000 €"
+     ],
+     [
+      "Schulden darauf",
+      "0 €"
+     ],
+     [
+      "Status",
+      "abbezahlt"
+     ],
+     [
+      "Neue Bank nimmt sie?",
+      "✗ Nein"
+     ]
+    ],
+    "highlightRow": 3,
+    "highlightAt": 150,
+    "signLabel": "Beispiel, vereinfacht"
+   }
+  },
+  {
+   "type": "number",
+   "lines": [
+    {
+     "src": "vo/e085-2-3.mp3",
+     "speaker": "Bagger",
+     "text": "Ist sie vielleicht zu wenig wert?",
+     "dur": 1.72
+    },
+    {
+     "src": "vo/e085-2-4b.mp3",
+     "speaker": "Bulle",
+     "text": "Gutachten: 200.000.",
+     "dur": 2.03
+    }
+   ],
+   "label": "Zu wenig wert?",
+   "value": "✗ Nein",
+   "color": "#ff6b6b",
+   "sub": "Gutachten: 200.000 €",
+   "revealAt": 60
+  },
+  {
+   "type": "number",
+   "lines": [
+    {
+     "src": "vo/e085-2-5b.mp3",
+     "speaker": "Bulle",
+     "text": "Blockiert hast du sie selbst. Vor drei Jahren.",
+     "dur": 2.45
+    }
+   ],
+   "label": "Blockiert von",
+   "value": "dir selbst",
+   "color": "#ffcc00",
+   "sub": "vor 3 Jahren",
+   "revealAt": 18
+  },
+  {
+   "type": "number",
+   "lines": [
+    {
+     "src": "vo/e085-2-6.mp3",
+     "speaker": "Bagger",
+     "text": "Ich? Ich hab doch nie was auf die Wohnung geliehen!",
+     "dur": 2.69
+    }
+   ],
+   "label": "Kredit auf Wohnung 1?",
+   "value": "0 €",
+   "color": "#34d399",
+   "sub": "nie etwas geliehen",
+   "revealAt": 45
+  },
+  {
+   "type": "compare",
+   "lines": [
+    {
+     "src": "vo/e085-2-7.mp3",
+     "speaker": "Bulle",
+     "text": "Stimmt. Aber für Wohnung 2 wollte die Bank mehr Sicherheit. Seitdem hat sie eine Grundschuld auf dieser Wohnung – auf Platz 1.",
+     "dur": 7.13
+    }
+   ],
+   "title": "Wohnung 1",
+   "items": [
+    {
+     "label": "Kredit für Wohnung 2",
+     "value": "alte Bank",
+     "color": "#ffcc00",
+     "sub": "will mehr Sicherheit",
+     "at": 40
+    },
+    {
+     "label": "Platz 1",
+     "value": "Grundschuld",
+     "color": "#ff6b6b",
+     "sub": "der alten Bank",
+     "at": 140
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "lines": [
+    {
+     "src": "vo/e085-2-8.mp3",
+     "speaker": "Bulle",
+     "text": "Die neue Bank käme nur auf Platz 2. Wird versteigert, kriegt Platz 1 zuerst sein Geld.",
+     "dur": 5.27
+    }
+   ],
+   "title": "Bei Versteigerung",
+   "items": [
+    {
+     "label": "Platz 2 · neue Bank",
+     "value": "erst danach",
+     "color": "#ff6b6b",
+     "sub": "bekommt nur, was übrig ist",
+     "at": 10
+    },
+    {
+     "label": "Platz 1 · alte Bank",
+     "value": "zuerst",
+     "color": "#ffcc00",
+     "sub": "",
+     "at": 105
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "lines": [
+    {
+     "src": "vo/e085-2-9.mp3",
+     "speaker": "Bagger",
+     "text": "Und Platz 2 wollen viele Banken nicht.",
+     "dur": 2.61
+    }
+   ],
+   "label": "Platz 2 für die neue Bank?",
+   "value": "oft: Nein",
+   "color": "#ff6b6b",
+   "sub": "Beispiel, vereinfacht\nkeine Finanzierungsberatung",
+   "revealAt": 25
+  },
+  {
+   "type": "cta",
+   "lines": [
+    {
+     "src": "vo/e085-2-10b.mp3",
+     "speaker": "Bagger",
+     "text": "Wer steht bei deiner Wohnung auf Platz 1?",
+     "dur": 1.93
+    }
+   ],
+   "text": "Wer steht bei dir\nauf Platz 1?"
+  },
+  {
+   "type": "jingle",
+   "lines": [],
+   "variant": "full",
+   "dur": 6.1
+  }
+ ]
+}
