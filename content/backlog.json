@@ -168,7 +168,12 @@
    "core": "Miete minus Rate ist kein Cashflow: Rücklage Instandhaltung (€/m²/Jahr), Mietausfall, Verwaltung, nicht umlagefähige Kosten abziehen → bleibt kaum etwas. Eigenes Rechenbeispiel. Achtung: Winkel ähnlich BB-006 → erst nach BB-016 einsetzen.",
    "cluster": "Cashflow",
    "faktencheck": "Nur Rechenbeispiel; Annahmen (z. B. 15 €/m²/Jahr Rücklage, 30 € Verwaltung) im Bild zeigen.",
-   "status": "open"
+   "status": "scheduled",
+   "video": "videos/e085-4.mp4",
+   "posted_for": "2026-12-05",
+   "slot": "mittags",
+   "bb_id": "BB-017",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8265727&openWithPostUuid=-2532244160084553729"
   },
   {
    "id": "e085-5",
