@@ -256,7 +256,15 @@
    "core": "Banken setzen Modernisierungskosten oft nicht voll als Wertsteigerung an (Abschlag ähnlich Neuwagen) → mehr Eigenkapital nötig als gedacht.",
    "cluster": "Finanzierung",
    "faktencheck": "Als 'oft/kann' formulieren, keine feste Quote als Regel.",
-   "status": "open"
+   "status": "scheduled",
+   "video": "videos/e088-5.mp4",
+   "posted_for": "2026-12-05 07:00 (FB 09:30)",
+   "slot": "morgens",
+   "draft": false,
+   "bb_id": "BB-016",
+   "hook_used": "Halt! 20.000 € für Bad und Küche – und die Bank rechnet nur mit 10.000. / Die Rechnungen sind echt! Wo sind die anderen 10.000?",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8265727&openWithPostUuid=8556143835665156755",
+   "plannerUrlFacebook": "https://app.metricool.com/planner/calendar?blogId=8265727&openWithPostUuid=-45420910851307706"
   },
   {
    "id": "e088-6",
