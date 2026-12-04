@@ -1,0 +1,17 @@
+{
+  "date": "05.12.2026",
+  "source": "Quelle: IW-Wohnindex Q3 2026 · Angebotspreise & -mieten, ggü. Vorjahr",
+  "music": 0.07,
+  "beats": [
+    {"src": "vo/news2-1.mp3", "talk": "talk/news2-1.mp4", "text": "Mieten: plus vier Komma fünf Prozent in einem Jahr.", "dur": 2.95, "pose": "bagger_talk",
+     "visual": {"type": "number", "value": "+4,5 %", "label": "Angebotsmieten bundesweit", "color": "#e5484d"}, "keyword": "MIETEN STEIGEN"},
+    {"src": "vo/news2-2.mp3", "talk": "talk/news2-2.mp4", "text": "Und die Kaufpreise? Fast unverändert: plus null Komma drei.", "dur": 3.5, "pose": "bagger_talk",
+     "visual": {"type": "number", "value": "+0,3 %", "label": "Kaufpreise Eigentumswohnungen", "color": "#1f6feb"}, "keyword": "KAUFPREISE?"},
+    {"src": "vo/news2-3.mp3", "talk": "talk/news2-3.mp4", "text": "In Stuttgart sind die Angebotspreise sogar um drei Komma neun Prozent gefallen!", "dur": 4.21, "pose": "bagger_shock",
+     "visual": {"type": "number", "value": "−3,9 %", "label": "Stuttgart, Kaufpreise", "color": "#e5484d"}, "keyword": "STUTTGART"},
+    {"src": "vo/news2-4.mp3", "talk": "talk/news2-4.mp4", "text": "Laut Institut der deutschen Wirtschaft treiben die hohen Zinsen viele zurück in die Miete.", "dur": 4.26, "pose": "bagger_talk",
+     "visual": {"type": "badge", "text": "Hohe Zinsen → mehr Mieter", "icon": "🏦"}, "keyword": "ZURÜCK IN DIE MIETE"},
+    {"src": "vo/news2-5.mp3", "talk": "talk/news2-5.mp4", "text": "Für Vermieter heißt das: mehr Nachfrage. Für Käufer: mehr Spielraum beim Verhandeln. Und du – kaufen oder abwarten?", "dur": 7.11, "pose": "bagger_talk",
+     "visual": {"type": "checks", "items": ["Vermieter: mehr Nachfrage", "Käufer: mehr Verhandlungsspielraum"]}, "keyword": "KAUFEN ODER WARTEN?"}
+  ]
+}
