@@ -76,8 +76,8 @@ const VisualView: React.FC<{v: Visual; len: number}> = ({v, len}) => {
   if (v.type === 'badge') {
     return (
       <div style={{...wrap, flexDirection: 'column', gap: 10}}>
-        {v.icon && <div style={{fontSize: 190, lineHeight: 1}}>{v.icon}</div>}
-        <div style={{fontSize: 170, fontWeight: 900, color: v.color ?? C.navy, lineHeight: 1}}>{v.text}</div>
+        {v.icon && <div style={{fontSize: 150, lineHeight: 1}}>{v.icon}</div>}
+        <div style={{fontSize: v.text.length > 6 ? 120 : 170, fontWeight: 900, whiteSpace: "nowrap", color: v.color ?? C.navy, lineHeight: 1}}>{v.text}</div>
       </div>
     );
   }
