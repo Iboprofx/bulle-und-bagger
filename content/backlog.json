@@ -170,10 +170,12 @@
    "faktencheck": "Nur Rechenbeispiel; Annahmen (z. B. 15 €/m²/Jahr Rücklage, 30 € Verwaltung) im Bild zeigen.",
    "status": "scheduled",
    "video": "videos/e085-4.mp4",
-   "posted_for": "2026-12-05",
+   "posted_for": "2026-12-05 12:00",
    "slot": "mittags",
    "bb_id": "BB-017",
-   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8265727&openWithPostUuid=-2532244160084553729"
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8265727&openWithPostUuid=-2532244160084553729",
+   "draft": false,
+   "hook_used": "Halt! 90 € Plus im Monat. Was passiert damit nach einem Jahr? / Zwölf mal 90 – 1.080 € mehr auf dem Konto!"
   },
   {
    "id": "e085-5",
