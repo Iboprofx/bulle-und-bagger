@@ -222,7 +222,14 @@
    "core": "Gleiche Kennzahl, anderer Überschuss: Bei schlechter Lage verlangt die Bank höhere Tilgung (z. B. 4 % statt 2 %) → Brutto-Vorsprung schrumpft. Eigene Zahlen mit aktuellem Zinsniveau rechnen.",
    "cluster": "Finanzierung",
    "faktencheck": "Rechnung in Python, Zins aktuell plausibel wählen (Bundesbank-Zinsstatistik als Orientierung), 'Rechenbeispiel, vor Steuern'.",
-   "status": "open"
+   "status": "scheduled",
+   "video": "videos/e088-3.mp4",
+   "posted_for": "2026-12-04",
+   "slot": "abends",
+   "plannerUrl": [
+    "https://app.metricool.com/planner/calendar?blogId=8265727&openWithPostUuid=4954723412343735161"
+   ],
+   "bb_id": "BB-015"
   },
   {
    "id": "e088-4",
