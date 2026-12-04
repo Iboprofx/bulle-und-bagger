@@ -1,0 +1,208 @@
+{
+ "url": "",
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    {
+     "src": "vo/e088-3-1.mp3",
+     "speaker": "Bulle",
+     "text": "Halt! 8,8 % Rendite – und nur 25 € mehr im Monat als bei 6,5?",
+     "dur": 6.03
+    },
+    {
+     "src": "vo/e088-3-2.mp3",
+     "speaker": "Bagger",
+     "text": "Die Landwohnung bringt doch 190 € mehr Miete! Wo sind die hin?",
+     "dur": 3.76
+    }
+   ],
+   "text": "",
+   "kicker": "STOPP",
+   "kickerAt": 4,
+   "clip": "hf/bulle.mp4",
+   "clipStart": 0,
+   "sfx": "sfx/bagger_slam.mp3",
+   "contract": {
+    "bank": "EXPOSÉ",
+    "title": "Zwei Wohnungen",
+    "rows": [
+     [
+      "Land · Mietrendite",
+      "8,8 %"
+     ],
+     [
+      "Stadt · Mietrendite",
+      "6,5 %"
+     ],
+     [
+      "Miete − Rate",
+      "+100 € / +75 €"
+     ]
+    ],
+    "highlightRow": 2,
+    "highlightAt": 95,
+    "signLabel": "Rechenbeispiel, vor Steuern, ohne Kosten"
+   }
+  },
+  {
+   "type": "compare",
+   "lines": [
+    {
+     "src": "vo/e088-3-3.mp3",
+     "speaker": "Bulle",
+     "text": "Land: 733 Miete. Stadt: 542.",
+     "dur": 4.96
+    }
+   ],
+   "title": "Kaufpreis je 100.000 €",
+   "items": [
+    {
+     "label": "Land · Kaltmiete",
+     "value": "733 €",
+     "color": "#34d399",
+     "sub": "8,8 % Mietrendite",
+     "at": 8
+    },
+    {
+     "label": "Stadt · Kaltmiete",
+     "value": "542 €",
+     "color": "#ffcc00",
+     "sub": "6,5 % Mietrendite",
+     "at": 96
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "lines": [
+    {
+     "src": "vo/e088-3-4.mp3",
+     "speaker": "Bagger",
+     "text": "Gleicher Kredit – und trotzdem 166 € mehr Rate!",
+     "dur": 4.2
+    }
+   ],
+   "label": "Rate Land vs. Stadt",
+   "value": "+166 €",
+   "color": "#ff6b6b",
+   "sub": "Kredit je 100.000 €\nRechenbeispiel, vor Steuern",
+   "revealAt": 58
+  },
+  {
+   "type": "number",
+   "lines": [
+    {
+     "src": "vo/e088-3-5.mp3",
+     "speaker": "Bulle",
+     "text": "Höherer Zins? Nein. Beide 3,6 %.",
+     "dur": 3.86
+    }
+   ],
+   "label": "Höherer Zins?",
+   "value": "Nein: je 3,6 %",
+   "color": "#ffcc00",
+   "sub": "Zins nur Beispiel, 10 Jahre fest",
+   "revealAt": 40
+  },
+  {
+   "type": "compare",
+   "lines": [
+    {
+     "src": "vo/e088-3-6.mp3",
+     "speaker": "Bagger",
+     "text": "Weil die Bank für die Landwohnung 4 % Tilgung will. In der Stadt nur 2.",
+     "dur": 4.1
+    }
+   ],
+   "title": "Tilgung (Annahme im Beispiel)",
+   "items": [
+    {
+     "label": "Land",
+     "value": "4 %",
+     "color": "#ff6b6b",
+     "sub": "Rate 633 € / Monat",
+     "at": 42
+    },
+    {
+     "label": "Stadt",
+     "value": "2 %",
+     "color": "#ffcc00",
+     "sub": "Rate 467 € / Monat",
+     "at": 92
+    }
+   ]
+  },
+  {
+   "type": "debt",
+   "lines": [
+    {
+     "src": "vo/e088-3-7.mp3",
+     "speaker": "Bulle",
+     "text": "Dafür sind nach 10 Jahren 24.000 € mehr abbezahlt.",
+     "dur": 3.84
+    }
+   ],
+   "title": "Schon abbezahlt",
+   "start": 100000,
+   "from": 5,
+   "to": 95,
+   "mode": "sum",
+   "a": {
+    "label": "Land · 4 %",
+    "values": [
+     0,
+     4067,
+     8282,
+     12652,
+     17182,
+     21877,
+     26745,
+     31790,
+     37020,
+     42442,
+     48062
+    ],
+    "color": "#34d399",
+    "dig": 1
+   },
+   "b": {
+    "label": "Stadt · 2 %",
+    "values": [
+     0,
+     2033,
+     4141,
+     6326,
+     8591,
+     10939,
+     13372,
+     15895,
+     18510,
+     21221,
+     24031
+    ],
+    "color": "#ffcc00",
+    "dig": 0.3
+   },
+   "note": "Rechenbeispiel, vor Steuern · Zins 3,6 % fest"
+  },
+  {
+   "type": "cta",
+   "lines": [
+    {
+     "src": "vo/e088-3-8.mp3",
+     "speaker": "Bagger",
+     "text": "Rechnest du vor dem Kauf mit der echten Rate?",
+     "dur": 2.53
+    }
+   ],
+   "text": "Rechnest du mit\nder echten Rate?"
+  },
+  {
+   "type": "jingle",
+   "lines": [],
+   "variant": "full",
+   "dur": 6.1
+  }
+ ]
+}
