@@ -1,7 +1,7 @@
 // Format „IMMONEWS“ (ab 05.12.2026): eine Figur als Nachrichtensprecher unten, oben pro Satz ein Bild + Schlagwort,
 // heller Hintergrund, feste Kopfzeile mit Datum, Untertitel Wort für Wort. 20–30 s, eine Stimme.
 import React from 'react';
-import {AbsoluteFill, Audio, Img, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig, Easing} from 'remotion';
+import {AbsoluteFill, Audio, Img, OffthreadVideo, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig, Easing} from 'remotion';
 import {fr} from './Cashflow';
 
 const FONT = '"Inter Display", "Inter", sans-serif';
@@ -12,7 +12,7 @@ export type Visual =
   | {type: 'chart'; from: number; to: number; fromLabel: string; toLabel: string; unit?: string; color?: string}
   | {type: 'badge'; text: string; icon?: string; color?: string}
   | {type: 'checks'; items: string[]};
-export type NewsBeat = {src: string; text: string; dur: number; pose: string; visual: Visual; keyword?: string};
+export type NewsBeat = {src: string; text: string; dur: number; pose: string; talk?: string; visual: Visual; keyword?: string};
 export type NewsProps = {date: string; title?: string; beats: NewsBeat[]; source?: string; music?: number};
 
 const GAP = 2;
@@ -34,7 +34,7 @@ const VisualView: React.FC<{v: Visual; len: number}> = ({v, len}) => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
   const p = spring({frame: f - 1, fps, config: {damping: 11, stiffness: 160}});
-  const wrap: React.CSSProperties = {position: 'absolute', top: 400, left: 60, right: 60, height: 520, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: FONT, transform: `scale(${0.6 + 0.4 * p})`, opacity: Math.min(1, p * 1.6)};
+  const wrap: React.CSSProperties = {position: 'absolute', top: 390, left: 60, right: 60, height: 460, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: FONT, transform: `scale(${0.6 + 0.4 * p})`, opacity: Math.min(1, p * 1.6)};
   if (v.type === 'number') {
     let text = v.value;
     if (v.countFrom !== undefined && v.countTo !== undefined) {
@@ -49,7 +49,7 @@ const VisualView: React.FC<{v: Visual; len: number}> = ({v, len}) => {
     );
   }
   if (v.type === 'chart') {
-    const W = 880, H = 380, x0 = 60, x1 = W - 60;
+    const W = 880, H = 340, x0 = 60, x1 = W - 60;
     const lo = Math.min(v.from, v.to), hi = Math.max(v.from, v.to);
     const y = (val: number) => H - 70 - ((val - lo) / (hi - lo || 1)) * (H - 170);
     const t = interpolate(f, [4, 30], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.inOut(Easing.cubic)});
@@ -106,10 +106,17 @@ const WordCaption: React.FC<{text: string; dur: number}> = ({text, dur}) => {
   for (let k = 0; k < words.length; k++) { acc += w[k]; if (f < (acc / tot) * dur) { idx = k; break; } }
   const word = words[idx].replace(/[.,:;!?]+$/, '');
   return (
-    <div style={{position: 'absolute', top: 1000, width: '100%', textAlign: 'center', fontFamily: FONT, fontSize: 76, fontWeight: 900, color: C.yellow, textTransform: 'uppercase',
+    <div style={{position: 'absolute', top: 905, width: '100%', textAlign: 'center', fontFamily: FONT, fontSize: 76, fontWeight: 900, color: C.yellow, textTransform: 'uppercase',
       textShadow: '0 0 6px #000, 4px 4px 0 #000, -4px -4px 0 #000, 4px -4px 0 #000, -4px 4px 0 #000, 0 6px 14px rgba(0,0,0,0.5)'}}>{word}</div>
   );
 };
+
+const TalkAnchor: React.FC<{src: string}> = ({src}) => (
+  <div style={{position: 'absolute', bottom: 0, left: 0, right: 0, height: 1000, overflow: 'hidden',
+    WebkitMaskImage: 'linear-gradient(180deg, transparent 0%, #000 12%, #000 100%)', maskImage: 'linear-gradient(180deg, transparent 0%, #000 12%, #000 100%)'}}>
+    <OffthreadVideo src={staticFile(src)} muted style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: '50% 8%'}} />
+  </div>
+);
 
 const Anchor: React.FC<{pose: string; len: number}> = ({pose, len}) => {
   const f = useCurrentFrame();
@@ -135,9 +142,9 @@ export const News: React.FC<NewsProps> = (p) => {
       <AbsoluteFill style={{backgroundImage: 'radial-gradient(rgba(27,43,94,0.07) 2px, transparent 2px)', backgroundSize: '44px 44px', transform: `translateY(${(f * 0.4) % 44}px)`}} />
       {blocks.map(({b, from, len}, i) => (
         <Sequence key={i} from={from} durationInFrames={len}>
+          {b.talk ? <TalkAnchor src={b.talk} /> : <Anchor pose={b.pose} len={len} />}
           <VisualView v={b.visual} len={len} />
           {b.keyword && <KeywordView text={b.keyword} />}
-          <Anchor pose={b.pose} len={len} />
           <Sequence from={1}><Audio src={staticFile(b.src)} /></Sequence>
           <Sequence from={1} durationInFrames={fr(b.dur)}><WordCaption text={b.text} dur={fr(b.dur)} /></Sequence>
         </Sequence>
@@ -152,5 +159,5 @@ export const News: React.FC<NewsProps> = (p) => {
 const KeywordView: React.FC<{text: string}> = ({text}) => {
   const f = useCurrentFrame();
   const o = interpolate(f, [3, 9], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
-  return <div style={{position: 'absolute', top: 935, width: '100%', textAlign: 'center', fontFamily: FONT, fontSize: 50, fontWeight: 900, color: C.ink, letterSpacing: 2, opacity: o}}>{text}</div>;
+  return <div style={{position: 'absolute', top: 845, width: '100%', textAlign: 'center', fontFamily: FONT, fontSize: 50, fontWeight: 900, color: C.ink, letterSpacing: 2, opacity: o}}>{text}</div>;
 };

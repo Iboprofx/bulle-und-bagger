@@ -12,7 +12,8 @@
     "color": "#e23d3d",
     "value": "4,3 %"
    },
-   "keyword": "ZINSEN STEIGEN"
+   "keyword": "ZINSEN STEIGEN",
+   "talk": "talk/news1-1.mp4"
   },
   {
    "src": "vo/news1-2.mp3",
@@ -27,7 +28,8 @@
     "toLabel": "Nov 2026",
     "unit": " %"
    },
-   "keyword": "VOR EINEM JAHR"
+   "keyword": "VOR EINEM JAHR",
+   "talk": "talk/news1-2.mp4"
   },
   {
    "src": "vo/news1-3.mp3",
@@ -40,7 +42,8 @@
     "value": "300.000 €",
     "color": "#1b2b5e"
    },
-   "keyword": "RECHENBEISPIEL"
+   "keyword": "RECHENBEISPIEL",
+   "talk": "talk/news1-3.mp4"
   },
   {
    "src": "vo/news1-4.mp3",
@@ -56,7 +59,8 @@
     "suffix": " €",
     "color": "#e23d3d"
    },
-   "keyword": "JEDEN MONAT"
+   "keyword": "JEDEN MONAT",
+   "talk": "talk/news1-4.mp4"
   },
   {
    "src": "vo/news1-5.mp3",
@@ -69,7 +73,8 @@
     "text": "EZB",
     "color": "#1b2b5e"
    },
-   "keyword": "NÄCHSTE ERHÖHUNG?"
+   "keyword": "NÄCHSTE ERHÖHUNG?",
+   "talk": "talk/news1-5.mp4"
   },
   {
    "src": "vo/news1-6.mp3",
@@ -83,7 +88,8 @@
      "Mit Puffer rechnen"
     ]
    },
-   "keyword": "WAS DU TUN KANNST"
+   "keyword": "WAS DU TUN KANNST",
+   "talk": "talk/news1-6.mp4"
   }
  ],
  "source": "Quelle: Interhyp (Stand 12.11.2026) · Rechenbeispiel, nur Zinsanteil"
