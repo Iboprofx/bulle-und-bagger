@@ -1,0 +1,171 @@
+{
+ "url": "",
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    {
+     "src": "vo/e088-5-1.mp3",
+     "speaker": "Bulle",
+     "text": "Halt! 20.000 € für Bad und Küche – und die Bank rechnet nur mit 10.000.",
+     "dur": 5.35
+    },
+    {
+     "src": "vo/e088-5-2.mp3",
+     "speaker": "Bagger",
+     "text": "Die Rechnungen sind echt! Wo sind die anderen 10.000?",
+     "dur": 3.08
+    }
+   ],
+   "text": "",
+   "kicker": "STOPP",
+   "kickerAt": 4,
+   "clip": "hf/bulle.mp4",
+   "clipStart": 0,
+   "sfx": "sfx/bagger_slam.mp3",
+   "contract": {
+    "bank": "FINANZIERUNGSANFRAGE",
+    "title": "Kauf + Modernisierung",
+    "rows": [
+     [
+      "Kaufpreis",
+      "150.000 €"
+     ],
+     [
+      "Bad + Küche",
+      "20.000 €"
+     ],
+     [
+      "Bank rechnet an",
+      "nur 10.000 €"
+     ]
+    ],
+    "highlightRow": 2,
+    "highlightAt": 128,
+    "signLabel": "Beispiel, vereinfacht"
+   }
+  },
+  {
+   "type": "number",
+   "lines": [
+    {
+     "src": "vo/e088-5-3.mp3",
+     "speaker": "Bagger",
+     "text": "Hab ich die Wohnung zu teuer gekauft?",
+     "dur": 1.82
+    },
+    {
+     "src": "vo/e088-5-4.mp3",
+     "speaker": "Bulle",
+     "text": "Nein. Genau zum Wert aus dem Gutachten.",
+     "dur": 2.53
+    }
+   ],
+   "label": "Zu teuer gekauft?",
+   "value": "✗ Nein",
+   "color": "#ff6b6b",
+   "sub": "Kaufpreis = Gutachten",
+   "revealAt": 62
+  },
+  {
+   "type": "number",
+   "lines": [
+    {
+     "src": "vo/e088-5-5.mp3",
+     "speaker": "Bulle",
+     "text": "Und jetzt fehlen dir 10.000 € Eigenkapital – für Geld, das du schon ausgegeben hast.",
+     "dur": 4.88
+    }
+   ],
+   "label": "Fehlt dir jetzt",
+   "value": "10.000 €",
+   "color": "#ff6b6b",
+   "sub": "Eigenkapital\nAnnahme: Bank finanziert nur ihren Wert",
+   "revealAt": 30
+  },
+  {
+   "type": "number",
+   "lines": [
+    {
+     "src": "vo/e088-5-6.mp3",
+     "speaker": "Bagger",
+     "text": "Dann war der Handwerker zu teuer!",
+     "dur": 1.69
+    },
+    {
+     "src": "vo/e088-5-7.mp3",
+     "speaker": "Bulle",
+     "text": "Auch nicht. Ganz normaler Preis.",
+     "dur": 1.85
+    }
+   ],
+   "label": "Handwerker zu teuer?",
+   "value": "✗ Nein",
+   "color": "#ff6b6b",
+   "sub": "normaler Preis",
+   "revealAt": 58
+  },
+  {
+   "type": "compare",
+   "lines": [
+    {
+     "src": "vo/e088-5-8.mp3",
+     "speaker": "Bulle",
+     "text": "Die Bank fragt nicht, was du bezahlt hast – sondern was ein Käufer danach mehr zahlen würde. Vorsichtig gerechnet.",
+     "dur": 6.24
+    }
+   ],
+   "title": "Was zählt für die Bank?",
+   "items": [
+    {
+     "label": "Du hast bezahlt",
+     "value": "20.000 €",
+     "color": "#ffcc00",
+     "sub": "zählt nicht",
+     "at": 12
+    },
+    {
+     "label": "Käufer zahlt mehr",
+     "value": "+10.000 €",
+     "color": "#34d399",
+     "sub": "vorsichtig gerechnet",
+     "at": 95
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "lines": [
+    {
+     "src": "vo/e088-5-9.mp3",
+     "speaker": "Bagger",
+     "text": "Weg ist das Geld nicht: Bad und Küche bleiben. Leihen kannst du darauf nur weniger.",
+     "dur": 4.72
+    }
+   ],
+   "label": "Bad + Küche",
+   "value": "bleiben deine",
+   "color": "#34d399",
+   "sub": "Kredit darauf: weniger\nBeispiel, vereinfacht – keine Finanzierungsberatung",
+   "revealAt": 20
+  },
+  {
+   "type": "cta",
+   "lines": [
+    {
+     "src": "vo/e088-5-10.mp3",
+     "speaker": "Bagger",
+     "text": "Planst du bei Modernisierungen einen Puffer ein?",
+     "dur": 2.58
+    }
+   ],
+   "text": "Planst du einen\nPuffer ein?"
+  },
+  {
+   "type": "jingle",
+   "lines": [],
+   "variant": "full",
+   "dur": 6.1
+  }
+ ]
+}
