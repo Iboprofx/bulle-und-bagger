@@ -3,12 +3,15 @@ import {Composition} from 'remotion';
 import {Cashflow, defaultCashflowProps, cashflowDuration} from './Cashflow';
 import {Video1, v1Defaults, v1Duration} from './Video1';
 import {Short, shortDuration} from './Short';
+import {Reel, reelDuration} from './Reel';
+import reelDemo from '../content/shorts/v2-demo.json';
 import {short1} from './Short1';
 import {short2} from './Short2';
 import {Jingle, jingleDefaults} from './Jingle';
 
 export const RemotionRoot: React.FC = () => (
   <>
+  <Composition id="Reel" component={Reel as any} width={1080} height={1920} fps={30} durationInFrames={reelDuration(reelDemo as any)} defaultProps={reelDemo as any} calculateMetadata={({props}) => ({durationInFrames: reelDuration(props as any)})} />
   <Composition id="Short" component={Short as any} width={1080} height={1920} fps={30} durationInFrames={shortDuration(short1)} defaultProps={short1 as any} calculateMetadata={({props}) => ({durationInFrames: shortDuration(props as any)})} />
   <Composition id="Jingle" component={Jingle as any} width={1080} height={1920} fps={30} durationInFrames={181} defaultProps={jingleDefaults as any} />
   <Composition id="Short2" component={Short as any} width={1080} height={1920} fps={30} durationInFrames={shortDuration(short2)} defaultProps={short2 as any} />

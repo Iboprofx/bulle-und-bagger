@@ -1,0 +1,187 @@
+{
+ "beats": [
+  {
+   "line": {
+    "src": "vo/v2demo-1.mp3",
+    "text": "Neunzig Euro Plus. Jeden Monat. Sagt der Verkäufer.",
+    "speaker": "Bagger",
+    "dur": 3.44
+   },
+   "clip": "hf/bagger.mp4",
+   "clipStart": 1.0,
+   "zoom": 1.12,
+   "top": "Miete 350 € · Rate 260 €",
+   "big": {
+    "value": "+90 €",
+    "color": "#34d399",
+    "sub": "jeden Monat?",
+    "at": 2,
+    "slam": true
+   },
+   "note": "Rechenbeispiel, vor Steuern",
+   "rate": 0.35
+  },
+  {
+   "line": {
+    "src": "vo/v2demo-2.mp3",
+    "text": "Und warum ist dein Konto nach einem Jahr trotzdem leer?",
+    "speaker": "Bulle",
+    "dur": 2.95
+   },
+   "clip": "hf/bulle.mp4",
+   "clipStart": 0.6,
+   "zoom": 1.1,
+   "top": "Nach 1 Jahr auf dem Konto:",
+   "big": {
+    "value": "",
+    "countFrom": 0,
+    "countTo": 1080,
+    "color": "#34d399",
+    "at": 0,
+    "strike": true,
+    "sub": "Tatsächlich: 0 €"
+   }
+  },
+  {
+   "line": {
+    "src": "vo/v2demo-3.mp3",
+    "text": "Der Mieter zahlt pünktlich. Und die Rate stimmt auch.",
+    "speaker": "Bagger",
+    "dur": 2.9
+   },
+   "clip": "hf/bagger.mp4",
+   "clipStart": 4.3,
+   "zoom": 1.15,
+   "dim": 0.45,
+   "checks": [
+    {
+     "text": "Mieter zahlt pünktlich",
+     "at": 3
+    },
+    {
+     "text": "Rate stimmt",
+     "at": 40
+    }
+   ],
+   "rate": 0.2
+  },
+  {
+   "line": {
+    "src": "vo/v2demo-4.mp3",
+    "text": "Eben. Der Fehler steckt in Zeilen, die gar nicht dastehen.",
+    "speaker": "Bulle",
+    "dur": 3.23
+   },
+   "stack": {
+    "title": "Was bleibt wirklich?",
+    "start": 350,
+    "startLabel": "Miete",
+    "rows": [
+     {
+      "label": "Rate",
+      "value": -260,
+      "at": 0
+     },
+     {
+      "label": "Hausgeld (nicht umlegbar)",
+      "value": -40,
+      "at": 99999
+     },
+     {
+      "label": "Rücklage Reparaturen",
+      "value": -45,
+      "at": 99999
+     },
+     {
+      "label": "Puffer Mietausfall",
+      "value": -20,
+      "at": 99999
+     }
+    ],
+    "unknown": true
+   },
+   "note": "Rechenbeispiel, vor Steuern"
+  },
+  {
+   "line": {
+    "src": "vo/v2demo-5.mp3",
+    "text": "Das Hausgeld zahlt doch der Mieter?",
+    "speaker": "Bagger",
+    "dur": 1.88
+   },
+   "clip": "hf/bagger.mp4",
+   "clipStart": 1.3,
+   "zoom": 1.35,
+   "top": "Hausgeld zahlt doch der Mieter?",
+   "rate": 0.3
+  },
+  {
+   "line": {
+    "src": "vo/v2demo-6.mp3",
+    "text": "Nicht alles. Vierzig Euro bleiben bei dir. Dazu Rücklage für Reparaturen: fünfundvierzig. Und ein Puffer für Mietausfall: zwanzig.",
+    "speaker": "Bulle",
+    "dur": 8.33
+   },
+   "stack": {
+    "title": "Was bleibt wirklich?",
+    "start": 350,
+    "startLabel": "Miete",
+    "rows": [
+     {
+      "label": "Rate",
+      "value": -260,
+      "at": 0
+     },
+     {
+      "label": "Hausgeld (nicht umlegbar)",
+      "value": -40,
+      "at": 20
+     },
+     {
+      "label": "Rücklage Reparaturen",
+      "value": -45,
+      "at": 118
+     },
+     {
+      "label": "Puffer Mietausfall",
+      "value": -20,
+      "at": 196
+     }
+    ]
+   },
+   "note": "Rechenbeispiel, vor Steuern"
+  },
+  {
+   "line": {
+    "src": "vo/v2demo-7.mp3",
+    "text": "Dann sind's ja minus fünfzehn Euro. Jeden Monat!",
+    "speaker": "Bagger",
+    "dur": 3.26
+   },
+   "clip": "hf/bagger.mp4",
+   "clipStart": 3.5,
+   "zoom": 1.2,
+   "dim": 0.35,
+   "big": {
+    "value": "−15 €",
+    "color": "#ff5a5a",
+    "sub": "jeden Monat",
+    "at": 2,
+    "slam": true
+   },
+   "rate": 0.3
+  },
+  {
+   "line": {
+    "src": "vo/v2demo-8.mp3",
+    "text": "Und du? Rechnest du nur Miete minus Rate?",
+    "speaker": "Bulle",
+    "dur": 2.82
+   },
+   "clip": "hf/bulle.mp4",
+   "clipStart": 2.2,
+   "zoom": 1.15,
+   "top": "Miete − Rate = Gewinn?"
+  }
+ ]
+}
