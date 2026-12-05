@@ -1,0 +1,99 @@
+{
+ "date": "05.12.2026",
+ "beats": [
+  {
+   "src": "vo/fast/news1-1.mp3",
+   "text": "Bauzinsen: 4,3 Prozent.",
+   "dur": 2.14,
+   "pose": "bulle_talk",
+   "visual": {
+    "type": "number",
+    "label": "Bauzinsen, 10 Jahre fest",
+    "color": "#e23d3d",
+    "value": "4,3 %"
+   },
+   "keyword": "ZINSEN STEIGEN",
+   "talk": "talk/news1-1.mp4"
+  },
+  {
+   "src": "vo/fast/news1-2.mp3",
+   "text": "Vor einem Jahr waren es noch 3,7.",
+   "dur": 1.99,
+   "pose": "bulle_point",
+   "visual": {
+    "type": "chart",
+    "from": 3.7,
+    "to": 4.3,
+    "fromLabel": "Dez 2025",
+    "toLabel": "Nov 2026",
+    "unit": " %"
+   },
+   "keyword": "VOR EINEM JAHR",
+   "talk": "talk/news1-2.mp4"
+  },
+  {
+   "src": "vo/fast/news1-3.mp3",
+   "text": "Klingt nach wenig? Nimm 300.000 Euro Kredit.",
+   "dur": 2.72,
+   "pose": "bulle_think",
+   "visual": {
+    "type": "number",
+    "label": "Beispiel-Kredit",
+    "value": "300.000 €",
+    "color": "#1b2b5e"
+   },
+   "keyword": "RECHENBEISPIEL",
+   "talk": "talk/news1-3.mp4"
+  },
+  {
+   "src": "vo/fast/news1-4.mp3",
+   "text": "Dann zahlst du 150 Euro mehr Zinsen. Jeden Monat.",
+   "dur": 3.19,
+   "pose": "bulle_shock",
+   "visual": {
+    "type": "number",
+    "label": "mehr Zinsen pro Monat",
+    "countFrom": 0,
+    "countTo": 150,
+    "prefix": "+",
+    "suffix": " €",
+    "color": "#e23d3d"
+   },
+   "keyword": "JEDEN MONAT",
+   "talk": "talk/news1-4.mp4"
+  },
+  {
+   "src": "vo/fast/news1-5.mp3",
+   "text": "Und einige Volkswirte rechnen im Dezember mit der nächsten Zinserhöhung der EZB.",
+   "dur": 3.6,
+   "pose": "bulle_down",
+   "visual": {
+    "type": "badge",
+    "icon": "🏦",
+    "text": "EZB",
+    "color": "#1b2b5e"
+   },
+   "keyword": "NÄCHSTE ERHÖHUNG?",
+   "talk": "talk/news1-5.mp4"
+  },
+  {
+   "src": "vo/fast/news1-6.mp3",
+   "text": "Wer gerade finanziert: Angebote vergleichen und mit Puffer rechnen. Wie viel Zins zahlst du gerade?",
+   "dur": 5.25,
+   "pose": "bulle_up",
+   "visual": {
+    "type": "checks",
+    "items": [
+     "Angebote vergleichen",
+     "Mit Puffer rechnen"
+    ]
+   },
+   "keyword": "WAS DU TUN KANNST",
+   "talk": "talk/news1-6.mp4"
+  }
+ ],
+ "source": "Quelle: Interhyp (Stand 12.11.2026) · Rechenbeispiel, nur Zinsanteil",
+ "speed": 1.15,
+ "musicSrc": "music_action_a.mp3",
+ "music": 0.11
+}

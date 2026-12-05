@@ -13,7 +13,7 @@ export type Visual =
   | {type: 'badge'; text: string; icon?: string; color?: string}
   | {type: 'checks'; items: string[]};
 export type NewsBeat = {src: string; text: string; dur: number; pose: string; talk?: string; visual: Visual; keyword?: string};
-export type NewsProps = {date: string; title?: string; beats: NewsBeat[]; source?: string; music?: number};
+export type NewsProps = {date: string; title?: string; beats: NewsBeat[]; source?: string; music?: number; musicSrc?: string; speed?: number};
 
 const GAP = 2;
 const beatLen = (b: NewsBeat) => fr(b.dur) + GAP;
@@ -111,10 +111,10 @@ const WordCaption: React.FC<{text: string; dur: number}> = ({text, dur}) => {
   );
 };
 
-const TalkAnchor: React.FC<{src: string}> = ({src}) => (
+const TalkAnchor: React.FC<{src: string; rate?: number}> = ({src, rate}) => (
   <div style={{position: 'absolute', bottom: 0, left: 0, right: 0, height: 1000, overflow: 'hidden',
     WebkitMaskImage: 'linear-gradient(180deg, transparent 0%, #000 12%, #000 100%)', maskImage: 'linear-gradient(180deg, transparent 0%, #000 12%, #000 100%)'}}>
-    <OffthreadVideo src={staticFile(src)} muted style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: '50% 8%'}} />
+    <OffthreadVideo src={staticFile(src)} muted playbackRate={rate ?? 1} style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: '50% 8%'}} />
   </div>
 );
 
@@ -142,7 +142,7 @@ export const News: React.FC<NewsProps> = (p) => {
       <AbsoluteFill style={{backgroundImage: 'radial-gradient(rgba(27,43,94,0.07) 2px, transparent 2px)', backgroundSize: '44px 44px', transform: `translateY(${(f * 0.4) % 44}px)`}} />
       {blocks.map(({b, from, len}, i) => (
         <Sequence key={i} from={from} durationInFrames={len}>
-          {b.talk ? <TalkAnchor src={b.talk} /> : <Anchor pose={b.pose} len={len} />}
+          {b.talk ? <TalkAnchor src={b.talk} rate={p.speed} /> : <Anchor pose={b.pose} len={len} />}
           <VisualView v={b.visual} len={len} />
           {b.keyword && <KeywordView text={b.keyword} />}
           <Sequence from={1}><Audio src={staticFile(b.src)} /></Sequence>
@@ -151,7 +151,7 @@ export const News: React.FC<NewsProps> = (p) => {
       ))}
       <Header date={p.date} title={p.title} />
       {p.source && <div style={{position: 'absolute', top: 360, width: '100%', textAlign: 'center', fontFamily: FONT, fontSize: 26, fontWeight: 600, color: C.muted}}>{p.source}</div>}
-      <Audio src={staticFile('music.mp3')} loop volume={(fr2) => (p.music ?? 0.07) * interpolate(fr2, [0, 6, total - 20, total], [0.6, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})} />
+      <Audio src={staticFile(p.musicSrc ?? 'music.mp3')} loop volume={(fr2) => (p.music ?? 0.07) * interpolate(fr2, [0, 6, total - 20, total], [0.6, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})} />
     </AbsoluteFill>
   );
 };
