@@ -5,7 +5,7 @@
  "beats": [
   {
    "src": "vo/fast/news2-1.mp3",
-   "talk": "talk/news2-1.mp4",
+   "talk": "talk/news2s-1.mp4",
    "text": "Mieten: plus vier Komma fünf Prozent in einem Jahr.",
    "dur": 2.56,
    "pose": "bagger_talk",
@@ -19,7 +19,7 @@
   },
   {
    "src": "vo/fast/news2-2.mp3",
-   "talk": "talk/news2-2.mp4",
+   "talk": "talk/news2s-2.mp4",
    "text": "Und die Kaufpreise? Fast unverändert: plus null Komma drei.",
    "dur": 3.06,
    "pose": "bagger_talk",
@@ -33,10 +33,10 @@
   },
   {
    "src": "vo/fast/news2-3.mp3",
-   "talk": "talk/news2-3.mp4",
+   "talk": "talk/news2s-3.mp4",
    "text": "In Stuttgart sind die Angebotspreise sogar um drei Komma neun Prozent gefallen!",
    "dur": 3.66,
-   "pose": "bagger_shock",
+   "pose": "bagger_talk",
    "visual": {
     "type": "number",
     "value": "−3,9 %",
@@ -47,7 +47,7 @@
   },
   {
    "src": "vo/fast/news2-4.mp3",
-   "talk": "talk/news2-4.mp4",
+   "talk": "talk/news2s-4.mp4",
    "text": "Laut Institut der deutschen Wirtschaft treiben die hohen Zinsen viele zurück in die Miete.",
    "dur": 3.71,
    "pose": "bagger_talk",
@@ -60,7 +60,7 @@
   },
   {
    "src": "vo/fast/news2-5.mp3",
-   "talk": "talk/news2-5.mp4",
+   "talk": "talk/news2s-5.mp4",
    "text": "Für Vermieter heißt das: mehr Nachfrage. Für Käufer: mehr Spielraum beim Verhandeln. Und du – kaufen oder abwarten?",
    "dur": 6.19,
    "pose": "bagger_talk",
