@@ -110,7 +110,7 @@ const VisualView: React.FC<{v: Visual; len: number}> = ({v, len}) => {
     return (
       <div style={{...wrap, transform: 'none', opacity: 1, flexDirection: 'column', gap: 18}}>
         <div style={{border: `14px solid ${col}`, borderRadius: 30, padding: '18px 44px', color: col, fontSize: v.text.length > 10 ? 110 : 150, fontWeight: 900, letterSpacing: 4, transform: `rotate(-8deg) scale(${s2})`, opacity: op, whiteSpace: 'nowrap', background: 'rgba(255,255,255,0.85)'}}>{v.text}</div>
-        {v.sub && <div style={{fontSize: 56, fontWeight: 800, color: C.ink, opacity: interpolate(f, [12, 20], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})}}>{v.sub}</div>}
+        {v.sub && <div style={{fontSize: 56, fontWeight: 800, color: C.ink, marginTop: 50, opacity: interpolate(f, [12, 20], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})}}>{v.sub}</div>}
       </div>
     );
   }

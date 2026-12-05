@@ -1,0 +1,84 @@
+{
+ "date": "05.12.2026",
+ "source": "Quellen: Stadt Offenbach, hessenschau · Stand Dez. 2026",
+ "music": 0.11,
+ "musicSrc": "music_action_c.mp3",
+ "speed": 1.15,
+ "beats": [
+  {
+   "src": "vo/fast/news3-1.mp3",
+   "talk": "talk/news3-1.mp4",
+   "text": "Offenbach: Grundsteuer-Hebesatz 1230 Prozent.",
+   "dur": 3.16,
+   "pose": "bagger_talk",
+   "visual": {
+    "type": "number",
+    "value": "1.230 %",
+    "label": "Hebesatz Grundsteuer B",
+    "color": "#1b2b5e"
+   },
+   "keyword": "OFFENBACH"
+  },
+  {
+   "src": "vo/fast/news3-2.mp3",
+   "talk": "talk/news3-2.mp4",
+   "text": "Und die Stadt rechnet mit 300 Punkten mehr. Wen trifft das am Ende?",
+   "dur": 3.37,
+   "pose": "bagger_talk",
+   "visual": {
+    "type": "number",
+    "value": "1.530 %",
+    "countFrom": 1230,
+    "countTo": 1530,
+    "suffix": " %",
+    "label": "geplant: +300 Punkte",
+    "color": "#e23d3d"
+   },
+   "keyword": "WEN TRIFFT'S?"
+  },
+  {
+   "src": "vo/fast/news3-3.mp3",
+   "talk": "talk/news3-3.mp4",
+   "text": "Nicht nur Eigentümer. Vermieter dürfen die Grundsteuer über die Nebenkosten auf die Mieter umlegen.",
+   "dur": 4.15,
+   "pose": "bagger_talk",
+   "visual": {
+    "type": "arrow",
+    "from": "Eigentümer",
+    "to": "Mieter",
+    "fromIcon": "🏠",
+    "toIcon": "🧾",
+    "label": "Umlage über Nebenkosten"
+   },
+   "keyword": "NEBENKOSTEN"
+  },
+  {
+   "src": "vo/fast/news3-4.mp3",
+   "talk": "talk/news3-4.mp4",
+   "text": "Aber jetzt kommt's: 2027 steigt sie doch noch nicht!",
+   "dur": 3.34,
+   "pose": "bagger_talk",
+   "visual": {
+    "type": "stamp",
+    "text": "2027: NEIN",
+    "sub": "Hebesatz steigt noch nicht"
+   },
+   "keyword": "ABER…"
+  },
+  {
+   "src": "vo/fast/news3-5.mp3",
+   "talk": "talk/news3-5.mp4",
+   "text": "Die Stadt hält die Erhöhung aber weiter für nötig. Wohnst du zur Miete oder im Eigentum?",
+   "dur": 4.18,
+   "pose": "bagger_talk",
+   "visual": {
+    "type": "checks",
+    "items": [
+     "2027: keine Erhöhung",
+     "Mittelfristig: Erhöhung nötig"
+    ]
+   },
+   "keyword": "MIETE ODER EIGENTUM?"
+  }
+ ]
+}
