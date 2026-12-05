@@ -11,7 +11,9 @@ export type Visual =
   | {type: 'number'; value: string; label?: string; color?: string; countFrom?: number; countTo?: number; suffix?: string; prefix?: string; decimals?: number}
   | {type: 'chart'; from: number; to: number; fromLabel: string; toLabel: string; unit?: string; color?: string}
   | {type: 'badge'; text: string; icon?: string; color?: string}
-  | {type: 'checks'; items: string[]};
+  | {type: 'checks'; items: string[]}
+  | {type: 'arrow'; from: string; to: string; fromIcon?: string; toIcon?: string; label?: string}
+  | {type: 'stamp'; text: string; sub?: string; color?: string};
 export type NewsBeat = {src: string; text: string; dur: number; pose: string; talk?: string; visual: Visual; keyword?: string};
 export type NewsProps = {date: string; title?: string; beats: NewsBeat[]; source?: string; music?: number; musicSrc?: string; speed?: number};
 
@@ -78,6 +80,37 @@ const VisualView: React.FC<{v: Visual; len: number}> = ({v, len}) => {
       <div style={{...wrap, flexDirection: 'column', gap: 10}}>
         {v.icon && <div style={{fontSize: 150, lineHeight: 1}}>{v.icon}</div>}
         <div style={{fontSize: v.text.length > 6 ? 120 : 170, fontWeight: 900, whiteSpace: "nowrap", color: v.color ?? C.navy, lineHeight: 1}}>{v.text}</div>
+      </div>
+    );
+  }
+  if (v.type === 'arrow') {
+    const a = spring({frame: f - 3, fps, config: {damping: 12}});
+    const b = spring({frame: f - 16, fps, config: {damping: 10, stiffness: 180}});
+    const box = (icon: string | undefined, t: string, col: string, k: number) => (
+      <div style={{display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 8, background: C.card, borderRadius: 32, padding: '26px 30px', minWidth: 300, boxShadow: '0 12px 36px rgba(20,30,60,0.15)', transform: `scale(${0.5 + 0.5 * k})`, opacity: k}}>
+        {icon && <div style={{fontSize: 110, lineHeight: 1}}>{icon}</div>}
+        <div style={{fontSize: 56, fontWeight: 900, color: col}}>{t}</div>
+      </div>
+    );
+    return (
+      <div style={{...wrap, flexDirection: 'column', gap: 24}}>
+        {v.label && <div style={{fontSize: 50, fontWeight: 800, color: C.muted}}>{v.label}</div>}
+        <div style={{display: 'flex', alignItems: 'center', gap: 20}}>
+          {box(v.fromIcon, v.from, C.navy, a)}
+          <div style={{fontSize: 130, fontWeight: 900, color: C.red, transform: `translateX(${(1 - b) * -80}px)`, opacity: b}}>→</div>
+          {box(v.toIcon, v.to, C.red, b)}
+        </div>
+      </div>
+    );
+  }
+  if (v.type === 'stamp') {
+    const s2 = interpolate(f, [2, 9], [2.4, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.out(Easing.back(2))});
+    const op = interpolate(f, [2, 5], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+    const col = v.color ?? C.red;
+    return (
+      <div style={{...wrap, transform: 'none', opacity: 1, flexDirection: 'column', gap: 18}}>
+        <div style={{border: `14px solid ${col}`, borderRadius: 30, padding: '18px 44px', color: col, fontSize: v.text.length > 10 ? 110 : 150, fontWeight: 900, letterSpacing: 4, transform: `rotate(-8deg) scale(${s2})`, opacity: op, whiteSpace: 'nowrap', background: 'rgba(255,255,255,0.85)'}}>{v.text}</div>
+        {v.sub && <div style={{fontSize: 56, fontWeight: 800, color: C.ink, opacity: interpolate(f, [12, 20], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})}}>{v.sub}</div>}
       </div>
     );
   }
