@@ -34,7 +34,12 @@
     "label": "geplant: +300 Punkte",
     "color": "#e23d3d"
    },
-   "keyword": "WEN TRIFFT'S?"
+   "keyword": "+300 PUNKTE",
+   "emph": {
+    "at": 2.39,
+    "text": "WEN TRIFFT'S?",
+    "hold": 0.8
+   }
   },
   {
    "src": "vo/fast/news3-3.mp3",
@@ -80,5 +85,7 @@
    },
    "keyword": "MIETE ODER EIGENTUM?"
   }
- ]
+ ],
+ "sfx": "sfx/hit.mp3",
+ "sfxLead": 12
 }

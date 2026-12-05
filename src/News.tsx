@@ -14,11 +14,12 @@ export type Visual =
   | {type: 'checks'; items: string[]}
   | {type: 'arrow'; from: string; to: string; fromIcon?: string; toIcon?: string; label?: string}
   | {type: 'stamp'; text: string; sub?: string; color?: string};
-export type NewsBeat = {src: string; text: string; dur: number; pose: string; talk?: string; visual: Visual; keyword?: string};
-export type NewsProps = {date: string; title?: string; beats: NewsBeat[]; source?: string; music?: number; musicSrc?: string; speed?: number};
+export type Emph = {at: number; text: string; hold?: number};
+export type NewsBeat = {src: string; text: string; dur: number; pose: string; talk?: string; visual: Visual; keyword?: string; emph?: Emph};
+export type NewsProps = {date: string; title?: string; beats: NewsBeat[]; source?: string; music?: number; musicSrc?: string; speed?: number; sfx?: string; sfxLead?: number};
 
 const GAP = 2;
-const beatLen = (b: NewsBeat) => fr(b.dur) + GAP;
+const beatLen = (b: NewsBeat) => fr(b.dur) + GAP + fr(b.emph?.hold ?? 0);
 export const newsDuration = (p: NewsProps) => p.beats.reduce((a, b) => a + beatLen(b), 0) + 8;
 const de = (v: number, d = 0) => v.toLocaleString('de-DE', {minimumFractionDigits: d, maximumFractionDigits: d});
 
@@ -169,22 +170,26 @@ export const News: React.FC<NewsProps> = (p) => {
   let t = 0;
   const blocks = p.beats.map((b) => {const from = t; const len = beatLen(b); t += len; return {b, from, len};});
   blocks[blocks.length - 1].len += 8;
+  const wins = blocks.filter(({b}) => b.emph).map(({b, from, len}) => [from + fr(b.emph!.at) - 2, from + len] as const);
+  const duck = (x: number) => {for (const [a, e] of wins) {if (x >= a - 4 && x <= e + 6) return interpolate(x, [a - 4, a, e, e + 6], [1, 0.15, 0.15, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});} return 1;};
   const f = useCurrentFrame();
   return (
     <AbsoluteFill style={{background: `linear-gradient(180deg, #f4f6fa 0%, #e4e8f0 70%, #d8dde8 100%)`}}>
       <AbsoluteFill style={{backgroundImage: 'radial-gradient(rgba(27,43,94,0.07) 2px, transparent 2px)', backgroundSize: '44px 44px', transform: `translateY(${(f * 0.4) % 44}px)`}} />
       {blocks.map(({b, from, len}, i) => (
         <Sequence key={i} from={from} durationInFrames={len}>
-          {b.talk ? <TalkAnchor src={b.talk} rate={p.speed} /> : <Anchor pose={b.pose} len={len} />}
+          <Punch at={b.emph ? fr(b.emph.at) + 1 : undefined}>{b.talk ? <TalkAnchor src={b.talk} rate={p.speed} /> : <Anchor pose={b.pose} len={len} />}</Punch>
           <VisualView v={b.visual} len={len} />
           {b.keyword && <KeywordView text={b.keyword} />}
+          {b.emph && <Sequence from={fr(b.emph.at) + 1}><QuestionOverlay text={b.emph.text} /></Sequence>}
+          {b.emph && <Sequence from={Math.max(0, fr(b.emph.at) + 1 - (p.sfxLead ?? 0))}><Audio src={staticFile(p.sfx ?? 'sfx/hit.mp3')} volume={0.9} /></Sequence>}
           <Sequence from={1}><Audio src={staticFile(b.src)} /></Sequence>
           <Sequence from={1} durationInFrames={fr(b.dur)}><WordCaption text={b.text} dur={fr(b.dur)} /></Sequence>
         </Sequence>
       ))}
       <Header date={p.date} title={p.title} />
       {p.source && <div style={{position: 'absolute', top: 360, width: '100%', textAlign: 'center', fontFamily: FONT, fontSize: 26, fontWeight: 600, color: C.muted}}>{p.source}</div>}
-      <Audio src={staticFile(p.musicSrc ?? 'music.mp3')} loop volume={(fr2) => (p.music ?? 0.07) * interpolate(fr2, [0, 6, total - 20, total], [0.6, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})} />
+      <Audio src={staticFile(p.musicSrc ?? 'music.mp3')} loop volume={(fr2) => (p.music ?? 0.07) * duck(fr2) * interpolate(fr2, [0, 6, total - 20, total], [0.6, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})} />
     </AbsoluteFill>
   );
 };
@@ -193,4 +198,30 @@ const KeywordView: React.FC<{text: string}> = ({text}) => {
   const f = useCurrentFrame();
   const o = interpolate(f, [3, 9], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
   return <div style={{position: 'absolute', top: 845, width: '100%', textAlign: 'center', fontFamily: FONT, fontSize: 50, fontWeight: 900, color: C.ink, letterSpacing: 2, opacity: o}}>{text}</div>;
+};
+
+const Punch: React.FC<{at?: number; children: React.ReactNode}> = ({at, children}) => {
+  const f = useCurrentFrame();
+  if (at === undefined) return <>{children}</>;
+  const k = interpolate(f, [at - 1, at + 3], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
+  const shake = f >= at && f < at + 8 ? Math.sin(f * 2.7) * (8 - (f - at)) * 2.2 : 0;
+  return <AbsoluteFill style={{transform: `scale(${1 + 0.14 * k}) translate(${shake}px, ${shake * 0.6}px)`, transformOrigin: '50% 75%'}}>{children}</AbsoluteFill>;
+};
+
+const QuestionOverlay: React.FC<{text: string}> = ({text}) => {
+  const f = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const dim = interpolate(f, [0, 3], [0, 1], {extrapolateRight: 'clamp'});
+  const pop = spring({frame: f, fps, config: {damping: 9, stiffness: 220}});
+  const flash = interpolate(f, [0, 1, 5], [0, 0.9, 0], {extrapolateRight: 'clamp'});
+  const q = 1 + Math.sin(f / 2.2) * 0.08;
+  return (
+    <AbsoluteFill>
+      <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(10,14,30,1) 0%, rgba(10,14,30,1) 46%, rgba(10,14,30,0) 58%)', opacity: dim}} />
+      <AbsoluteFill style={{background: '#fff', opacity: flash}} />
+      <div style={{position: 'absolute', top: 430, width: '100%', textAlign: 'center', fontFamily: FONT, fontWeight: 900, color: C.yellow, whiteSpace: 'nowrap', fontSize: text.length > 14 ? 100 : 124, lineHeight: 1.05, transform: `scale(${0.4 + 0.6 * pop})`,
+        textShadow: '0 8px 30px rgba(0,0,0,0.6)', padding: '0 50px'}}>{text}</div>
+      <div style={{position: 'absolute', top: 580, width: '100%', textAlign: 'center', fontFamily: FONT, fontWeight: 900, color: C.red, fontSize: 220, lineHeight: 1, transform: `scale(${pop * q}) rotate(${Math.sin(f / 3) * 6}deg)`}}>?</div>
+    </AbsoluteFill>
+  );
 };
