@@ -110,7 +110,7 @@ const VisualView: React.FC<{v: Visual; len: number}> = ({v, len}) => {
     const col = v.color ?? C.red;
     return (
       <div style={{...wrap, transform: 'none', opacity: 1, flexDirection: 'column', gap: 18}}>
-        <div style={{border: `14px solid ${col}`, borderRadius: 30, padding: '18px 44px', color: col, fontSize: v.text.length > 10 ? 110 : 150, fontWeight: 900, letterSpacing: 4, transform: `rotate(-8deg) scale(${s2})`, opacity: op, whiteSpace: 'nowrap', background: 'rgba(255,255,255,0.85)'}}>{v.text}</div>
+        <div style={{border: `14px solid ${col}`, borderRadius: 30, padding: '18px 44px', color: col, fontSize: v.text.length > 10 ? 92 : 150, fontWeight: 900, letterSpacing: 4, transform: `rotate(-8deg) scale(${s2})`, opacity: op, whiteSpace: 'nowrap', background: 'rgba(255,255,255,0.85)'}}>{v.text}</div>
         {v.sub && <div style={{fontSize: 56, fontWeight: 800, color: C.ink, marginTop: 50, opacity: interpolate(f, [12, 20], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})}}>{v.sub}</div>}
       </div>
     );
@@ -219,7 +219,7 @@ const QuestionOverlay: React.FC<{text: string}> = ({text}) => {
     <AbsoluteFill>
       <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(10,14,30,1) 0%, rgba(10,14,30,1) 46%, rgba(10,14,30,0) 58%)', opacity: dim}} />
       <AbsoluteFill style={{background: '#fff', opacity: flash}} />
-      <div style={{position: 'absolute', top: 430, width: '100%', textAlign: 'center', fontFamily: FONT, fontWeight: 900, color: C.yellow, whiteSpace: 'nowrap', fontSize: text.length > 14 ? 100 : 124, lineHeight: 1.05, transform: `scale(${0.4 + 0.6 * pop})`,
+      <div style={{position: 'absolute', top: 430, width: '100%', textAlign: 'center', fontFamily: FONT, fontWeight: 900, color: C.yellow, whiteSpace: 'nowrap', fontSize: Math.min(124, Math.floor(1300 / text.length)), lineHeight: 1.05, transform: `scale(${0.4 + 0.6 * pop})`,
         textShadow: '0 8px 30px rgba(0,0,0,0.6)', padding: '0 50px'}}>{text}</div>
       <div style={{position: 'absolute', top: 580, width: '100%', textAlign: 'center', fontFamily: FONT, fontWeight: 900, color: C.red, fontSize: 220, lineHeight: 1, transform: `scale(${pop * q}) rotate(${Math.sin(f / 3) * 6}deg)`}}>?</div>
     </AbsoluteFill>
