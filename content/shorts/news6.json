@@ -1,0 +1,77 @@
+{
+ "date": "06.12.2026",
+ "source": "Quelle: § 5, § 12 HeizkostenV · Ausnahmen möglich",
+ "music": 0.15,
+ "musicSrc": "music_action_c.mp3",
+ "speed": 1.15,
+ "sfx": "sfx/hit.mp3",
+ "sfxLead": 12,
+ "loop": true,
+ "hook": {
+  "text": "Weniger Heizkosten zahlen?",
+  "sub": "Wusstest du das?"
+ },
+ "beats": [
+  {
+   "src": "vo/fast/news6-1.mp3",
+   "talk": "talk/news6-1.mp4",
+   "text": "Ab Januar darfst du vielleicht weniger Heizkosten zahlen!",
+   "dur": 2.38,
+   "pose": "bulle_talk",
+   "visual": {
+    "type": "number",
+    "value": "−3 %",
+    "label": "deine Heizkosten",
+    "color": "#2e9e5b"
+   },
+   "keyword": "AB JANUAR"
+  },
+  {
+   "src": "vo/fast/news6-2.mp3",
+   "talk": "talk/news6-2.mp4",
+   "text": "Wie das geht?",
+   "dur": 0.78,
+   "pose": "bulle_talk",
+   "visual": {
+    "type": "badge",
+    "text": "So geht's",
+    "icon": "👇"
+   },
+   "keyword": "WIE?",
+   "emph": {
+    "at": 0.02,
+    "text": "WIE?",
+    "hold": 0.6
+   }
+  },
+  {
+   "src": "vo/fast/news6-3.mp3",
+   "talk": "talk/news6-3.mp4",
+   "text": "Muss bei dir noch jemand zum Ablesen in die Wohnung? Dann darfst du deinen Anteil um 3 Prozent kürzen.",
+   "dur": 4.21,
+   "pose": "bulle_talk",
+   "visual": {
+    "type": "arrow",
+    "from": "Ableser kommt",
+    "to": "−3 %",
+    "fromIcon": "🚪",
+    "toIcon": "💶",
+    "label": "alter Zähler ab 2027"
+   },
+   "keyword": "KÜRZUNGSRECHT"
+  },
+  {
+   "src": "vo/fast/news6-4.mp3",
+   "talk": "talk/news6-4.mp4",
+   "text": "Kommt der Ableser noch zu dir?",
+   "dur": 1.2,
+   "pose": "bulle_talk",
+   "visual": {
+    "type": "stamp",
+    "text": "−3 %",
+    "sub": "wenn ja"
+   },
+   "keyword": "ABLESER?"
+  }
+ ]
+}

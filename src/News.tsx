@@ -16,11 +16,11 @@ export type Visual =
   | {type: 'stamp'; text: string; sub?: string; color?: string};
 export type Emph = {at: number; text: string; hold?: number};
 export type NewsBeat = {src: string; text: string; dur: number; pose: string; talk?: string; visual: Visual; keyword?: string; emph?: Emph};
-export type NewsProps = {date: string; title?: string; beats: NewsBeat[]; source?: string; music?: number; musicSrc?: string; speed?: number; sfx?: string; sfxLead?: number};
+export type NewsProps = {date: string; title?: string; beats: NewsBeat[]; source?: string; music?: number; musicSrc?: string; speed?: number; sfx?: string; sfxLead?: number; hook?: {text: string; sub?: string}; loop?: boolean};
 
 const GAP = 2;
 const beatLen = (b: NewsBeat) => fr(b.dur) + GAP + fr(b.emph?.hold ?? 0);
-export const newsDuration = (p: NewsProps) => p.beats.reduce((a, b) => a + beatLen(b), 0) + 8;
+export const newsDuration = (p: NewsProps) => p.beats.reduce((a, b) => a + beatLen(b), 0) + (p.loop ? 0 : 8);
 const de = (v: number, d = 0) => v.toLocaleString('de-DE', {minimumFractionDigits: d, maximumFractionDigits: d});
 
 const Header: React.FC<{date: string; title?: string}> = ({date, title}) => (
@@ -166,13 +166,15 @@ const Anchor: React.FC<{pose: string; len: number}> = ({pose, len}) => {
 };
 
 export const News: React.FC<NewsProps> = (p) => {
+  const f = useCurrentFrame();
   const total = newsDuration(p);
   let t = 0;
   const blocks = p.beats.map((b) => {const from = t; const len = beatLen(b); t += len; return {b, from, len};});
-  blocks[blocks.length - 1].len += 8;
+  if (!p.loop) blocks[blocks.length - 1].len += 8;
+  const hookEnd = p.hook ? blocks[0].len : 0;
+  const chromeOp = p.hook ? interpolate(f, [hookEnd - 4, hookEnd + 2], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}) : 1;
   const wins = blocks.filter(({b}) => b.emph).map(({b, from, len}) => [from + fr(b.emph!.at) - 2, from + len] as const);
   const duck = (x: number) => {for (const [a, e] of wins) {if (x >= a - 4 && x <= e + 6) return interpolate(x, [a - 4, a, e, e + 6], [1, 0.15, 0.15, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});} return 1;};
-  const f = useCurrentFrame();
   return (
     <AbsoluteFill style={{background: `linear-gradient(180deg, #f4f6fa 0%, #e4e8f0 70%, #d8dde8 100%)`}}>
       <AbsoluteFill style={{backgroundImage: 'radial-gradient(rgba(27,43,94,0.07) 2px, transparent 2px)', backgroundSize: '44px 44px', transform: `translateY(${(f * 0.4) % 44}px)`}} />
@@ -187,8 +189,10 @@ export const News: React.FC<NewsProps> = (p) => {
           <Sequence from={1} durationInFrames={fr(b.dur)}><WordCaption text={b.text} dur={fr(b.dur)} /></Sequence>
         </Sequence>
       ))}
-      <Header date={p.date} title={p.title} />
-      {p.source && <div style={{position: 'absolute', top: 360, width: '100%', textAlign: 'center', fontFamily: FONT, fontSize: 26, fontWeight: 600, color: C.muted}}>{p.source}</div>}
+      {p.hook && <Sequence from={0} durationInFrames={hookEnd}><HookOverlay text={p.hook.text} sub={p.hook.sub} /></Sequence>}
+      {p.hook && <Audio src={staticFile(p.sfx ?? 'sfx/hit.mp3')} volume={(x) => x < 40 ? 0.8 : 0} />}
+      <div style={{opacity: chromeOp}}><Header date={p.date} title={p.title} /></div>
+      {p.source && <div style={{opacity: chromeOp, position: 'absolute', top: 360, width: '100%', textAlign: 'center', fontFamily: FONT, fontSize: 26, fontWeight: 600, color: C.muted}}>{p.source}</div>}
       <Audio src={staticFile(p.musicSrc ?? 'music.mp3')} loop volume={(fr2) => (p.music ?? 0.07) * duck(fr2) * interpolate(fr2, [0, 6, total - 20, total], [0.6, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})} />
     </AbsoluteFill>
   );
@@ -222,6 +226,23 @@ const QuestionOverlay: React.FC<{text: string}> = ({text}) => {
       <div style={{position: 'absolute', top: 430, width: '100%', textAlign: 'center', fontFamily: FONT, fontWeight: 900, color: C.yellow, whiteSpace: 'nowrap', fontSize: Math.min(124, Math.floor(1300 / text.length)), lineHeight: 1.05, transform: `scale(${0.4 + 0.6 * pop})`,
         textShadow: '0 8px 30px rgba(0,0,0,0.6)', padding: '0 50px'}}>{text}</div>
       <div style={{position: 'absolute', top: 580, width: '100%', textAlign: 'center', fontFamily: FONT, fontWeight: 900, color: C.red, fontSize: 220, lineHeight: 1, transform: `scale(${pop * q}) rotate(${Math.sin(f / 3) * 6}deg)`}}>?</div>
+    </AbsoluteFill>
+  );
+};
+
+const HookOverlay: React.FC<{text: string; sub?: string}> = ({text, sub}) => {
+  const f = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const pop = spring({frame: f, fps, config: {damping: 10, stiffness: 260}});
+  const pulse = 1 + Math.sin(f / 3) * 0.02;
+  const out = interpolate(f, [0, 1], [1, 1]);
+  return (
+    <AbsoluteFill style={{opacity: out}}>
+      <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(10,14,30,1) 0%, rgba(10,14,30,1) 54%, rgba(10,14,30,0) 64%)'}} />
+      <div style={{position: 'absolute', top: 190, left: 50, right: 50, textAlign: 'center', fontFamily: FONT, fontWeight: 900, color: C.yellow, fontSize: 118, lineHeight: 1.04, textTransform: 'uppercase',
+        transform: `scale(${(0.6 + 0.4 * pop) * pulse})`, textShadow: '0 8px 30px rgba(0,0,0,0.6)'}}>{text}</div>
+      {sub && <div style={{position: 'absolute', top: 690, width: '100%', textAlign: 'center', fontFamily: FONT, fontWeight: 900, color: '#fff', fontSize: 56,
+        opacity: interpolate(f, [6, 12], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})}}><span style={{background: C.red, padding: '6px 22px', borderRadius: 14}}>{sub}</span></div>}
     </AbsoluteFill>
   );
 };
