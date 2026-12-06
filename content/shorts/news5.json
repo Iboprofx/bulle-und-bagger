@@ -1,0 +1,85 @@
+{
+ "date": "06.12.2026",
+ "source": "Quellen: Bundestag (BEHG-Änderung), ADAC · Stand Dez. 2026",
+ "music": 0.15,
+ "musicSrc": "music_action_c.mp3",
+ "speed": 1.15,
+ "sfx": "sfx/hit.mp3",
+ "sfxLead": 12,
+ "beats": [
+  {
+   "src": "vo/fast/news5-1.mp3",
+   "talk": "talk/news5-1.mp4",
+   "text": "Eigentlich sollte der CO2-Preis 2027 frei schwanken. Der ADAC warnte vor bis zu 90 Euro pro Tonne.",
+   "dur": 6.24,
+   "pose": "bagger_talk",
+   "visual": {
+    "type": "number",
+    "value": "bis 90 €",
+    "label": "befürchteter CO₂-Preis 2027 je Tonne",
+    "color": "#e23d3d"
+   },
+   "keyword": "CO₂-PREIS 2027"
+  },
+  {
+   "src": "vo/fast/news5-2.mp3",
+   "talk": "talk/news5-2.mp4",
+   "text": "Wird Heizen jetzt richtig teuer?",
+   "dur": 1.62,
+   "pose": "bagger_talk",
+   "visual": {
+    "type": "badge",
+    "text": "Heizen?",
+    "icon": "🔥"
+   },
+   "keyword": "WIRD'S TEURER?",
+   "emph": {
+    "at": 0.05,
+    "text": "WIRD HEIZEN TEURER?",
+    "hold": 0.9
+   }
+  },
+  {
+   "src": "vo/fast/news5-3.mp3",
+   "talk": "talk/news5-3.mp4",
+   "text": "Nein. Der Bundestag hat den Deckel verlängert: Auch 2027 bleiben es 55 bis 65 Euro.",
+   "dur": 5.85,
+   "pose": "bagger_talk",
+   "visual": {
+    "type": "number",
+    "value": "55–65 €",
+    "label": "CO₂-Preiskorridor 2027 je Tonne",
+    "color": "#1b2b5e"
+   },
+   "keyword": "DECKEL VERLÄNGERT"
+  },
+  {
+   "src": "vo/fast/news5-4.mp3",
+   "talk": "talk/news5-4.mp4",
+   "text": "Aber jetzt kommt der Haken: Ab 2028 gibt es keinen festen Höchstpreis mehr.",
+   "dur": 4.49,
+   "pose": "bagger_talk",
+   "visual": {
+    "type": "stamp",
+    "text": "AB 2028: OFFEN",
+    "sub": "kein fester Höchstpreis mehr"
+   },
+   "keyword": "DER HAKEN"
+  },
+  {
+   "src": "vo/fast/news5-5.mp3",
+   "talk": "talk/news5-5.mp4",
+   "text": "Heizt du noch mit Gas oder Öl?",
+   "dur": 1.52,
+   "pose": "bagger_talk",
+   "visual": {
+    "type": "checks",
+    "items": [
+     "2027: max. 65 € je Tonne",
+     "2028: EU-Emissionshandel"
+    ]
+   },
+   "keyword": "GAS ODER ÖL?"
+  }
+ ]
+}
