@@ -1,0 +1,76 @@
+{
+ "date": "07.12.2026",
+ "source": "Quelle: § 556 Abs. 3 BGB · gilt für Mietwohnungen",
+ "music": 0.15,
+ "musicSrc": "music_action_c.mp3",
+ "speed": 1.15,
+ "sfx": "sfx/hit.mp3",
+ "sfxLead": 12,
+ "loop": true,
+ "hook": {
+  "text": "Nebenkosten-Nachzahlung?",
+  "sub": "Vielleicht musst du nicht zahlen"
+ },
+ "beats": [
+  {
+   "src": "vo/fast/news8-1.mp3",
+   "talk": "talk/news8-1.mp4",
+   "text": "Deine Nebenkostenabrechnung für 2025 ist noch nicht da?",
+   "dur": 3.11,
+   "pose": "bulle_talk",
+   "visual": {
+    "type": "number",
+    "value": "31.12.2026",
+    "label": "Frist für die Abrechnung 2025",
+    "color": "#e23d3d"
+   },
+   "keyword": "NEBENKOSTEN 2025"
+  },
+  {
+   "src": "vo/fast/news8-2.mp3",
+   "talk": "talk/news8-2.mp4",
+   "text": "Musst du dann trotzdem nachzahlen?",
+   "dur": 1.41,
+   "pose": "bulle_talk",
+   "visual": {
+    "type": "badge",
+    "text": "Nachzahlen?",
+    "icon": "💸"
+   },
+   "keyword": "NACHZAHLEN?",
+   "emph": {
+    "at": 0.02,
+    "text": "NACHZAHLEN?",
+    "hold": 0.7
+   }
+  },
+  {
+   "src": "vo/fast/news8-3.mp3",
+   "talk": "talk/news8-3.mp4",
+   "text": "Kommt sie erst nach dem 31. Dezember, darf dein Vermieter in der Regel keine Nachzahlung mehr verlangen.",
+   "dur": 4.44,
+   "pose": "bulle_talk",
+   "visual": {
+    "type": "stamp",
+    "text": "0 €",
+    "sub": "Nachzahlung nach Fristablauf"
+   },
+   "keyword": "FRIST VERPASST"
+  },
+  {
+   "src": "vo/fast/news8-4.mp3",
+   "talk": "talk/news8-4.mp4",
+   "text": "Außer, er kann nichts für die Verspätung. Ist deine schon da?",
+   "dur": 3.13,
+   "pose": "bulle_talk",
+   "visual": {
+    "type": "checks",
+    "items": [
+     "Frist: 12 Monate",
+     "Ausnahme: nicht verschuldet"
+    ]
+   },
+   "keyword": "AUSNAHME"
+  }
+ ]
+}
