@@ -1,0 +1,76 @@
+{
+ "date": "07.12.2026",
+ "source": "Quellen: § 43 WoGG, Koalitionseinigung · Stand Dez. 2026",
+ "music": 0.15,
+ "musicSrc": "music_action_c.mp3",
+ "speed": 1.15,
+ "sfx": "sfx/hit.mp3",
+ "sfxLead": 12,
+ "loop": true,
+ "hook": {
+  "text": "Wohngeld 2027: Mehr Geld?",
+  "sub": "Die Antwort überrascht"
+ },
+ "beats": [
+  {
+   "src": "vo/fast/news7-1.mp3",
+   "talk": "talk/news7-1.mp4",
+   "text": "Eigentlich müsste das Wohngeld im Januar steigen. So steht es im Gesetz.",
+   "dur": 3.21,
+   "pose": "bagger_talk",
+   "visual": {
+    "type": "number",
+    "value": "1.1.2027",
+    "label": "gesetzliche Anpassung fällig",
+    "color": "#1b2b5e"
+   },
+   "keyword": "WOHNGELD 2027"
+  },
+  {
+   "src": "vo/fast/news7-2.mp3",
+   "talk": "talk/news7-2.mp4",
+   "text": "Bekommst du jetzt mehr?",
+   "dur": 1.02,
+   "pose": "bagger_talk",
+   "visual": {
+    "type": "badge",
+    "text": "Mehr Geld?",
+    "icon": "💶"
+   },
+   "keyword": "MEHR GELD?",
+   "emph": {
+    "at": 0.02,
+    "text": "MEHR GELD?",
+    "hold": 0.7
+   }
+  },
+  {
+   "src": "vo/fast/news7-3.mp3",
+   "talk": "talk/news7-3.mp4",
+   "text": "Nein. Die Bundesregierung setzt die Erhöhung für 2027 aus.",
+   "dur": 3.74,
+   "pose": "bagger_talk",
+   "visual": {
+    "type": "stamp",
+    "text": "AUSGESETZT",
+    "sub": "keine Erhöhung 2027"
+   },
+   "keyword": "AUSGESETZT"
+  },
+  {
+   "src": "vo/fast/news7-4.mp3",
+   "talk": "talk/news7-4.mp4",
+   "text": "Immerhin: Die geplante Kürzung ist vom Tisch. Bekommst du Wohngeld?",
+   "dur": 3.32,
+   "pose": "bagger_talk",
+   "visual": {
+    "type": "checks",
+    "items": [
+     "Kürzung: vom Tisch",
+     "Erhöhung: fällt aus"
+    ]
+   },
+   "keyword": "IMMERHIN"
+  }
+ ]
+}
