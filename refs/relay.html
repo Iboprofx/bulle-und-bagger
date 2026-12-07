@@ -1,0 +1,6 @@
+<!doctype html><html><body><p id="s">lade…</p><script>
+(async()=>{const q=new URLSearchParams(location.search);const u=q.get('u');const n=q.get('n')||'video.mp4';
+try{const r=await fetch(u);const b=await r.arrayBuffer();document.getElementById('s').textContent='sende '+b.byteLength;
+window.opener.postMessage({relay:true,name:n,buf:b},'*',[b]);document.getElementById('s').textContent='fertig';setTimeout(()=>window.close(),1500);}
+catch(e){document.getElementById('s').textContent='Fehler '+e.message;}})();
+</script></body></html>
