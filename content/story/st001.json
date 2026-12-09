@@ -1,0 +1,947 @@
+{
+ "audio": "vo/story/st001.mp3",
+ "musicSrc": "music.mp3",
+ "music": 0.07,
+ "sentences": [
+  {
+   "text": "Zwölf Jahre Schule.",
+   "words": [
+    {
+     "w": "Zwölf",
+     "s": 0.0,
+     "e": 0.308
+    },
+    {
+     "w": "Jahre",
+     "s": 0.308,
+     "e": 0.617
+    },
+    {
+     "w": "Schule.",
+     "s": 0.617,
+     "e": 1.028
+    }
+   ]
+  },
+  {
+   "text": "Du kannst Gedichte analysieren und weißt, dass das Mitochondrium das Kraftwerk der Zelle ist.",
+   "words": [
+    {
+     "w": "Du",
+     "s": 1.028,
+     "e": 1.181
+    },
+    {
+     "w": "kannst",
+     "s": 1.181,
+     "e": 1.539
+    },
+    {
+     "w": "Gedichte",
+     "s": 1.539,
+     "e": 1.998
+    },
+    {
+     "w": "analysieren",
+     "s": 1.998,
+     "e": 2.611
+    },
+    {
+     "w": "und",
+     "s": 2.611,
+     "e": 2.815
+    },
+    {
+     "w": "weißt,",
+     "s": 2.815,
+     "e": 3.172
+    },
+    {
+     "w": "dass",
+     "s": 3.172,
+     "e": 3.428
+    },
+    {
+     "w": "das",
+     "s": 3.428,
+     "e": 3.632
+    },
+    {
+     "w": "Mitochondrium",
+     "s": 3.632,
+     "e": 4.347
+    },
+    {
+     "w": "das",
+     "s": 4.347,
+     "e": 4.551
+    },
+    {
+     "w": "Kraftwerk",
+     "s": 4.551,
+     "e": 5.061
+    },
+    {
+     "w": "der",
+     "s": 5.061,
+     "e": 5.266
+    },
+    {
+     "w": "Zelle",
+     "s": 5.266,
+     "e": 5.572
+    },
+    {
+     "w": "ist.",
+     "s": 5.572,
+     "e": 5.827
+    }
+   ]
+  },
+  {
+   "text": "Und dann bist du erwachsen und sollst deine erste Wohnung mieten.",
+   "words": [
+    {
+     "w": "Und",
+     "s": 5.827,
+     "e": 6.056
+    },
+    {
+     "w": "dann",
+     "s": 6.056,
+     "e": 6.341
+    },
+    {
+     "w": "bist",
+     "s": 6.341,
+     "e": 6.627
+    },
+    {
+     "w": "du",
+     "s": 6.627,
+     "e": 6.798
+    },
+    {
+     "w": "erwachsen",
+     "s": 6.798,
+     "e": 7.37
+    },
+    {
+     "w": "und",
+     "s": 7.37,
+     "e": 7.598
+    },
+    {
+     "w": "sollst",
+     "s": 7.598,
+     "e": 7.998
+    },
+    {
+     "w": "deine",
+     "s": 7.998,
+     "e": 8.341
+    },
+    {
+     "w": "erste",
+     "s": 8.341,
+     "e": 8.683
+    },
+    {
+     "w": "Wohnung",
+     "s": 8.683,
+     "e": 9.141
+    },
+    {
+     "w": "mieten.",
+     "s": 9.141,
+     "e": 9.598
+    }
+   ]
+  },
+  {
+   "text": "Und überall erzählt dir jemand: Mit Immobilien spart man Steuern.",
+   "words": [
+    {
+     "w": "Und",
+     "s": 9.598,
+     "e": 9.805
+    },
+    {
+     "w": "überall",
+     "s": 9.805,
+     "e": 10.221
+    },
+    {
+     "w": "erzählt",
+     "s": 10.221,
+     "e": 10.636
+    },
+    {
+     "w": "dir",
+     "s": 10.636,
+     "e": 10.844
+    },
+    {
+     "w": "jemand:",
+     "s": 10.844,
+     "e": 11.259
+    },
+    {
+     "w": "Mit",
+     "s": 11.259,
+     "e": 11.467
+    },
+    {
+     "w": "Immobilien",
+     "s": 11.467,
+     "e": 12.038
+    },
+    {
+     "w": "spart",
+     "s": 12.038,
+     "e": 12.35
+    },
+    {
+     "w": "man",
+     "s": 12.35,
+     "e": 12.558
+    },
+    {
+     "w": "Steuern.",
+     "s": 12.558,
+     "e": 13.025
+    }
+   ]
+  },
+  {
+   "text": "Ähm … wie?",
+   "words": [
+    {
+     "w": "Ähm",
+     "s": 13.025,
+     "e": 13.275
+    },
+    {
+     "w": "…",
+     "s": 13.275,
+     "e": 13.399
+    },
+    {
+     "w": "wie?",
+     "s": 13.399,
+     "e": 13.711
+    }
+   ]
+  },
+  {
+   "text": "Die Wohnung muss doch abbezahlt werden.",
+   "words": [
+    {
+     "w": "Die",
+     "s": 13.711,
+     "e": 13.916
+    },
+    {
+     "w": "Wohnung",
+     "s": 13.916,
+     "e": 14.328
+    },
+    {
+     "w": "muss",
+     "s": 14.328,
+     "e": 14.585
+    },
+    {
+     "w": "doch",
+     "s": 14.585,
+     "e": 14.842
+    },
+    {
+     "w": "abbezahlt",
+     "s": 14.842,
+     "e": 15.356
+    },
+    {
+     "w": "werden.",
+     "s": 15.356,
+     "e": 15.767
+    }
+   ]
+  },
+  {
+   "text": "Wie spart man da Steuern?",
+   "words": [
+    {
+     "w": "Wie",
+     "s": 15.767,
+     "e": 16.031
+    },
+    {
+     "w": "spart",
+     "s": 16.031,
+     "e": 16.427
+    },
+    {
+     "w": "man",
+     "s": 16.427,
+     "e": 16.69
+    },
+    {
+     "w": "da",
+     "s": 16.69,
+     "e": 16.888
+    },
+    {
+     "w": "Steuern?",
+     "s": 16.888,
+     "e": 17.481
+    }
+   ]
+  },
+  {
+   "text": "Genau das hat uns auch keiner erklärt.",
+   "words": [
+    {
+     "w": "Genau",
+     "s": 17.481,
+     "e": 17.85
+    },
+    {
+     "w": "das",
+     "s": 17.85,
+     "e": 18.096
+    },
+    {
+     "w": "hat",
+     "s": 18.096,
+     "e": 18.343
+    },
+    {
+     "w": "uns",
+     "s": 18.343,
+     "e": 18.589
+    },
+    {
+     "w": "auch",
+     "s": 18.589,
+     "e": 18.896
+    },
+    {
+     "w": "keiner",
+     "s": 18.896,
+     "e": 19.327
+    },
+    {
+     "w": "erklärt.",
+     "s": 19.327,
+     "e": 19.881
+    }
+   ]
+  },
+  {
+   "text": "Also: Die Tilgung kannst du nicht absetzen.",
+   "words": [
+    {
+     "w": "Also:",
+     "s": 19.881,
+     "e": 20.208
+    },
+    {
+     "w": "Die",
+     "s": 20.208,
+     "e": 20.426
+    },
+    {
+     "w": "Tilgung",
+     "s": 20.426,
+     "e": 20.862
+    },
+    {
+     "w": "kannst",
+     "s": 20.862,
+     "e": 21.244
+    },
+    {
+     "w": "du",
+     "s": 21.244,
+     "e": 21.407
+    },
+    {
+     "w": "nicht",
+     "s": 21.407,
+     "e": 21.735
+    },
+    {
+     "w": "absetzen.",
+     "s": 21.735,
+     "e": 22.28
+    }
+   ]
+  },
+  {
+   "text": "Aber die Zinsen schon.",
+   "words": [
+    {
+     "w": "Aber",
+     "s": 22.28,
+     "e": 22.763
+    },
+    {
+     "w": "die",
+     "s": 22.763,
+     "e": 23.149
+    },
+    {
+     "w": "Zinsen",
+     "s": 23.149,
+     "e": 23.824
+    },
+    {
+     "w": "schon.",
+     "s": 23.824,
+     "e": 24.5
+    }
+   ]
+  },
+  {
+   "text": "Und die Abschreibung: 2 % vom Gebäude, jedes Jahr.",
+   "words": [
+    {
+     "w": "Und",
+     "s": 24.94,
+     "e": 25.197
+    },
+    {
+     "w": "die",
+     "s": 25.197,
+     "e": 25.455
+    },
+    {
+     "w": "Abschreibung:",
+     "s": 25.455,
+     "e": 26.355
+    },
+    {
+     "w": "2 %",
+     "s": 26.355,
+     "e": 26.612
+    },
+    {
+     "w": "vom",
+     "s": 26.612,
+     "e": 26.869
+    },
+    {
+     "w": "Gebäude,",
+     "s": 26.869,
+     "e": 27.448
+    },
+    {
+     "w": "jedes",
+     "s": 27.448,
+     "e": 27.834
+    },
+    {
+     "w": "Jahr.",
+     "s": 27.834,
+     "e": 28.22
+    }
+   ]
+  },
+  {
+   "text": "Geld, das du gar nicht ausgibst.",
+   "words": [
+    {
+     "w": "Geld,",
+     "s": 28.56,
+     "e": 28.811
+    },
+    {
+     "w": "das",
+     "s": 28.811,
+     "e": 28.978
+    },
+    {
+     "w": "du",
+     "s": 28.978,
+     "e": 29.104
+    },
+    {
+     "w": "gar",
+     "s": 29.104,
+     "e": 29.271
+    },
+    {
+     "w": "nicht",
+     "s": 29.271,
+     "e": 29.522
+    },
+    {
+     "w": "ausgibst.",
+     "s": 29.522,
+     "e": 29.94
+    }
+   ]
+  },
+  {
+   "text": "Beispiel: 200.000 € Kredit, 750 € Miete.",
+   "words": [
+    {
+     "w": "Beispiel:",
+     "s": 29.98,
+     "e": 30.907
+    },
+    {
+     "w": "200.000 €",
+     "s": 30.907,
+     "e": 31.834
+    },
+    {
+     "w": "Kredit,",
+     "s": 31.834,
+     "e": 32.575
+    },
+    {
+     "w": "750 €",
+     "s": 32.575,
+     "e": 33.131
+    },
+    {
+     "w": "Miete.",
+     "s": 33.131,
+     "e": 33.78
+    }
+   ]
+  },
+  {
+   "text": "Vor Steuer zahlst du 180 € im Monat drauf.",
+   "words": [
+    {
+     "w": "Vor",
+     "s": 34.22,
+     "e": 34.462
+    },
+    {
+     "w": "Steuer",
+     "s": 34.462,
+     "e": 34.885
+    },
+    {
+     "w": "zahlst",
+     "s": 34.885,
+     "e": 35.308
+    },
+    {
+     "w": "du",
+     "s": 35.308,
+     "e": 35.49
+    },
+    {
+     "w": "180 €",
+     "s": 35.49,
+     "e": 35.853
+    },
+    {
+     "w": "im",
+     "s": 35.853,
+     "e": 36.034
+    },
+    {
+     "w": "Monat",
+     "s": 36.034,
+     "e": 36.397
+    },
+    {
+     "w": "drauf.",
+     "s": 36.397,
+     "e": 36.82
+    }
+   ]
+  },
+  {
+   "text": "Nach Steuer nur noch 86 €.",
+   "words": [
+    {
+     "w": "Nach",
+     "s": 37.34,
+     "e": 37.61
+    },
+    {
+     "w": "Steuer",
+     "s": 37.61,
+     "e": 37.989
+    },
+    {
+     "w": "nur",
+     "s": 37.989,
+     "e": 38.205
+    },
+    {
+     "w": "noch",
+     "s": 38.205,
+     "e": 38.476
+    },
+    {
+     "w": "86 €.",
+     "s": 38.476,
+     "e": 38.8
+    }
+   ]
+  },
+  {
+   "text": "Und 250 € davon zahlst du in deine eigene Wohnung ab.",
+   "words": [
+    {
+     "w": "Und",
+     "s": 38.8,
+     "e": 39.081
+    },
+    {
+     "w": "250 €",
+     "s": 39.081,
+     "e": 39.504
+    },
+    {
+     "w": "davon",
+     "s": 39.504,
+     "e": 39.926
+    },
+    {
+     "w": "zahlst",
+     "s": 39.926,
+     "e": 40.419
+    },
+    {
+     "w": "du",
+     "s": 40.419,
+     "e": 40.63
+    },
+    {
+     "w": "in",
+     "s": 40.63,
+     "e": 40.841
+    },
+    {
+     "w": "deine",
+     "s": 40.841,
+     "e": 41.263
+    },
+    {
+     "w": "eigene",
+     "s": 41.263,
+     "e": 41.756
+    },
+    {
+     "w": "Wohnung",
+     "s": 41.756,
+     "e": 42.319
+    },
+    {
+     "w": "ab.",
+     "s": 42.319,
+     "e": 42.6
+    }
+   ]
+  },
+  {
+   "text": "Unterm Strich: plus 164 € Vermögen.",
+   "words": [
+    {
+     "w": "Unterm",
+     "s": 42.6,
+     "e": 43.249
+    },
+    {
+     "w": "Strich:",
+     "s": 43.249,
+     "e": 43.992
+    },
+    {
+     "w": "plus",
+     "s": 43.992,
+     "e": 44.456
+    },
+    {
+     "w": "164 €",
+     "s": 44.456,
+     "e": 45.012
+    },
+    {
+     "w": "Vermögen.",
+     "s": 45.012,
+     "e": 45.94
+    }
+   ]
+  },
+  {
+   "text": "Jeden Monat.",
+   "words": [
+    {
+     "w": "Jeden",
+     "s": 46.32,
+     "e": 46.625
+    },
+    {
+     "w": "Monat.",
+     "s": 46.625,
+     "e": 46.98
+    }
+   ]
+  },
+  {
+   "text": "Genau das rechnet dir immoevaluator in 2 Minuten aus.",
+   "words": [
+    {
+     "w": "Genau",
+     "s": 47.42,
+     "e": 47.707
+    },
+    {
+     "w": "das",
+     "s": 47.707,
+     "e": 47.898
+    },
+    {
+     "w": "rechnet",
+     "s": 47.898,
+     "e": 48.28
+    },
+    {
+     "w": "dir",
+     "s": 48.28,
+     "e": 48.471
+    },
+    {
+     "w": "immoevaluator",
+     "s": 48.471,
+     "e": 49.14
+    },
+    {
+     "w": "in",
+     "s": 49.14,
+     "e": 49.283
+    },
+    {
+     "w": "2",
+     "s": 49.283,
+     "e": 49.379
+    },
+    {
+     "w": "Minuten",
+     "s": 49.379,
+     "e": 49.761
+    },
+    {
+     "w": "aus.",
+     "s": 49.761,
+     "e": 50.0
+    }
+   ]
+  },
+  {
+   "text": "Für deine Wohnung, mit deinen Zahlen.",
+   "words": [
+    {
+     "w": "Für",
+     "s": 50.46,
+     "e": 50.618
+    },
+    {
+     "w": "deine",
+     "s": 50.618,
+     "e": 50.855
+    },
+    {
+     "w": "Wohnung,",
+     "s": 50.855,
+     "e": 51.21
+    },
+    {
+     "w": "mit",
+     "s": 51.21,
+     "e": 51.368
+    },
+    {
+     "w": "deinen",
+     "s": 51.368,
+     "e": 51.644
+    },
+    {
+     "w": "Zahlen.",
+     "s": 51.644,
+     "e": 51.96
+    }
+   ]
+  },
+  {
+   "text": "Wenigstens dafür war Mathe gut.",
+   "words": [
+    {
+     "w": "Wenigstens",
+     "s": 52.54,
+     "e": 52.987
+    },
+    {
+     "w": "dafür",
+     "s": 52.987,
+     "e": 53.231
+    },
+    {
+     "w": "war",
+     "s": 53.231,
+     "e": 53.393
+    },
+    {
+     "w": "Mathe",
+     "s": 53.393,
+     "e": 53.637
+    },
+    {
+     "w": "gut.",
+     "s": 53.637,
+     "e": 53.84
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "from": 0,
+   "to": 1,
+   "type": "grid",
+   "data": {
+    "emojis": [
+     "🏫",
+     "📚",
+     "🎒",
+     "📝",
+     "🧬",
+     "⚡"
+    ],
+    "second": 1
+   }
+  },
+  {
+   "from": 2,
+   "to": 2,
+   "type": "listing"
+  },
+  {
+   "from": 3,
+   "to": 4,
+   "type": "chat",
+   "data": {
+    "msg": "Mit Immobilien spart man Steuern.",
+    "reply": "Ähm … wie?",
+    "replyAt": 4,
+    "chips": [
+     "Wie?",
+     "Echt jetzt?",
+     "Keine Ahnung"
+    ]
+   }
+  },
+  {
+   "from": 5,
+   "to": 6,
+   "type": "confused",
+   "data": {
+    "second": 6
+   }
+  },
+  {
+   "from": 7,
+   "to": 7,
+   "type": "big",
+   "data": {
+    "emoji": "🤷"
+   }
+  },
+  {
+   "from": 8,
+   "to": 11,
+   "type": "check",
+   "data": {
+    "items": [
+     {
+      "label": "Tilgung",
+      "ok": false,
+      "at": 8,
+      "sub": "ist Vermögensaufbau – nicht absetzbar"
+     },
+     {
+      "label": "Zinsen",
+      "ok": true,
+      "at": 9,
+      "sub": "als Werbungskosten absetzbar"
+     },
+     {
+      "label": "Abschreibung",
+      "ok": true,
+      "at": 10,
+      "sub": "2 % vom Gebäudewert pro Jahr"
+     }
+    ],
+    "badgeAt": 11,
+    "badge": "kostet dich keinen Cent extra"
+   }
+  },
+  {
+   "from": 12,
+   "to": 17,
+   "type": "calc",
+   "data": {
+    "chips": [
+     "Kredit 200.000 €",
+     "Miete 750 €"
+    ],
+    "rows": [
+     {
+      "label": "Vor Steuer",
+      "value": "−180 €",
+      "color": "#d93636",
+      "at": 13
+     },
+     {
+      "label": "Steuerersparnis",
+      "value": "+94 €",
+      "color": "#139a5b",
+      "at": 14
+     },
+     {
+      "label": "Nach Steuer",
+      "value": "−86 €",
+      "color": "#d93636",
+      "at": 14,
+      "bold": true
+     },
+     {
+      "label": "Tilgung = dein Vermögen",
+      "value": "+250 €",
+      "color": "#139a5b",
+      "at": 15
+     },
+     {
+      "label": "Vermögen pro Monat",
+      "value": "+164 €",
+      "color": "#139a5b",
+      "at": 16,
+      "big": true
+     }
+    ]
+   }
+  },
+  {
+   "from": 18,
+   "to": 19,
+   "type": "app"
+  },
+  {
+   "from": 20,
+   "to": 20,
+   "type": "end"
+  }
+ ],
+ "end": 55.040000000000006,
+ "footnote": "Beispielrechnung, Jahr 1: Kaufpreis 200.000 € + 20.000 € Nebenkosten aus Eigenkapital, 3,6 % Zins, 1,5 % Tilgung, 80 €/Monat nicht umlagefähig, 2 % AfA auf 80 % Gebäudeanteil, 42 % Grenzsteuersatz. Keine Steuerberatung."
+}
