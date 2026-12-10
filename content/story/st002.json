@@ -1,0 +1,850 @@
+{
+ "audio": "vo/story/st002.mp3",
+ "musicSrc": "music.mp3",
+ "music": 0.07,
+ "sentences": [
+  {
+   "text": "Du willst deine erste *Wohnung* kaufen.",
+   "words": [
+    {
+     "w": "Du",
+     "s": 0.0,
+     "e": 0.137
+    },
+    {
+     "w": "willst",
+     "s": 0.137,
+     "e": 0.455
+    },
+    {
+     "w": "deine",
+     "s": 0.455,
+     "e": 0.729
+    },
+    {
+     "w": "erste",
+     "s": 0.729,
+     "e": 1.002
+    },
+    {
+     "w": "*Wohnung*",
+     "s": 1.002,
+     "e": 1.457
+    },
+    {
+     "w": "kaufen.",
+     "s": 1.457,
+     "e": 1.821
+    }
+   ]
+  },
+  {
+   "text": "Und der Makler sagt: Die *rentiert* sich.",
+   "words": [
+    {
+     "w": "Und",
+     "s": 2.57,
+     "e": 2.789
+    },
+    {
+     "w": "der",
+     "s": 2.789,
+     "e": 3.006
+    },
+    {
+     "w": "Makler",
+     "s": 3.006,
+     "e": 3.387
+    },
+    {
+     "w": "sagt:",
+     "s": 3.387,
+     "e": 3.713
+    },
+    {
+     "w": "Die",
+     "s": 3.713,
+     "e": 3.931
+    },
+    {
+     "w": "*rentiert*",
+     "s": 3.931,
+     "e": 4.529
+    },
+    {
+     "w": "sich.",
+     "s": 4.529,
+     "e": 4.856
+    }
+   ]
+  },
+  {
+   "text": "*Garantiert.*",
+   "words": [
+    {
+     "w": "*Garantiert.*",
+     "s": 5.961,
+     "e": 6.677
+    }
+   ]
+  },
+  {
+   "text": "Miete: *900 €.*",
+   "words": [
+    {
+     "w": "Miete:",
+     "s": 7.98,
+     "e": 8.73
+    },
+    {
+     "w": "*900 €.*",
+     "s": 8.73,
+     "e": 9.694
+    }
+   ]
+  },
+  {
+   "text": "Kreditrate: *850 €.*",
+   "words": [
+    {
+     "w": "Kreditrate:",
+     "s": 10.466,
+     "e": 11.904
+    },
+    {
+     "w": "*850 €.*",
+     "s": 11.904,
+     "e": 12.984
+    }
+   ]
+  },
+  {
+   "text": "*Plus 50 €* im Monat.",
+   "words": [
+    {
+     "w": "*Plus",
+     "s": 13.807,
+     "e": 14.462
+    },
+    {
+     "w": "50 €*",
+     "s": 14.462,
+     "e": 15.116
+    },
+    {
+     "w": "im",
+     "s": 15.116,
+     "e": 15.443
+    },
+    {
+     "w": "Monat.",
+     "s": 15.443,
+     "e": 16.207
+    }
+   ]
+  },
+  {
+   "text": "Klingt gut, oder?",
+   "words": [
+    {
+     "w": "Klingt",
+     "s": 17.614,
+     "e": 18.088
+    },
+    {
+     "w": "gut,",
+     "s": 18.088,
+     "e": 18.427
+    },
+    {
+     "w": "oder?",
+     "s": 18.427,
+     "e": 18.835
+    }
+   ]
+  },
+  {
+   "text": "Aber dann kommt das *Hausgeld:* 280 €.",
+   "words": [
+    {
+     "w": "Aber",
+     "s": 20.552,
+     "e": 20.996
+    },
+    {
+     "w": "dann",
+     "s": 20.996,
+     "e": 21.438
+    },
+    {
+     "w": "kommt",
+     "s": 21.438,
+     "e": 21.969
+    },
+    {
+     "w": "das",
+     "s": 21.969,
+     "e": 22.323
+    },
+    {
+     "w": "*Hausgeld:*",
+     "s": 22.323,
+     "e": 23.385
+    },
+    {
+     "w": "280 €.",
+     "s": 23.385,
+     "e": 24.005
+    }
+   ]
+  },
+  {
+   "text": "Der Mieter übernimmt davon nur einen Teil, *120 €* bleiben bei dir.",
+   "words": [
+    {
+     "w": "Der",
+     "s": 25.282,
+     "e": 25.558
+    },
+    {
+     "w": "Mieter",
+     "s": 25.558,
+     "e": 26.042
+    },
+    {
+     "w": "übernimmt",
+     "s": 26.042,
+     "e": 26.732
+    },
+    {
+     "w": "davon",
+     "s": 26.732,
+     "e": 27.146
+    },
+    {
+     "w": "nur",
+     "s": 27.146,
+     "e": 27.422
+    },
+    {
+     "w": "einen",
+     "s": 27.422,
+     "e": 27.836
+    },
+    {
+     "w": "Teil,",
+     "s": 27.836,
+     "e": 28.251
+    },
+    {
+     "w": "*120 €*",
+     "s": 28.251,
+     "e": 28.803
+    },
+    {
+     "w": "bleiben",
+     "s": 28.803,
+     "e": 29.355
+    },
+    {
+     "w": "bei",
+     "s": 29.355,
+     "e": 29.632
+    },
+    {
+     "w": "dir.",
+     "s": 29.632,
+     "e": 29.977
+    }
+   ]
+  },
+  {
+   "text": "Dann die Rücklage für deine eigene Wohnung: neues Bad, neue Fenster.",
+   "words": [
+    {
+     "w": "Dann",
+     "s": 30.138,
+     "e": 30.528
+    },
+    {
+     "w": "die",
+     "s": 30.528,
+     "e": 30.842
+    },
+    {
+     "w": "Rücklage",
+     "s": 30.842,
+     "e": 31.544
+    },
+    {
+     "w": "für",
+     "s": 31.544,
+     "e": 31.857
+    },
+    {
+     "w": "deine",
+     "s": 31.857,
+     "e": 32.326
+    },
+    {
+     "w": "eigene",
+     "s": 32.326,
+     "e": 32.873
+    },
+    {
+     "w": "Wohnung:",
+     "s": 32.873,
+     "e": 33.576
+    },
+    {
+     "w": "neues",
+     "s": 33.576,
+     "e": 34.045
+    },
+    {
+     "w": "Bad,",
+     "s": 34.045,
+     "e": 34.435
+    },
+    {
+     "w": "neue",
+     "s": 34.435,
+     "e": 34.826
+    },
+    {
+     "w": "Fenster.",
+     "s": 34.826,
+     "e": 35.529
+    }
+   ]
+  },
+  {
+   "text": "Nochmal *60 €.*",
+   "words": [
+    {
+     "w": "Nochmal",
+     "s": 36.217,
+     "e": 36.903
+    },
+    {
+     "w": "*60 €.*",
+     "s": 36.903,
+     "e": 37.588
+    }
+   ]
+  },
+  {
+   "text": "Und der eine Monat, in dem *keiner* drin wohnt.",
+   "words": [
+    {
+     "w": "Und",
+     "s": 38.382,
+     "e": 38.603
+    },
+    {
+     "w": "der",
+     "s": 38.603,
+     "e": 38.825
+    },
+    {
+     "w": "eine",
+     "s": 38.825,
+     "e": 39.101
+    },
+    {
+     "w": "Monat,",
+     "s": 39.101,
+     "e": 39.488
+    },
+    {
+     "w": "in",
+     "s": 39.488,
+     "e": 39.654
+    },
+    {
+     "w": "dem",
+     "s": 39.654,
+     "e": 39.875
+    },
+    {
+     "w": "*keiner*",
+     "s": 39.875,
+     "e": 40.373
+    },
+    {
+     "w": "drin",
+     "s": 40.373,
+     "e": 40.649
+    },
+    {
+     "w": "wohnt.",
+     "s": 40.649,
+     "e": 41.036
+    }
+   ]
+  },
+  {
+   "text": "Umgerechnet *20 €.*",
+   "words": [
+    {
+     "w": "Umgerechnet",
+     "s": 41.823,
+     "e": 42.783
+    },
+    {
+     "w": "*20 €.*",
+     "s": 42.783,
+     "e": 43.423
+    }
+   ]
+  },
+  {
+   "text": "Und plötzlich steht da nicht *plus 50 …* sondern *minus 150.*",
+   "words": [
+    {
+     "w": "Und",
+     "s": 44.657,
+     "e": 45.022
+    },
+    {
+     "w": "plötzlich",
+     "s": 45.022,
+     "e": 45.932
+    },
+    {
+     "w": "steht",
+     "s": 45.932,
+     "e": 46.479
+    },
+    {
+     "w": "da",
+     "s": 46.479,
+     "e": 46.752
+    },
+    {
+     "w": "nicht",
+     "s": 46.752,
+     "e": 47.297
+    },
+    {
+     "w": "*plus",
+     "s": 47.297,
+     "e": 47.844
+    },
+    {
+     "w": "50",
+     "s": 47.844,
+     "e": 48.117
+    },
+    {
+     "w": "…*",
+     "s": 48.117,
+     "e": 48.39
+    },
+    {
+     "w": "sondern",
+     "s": 48.39,
+     "e": 49.119
+    },
+    {
+     "w": "*minus",
+     "s": 49.119,
+     "e": 49.755
+    },
+    {
+     "w": "150.*",
+     "s": 49.755,
+     "e": 50.302
+    }
+   ]
+  },
+  {
+   "text": "*Jeden* Monat.",
+   "words": [
+    {
+     "w": "*Jeden*",
+     "s": 51.509,
+     "e": 52.22
+    },
+    {
+     "w": "Monat.",
+     "s": 52.22,
+     "e": 52.842
+    }
+   ]
+  },
+  {
+   "text": "Der Makler hat übrigens schon seine *Provision.*",
+   "words": [
+    {
+     "w": "Der",
+     "s": 54.63,
+     "e": 54.802
+    },
+    {
+     "w": "Makler",
+     "s": 54.802,
+     "e": 55.101
+    },
+    {
+     "w": "hat",
+     "s": 55.101,
+     "e": 55.271
+    },
+    {
+     "w": "übrigens",
+     "s": 55.271,
+     "e": 55.657
+    },
+    {
+     "w": "schon",
+     "s": 55.657,
+     "e": 55.913
+    },
+    {
+     "w": "seine",
+     "s": 55.913,
+     "e": 56.169
+    },
+    {
+     "w": "*Provision.*",
+     "s": 56.169,
+     "e": 56.726
+    }
+   ]
+  },
+  {
+   "text": "Also: Bevor du unterschreibst, *rechne selbst.*",
+   "words": [
+    {
+     "w": "Also:",
+     "s": 57.982,
+     "e": 58.573
+    },
+    {
+     "w": "Bevor",
+     "s": 58.573,
+     "e": 59.163
+    },
+    {
+     "w": "du",
+     "s": 59.163,
+     "e": 59.458
+    },
+    {
+     "w": "unterschreibst,",
+     "s": 59.458,
+     "e": 61.032
+    },
+    {
+     "w": "*rechne",
+     "s": 61.032,
+     "e": 61.819
+    },
+    {
+     "w": "selbst.*",
+     "s": 61.819,
+     "e": 62.704
+    }
+   ]
+  },
+  {
+   "text": "immoevaluator zeigt dir in *2 Minuten,* was wirklich übrig bleibt, und was dir die *Steuer* davon zurückholt.",
+   "words": [
+    {
+     "w": "immoevaluator",
+     "s": 64.52,
+     "e": 65.158
+    },
+    {
+     "w": "zeigt",
+     "s": 65.158,
+     "e": 65.432
+    },
+    {
+     "w": "dir",
+     "s": 65.432,
+     "e": 65.614
+    },
+    {
+     "w": "in",
+     "s": 65.614,
+     "e": 65.751
+    },
+    {
+     "w": "*2",
+     "s": 65.751,
+     "e": 65.888
+    },
+    {
+     "w": "Minuten,*",
+     "s": 65.888,
+     "e": 66.345
+    },
+    {
+     "w": "was",
+     "s": 66.345,
+     "e": 66.527
+    },
+    {
+     "w": "wirklich",
+     "s": 66.527,
+     "e": 66.937
+    },
+    {
+     "w": "übrig",
+     "s": 66.937,
+     "e": 67.211
+    },
+    {
+     "w": "bleibt,",
+     "s": 67.211,
+     "e": 67.576
+    },
+    {
+     "w": "und",
+     "s": 67.576,
+     "e": 67.758
+    },
+    {
+     "w": "was",
+     "s": 67.758,
+     "e": 67.941
+    },
+    {
+     "w": "dir",
+     "s": 67.941,
+     "e": 68.123
+    },
+    {
+     "w": "die",
+     "s": 68.123,
+     "e": 68.306
+    },
+    {
+     "w": "*Steuer*",
+     "s": 68.306,
+     "e": 68.716
+    },
+    {
+     "w": "davon",
+     "s": 68.716,
+     "e": 68.99
+    },
+    {
+     "w": "zurückholt.",
+     "s": 68.99,
+     "e": 69.537
+    }
+   ]
+  },
+  {
+   "text": "Damit sich die Wohnung für *dich* rentiert.",
+   "words": [
+    {
+     "w": "Damit",
+     "s": 70.705,
+     "e": 70.942
+    },
+    {
+     "w": "sich",
+     "s": 70.942,
+     "e": 71.14
+    },
+    {
+     "w": "die",
+     "s": 71.14,
+     "e": 71.298
+    },
+    {
+     "w": "Wohnung",
+     "s": 71.298,
+     "e": 71.615
+    },
+    {
+     "w": "für",
+     "s": 71.615,
+     "e": 71.773
+    },
+    {
+     "w": "*dich*",
+     "s": 71.773,
+     "e": 72.05
+    },
+    {
+     "w": "rentiert.",
+     "s": 72.05,
+     "e": 72.445
+    }
+   ]
+  },
+  {
+   "text": "Nicht nur für den *Makler.*",
+   "words": [
+    {
+     "w": "Nicht",
+     "s": 73.727,
+     "e": 73.958
+    },
+    {
+     "w": "nur",
+     "s": 73.958,
+     "e": 74.111
+    },
+    {
+     "w": "für",
+     "s": 74.111,
+     "e": 74.264
+    },
+    {
+     "w": "den",
+     "s": 74.264,
+     "e": 74.418
+    },
+    {
+     "w": "*Makler.*",
+     "s": 74.418,
+     "e": 74.801
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "from": 0,
+   "to": 2,
+   "type": "chat",
+   "data": {
+    "label": "MAKLER",
+    "msg": "Die rentiert sich.",
+    "msg2": "Garantiert. 😎",
+    "msg2At": 2
+   }
+  },
+  {
+   "from": 3,
+   "to": 6,
+   "type": "calc",
+   "data": {
+    "chips": [
+     "Was der Makler zeigt"
+    ],
+    "rows": [
+     {
+      "label": "Kaltmiete",
+      "value": "+900 €",
+      "color": "#139a5b",
+      "at": 3
+     },
+     {
+      "label": "Kreditrate",
+      "value": "−850 €",
+      "color": "#d93636",
+      "at": 4
+     },
+     {
+      "label": "Pro Monat",
+      "value": "+50 €",
+      "color": "#139a5b",
+      "at": 5,
+      "big": true
+     }
+    ]
+   }
+  },
+  {
+   "from": 7,
+   "to": 12,
+   "type": "calc",
+   "data": {
+    "chips": [
+     "Was er weglässt"
+    ],
+    "rows": [
+     {
+      "label": "Laut Makler",
+      "value": "+50 €",
+      "at": 7
+     },
+     {
+      "label": "Hausgeld, nicht umlagefähig",
+      "value": "−120 €",
+      "color": "#d93636",
+      "at": 8
+     },
+     {
+      "label": "Rücklage eigene Wohnung",
+      "value": "−60 €",
+      "color": "#d93636",
+      "at": 10
+     },
+     {
+      "label": "Mietausfall (1 Monat in 4 J.)",
+      "value": "−20 €",
+      "color": "#d93636",
+      "at": 12
+     }
+    ]
+   }
+  },
+  {
+   "from": 13,
+   "to": 14,
+   "type": "reveal",
+   "data": {
+    "old": "+50 €",
+    "value": "−150 €",
+    "sub": "jeden Monat",
+    "hitAt": 1474
+   }
+  },
+  {
+   "from": 15,
+   "to": 15,
+   "type": "big",
+   "data": {
+    "emoji": "🤑"
+   }
+  },
+  {
+   "from": 16,
+   "to": 17,
+   "type": "app",
+   "data": {
+    "tiles": [
+     [
+      "Kaltmiete",
+      "900 €",
+      "#111827"
+     ],
+     [
+      "Kreditrate",
+      "850 €",
+      "#111827"
+     ],
+     [
+      "Nicht umlagefähig",
+      "−200 €",
+      "#d93636"
+     ],
+     [
+      "Cashflow vor Steuer",
+      "−150 €",
+      "#d93636"
+     ]
+    ],
+    "bigLabel": "Cashflow nach Steuer",
+    "bigValue": "Jetzt berechnen →",
+    "bigUnit": "",
+    "bigSize": 64
+   }
+  },
+  {
+   "from": 18,
+   "to": 19,
+   "type": "end"
+  }
+ ],
+ "end": 76.001,
+ "footnote": "Beispielrechnung vor Steuern: Hausgeld 280 €, davon 120 € nicht umlagefähig; Rücklage Sondereigentum 60 €/Monat; Mietausfall 1 Monatsmiete in 4 Jahren. Keine Finanz- oder Steuerberatung."
+}

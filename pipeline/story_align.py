@@ -7,7 +7,7 @@ from faster_whisper import WhisperModel
 
 audio, tts_p, disp_p, out_p = sys.argv[1:5]
 speed = float(sys.argv[5]) if len(sys.argv) > 5 else 1.0
-split = lambda t: [s.strip() for s in re.split(r'(?<=[.?!])\s+', t.replace('\n', ' ').strip()) if s.strip() and re.search(r'\w', s)]
+split = lambda t: [s.strip() for s in re.split(r'(?<=[.?!])\s+|(?<=[.?!]\*)\s+', t.replace('\n', ' ').strip()) if s.strip() and re.search(r'\w', s)]
 tts_s, disp_s = split(open(tts_p).read()), split(open(disp_p).read())
 assert len(tts_s) == len(disp_s), (len(tts_s), len(disp_s))
 norm = lambda w: re.sub(r'[^a-zäöüß0-9]', '', w.lower())

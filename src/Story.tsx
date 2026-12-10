@@ -69,18 +69,19 @@ const SceneView: React.FC<{sc: Scene; t: (i: number) => number; f: number}> = ({
         </Card>
       );
     case 'chat': {
-      const replyAt = t(d.replyAt);
+      const replyAt = d.reply ? t(d.replyAt) : 1e9;
       const shown = f >= replyAt;
       const typed = shown ? Math.min(d.reply.length, Math.floor((f - replyAt) * 0.9)) : 0;
       return (
         <div style={{width: 900, fontFamily: FONT}}>
-          <div style={{fontSize: 26, fontWeight: 700, color: MUTED, letterSpacing: 3, marginBottom: 14}}>JEMAND</div>
+          <div style={{fontSize: 26, fontWeight: 700, color: MUTED, letterSpacing: 3, marginBottom: 14}}>{d.label ?? 'JEMAND'}</div>
           <Card at={t(sc.from)} style={{display: 'inline-block', background: '#eef0f4', boxShadow: 'none', borderRadius: 34, padding: '34px 44px', fontSize: 58, fontWeight: 600, color: INK}}>{d.msg}</Card>
+          {d.msg2 && f >= t(d.msg2At) && <div style={{marginTop: 24}}><Card at={t(d.msg2At)} style={{display: 'inline-block', background: '#eef0f4', boxShadow: 'none', borderRadius: 34, padding: '34px 44px', fontSize: 58, fontWeight: 800, color: INK}}>{d.msg2}</Card></div>}
           {shown && (
             <div style={{display: 'flex', flexDirection: 'column', alignItems: 'flex-end', marginTop: 70}}>
               <div style={{background: INK, color: '#fff', borderRadius: 34, padding: '34px 44px', fontSize: 62, fontWeight: 700}}>{d.reply.slice(0, typed)}<span style={{color: RED, opacity: Math.floor(f / 8) % 2}}>|</span></div>
               <div style={{display: 'flex', gap: 18, marginTop: 34}}>
-                {d.chips.map((c: string, i: number) => (
+                {(d.chips ?? []).map((c: string, i: number) => (
                   <Card key={i} at={replyAt + 10 + i * 4} style={{padding: '16px 30px', borderRadius: 999, fontSize: 32, fontWeight: 700, background: i === 0 ? INK : '#fff', color: i === 0 ? '#fff' : INK}}>{c}</Card>
                 ))}
               </div>
@@ -137,9 +138,9 @@ const SceneView: React.FC<{sc: Scene; t: (i: number) => number; f: number}> = ({
     case 'calc': {
       const rows: {label: string; value: string; color?: string; at: number; bold?: boolean; big?: boolean}[] = d.rows;
       return (
-        <Card at={t(sc.from)} style={{width: 900}}>
+        <Card at={t(sc.from)} style={{width: 900, boxSizing: 'border-box'}}>
           <div style={{display: 'flex', gap: 16, marginBottom: 26}}>
-            {d.chips.map((c: string, i: number) => (
+            {(d.chips ?? []).map((c: string, i: number) => (
               <div key={i} style={{background: '#eef2fb', color: BLUE, fontSize: 32, fontWeight: 800, padding: '12px 24px', borderRadius: 999}}>{c}</div>
             ))}
           </div>
@@ -148,8 +149,8 @@ const SceneView: React.FC<{sc: Scene; t: (i: number) => number; f: number}> = ({
             const p = sp(local(r.at), 30, 12, 180);
             return (
               <div key={i} style={{display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', padding: r.big ? '26px 0 6px' : '16px 0', borderTop: r.big ? `4px solid ${INK}` : '2px solid #eef0f4', opacity: p, transform: `translateY(${(1 - p) * 20}px)`}}>
-                <div style={{fontSize: r.big ? 44 : 38, fontWeight: r.bold || r.big ? 800 : 600, color: r.big ? INK : MUTED}}>{r.label}</div>
-                <div style={{fontSize: r.big ? 96 : 52, fontWeight: 900, color: r.color ?? INK, transform: r.big ? `scale(${0.8 + 0.2 * p})` : undefined}}>{r.value}</div>
+                <div style={{flex: 1, minWidth: 0, fontSize: r.big ? 44 : 36, fontWeight: r.bold || r.big ? 800 : 600, color: r.big ? INK : MUTED}}>{r.label}</div>
+                <div style={{marginLeft: 24, whiteSpace: 'nowrap', fontSize: r.big ? 96 : 52, fontWeight: 900, color: r.color ?? INK, transform: r.big ? `scale(${0.8 + 0.2 * p})` : undefined}}>{r.value}</div>
               </div>
             );
           })}
@@ -164,24 +165,36 @@ const SceneView: React.FC<{sc: Scene; t: (i: number) => number; f: number}> = ({
             <div style={{fontSize: 26, color: MUTED, fontWeight: 600}}>Objekt 1</div>
           </div>
           <div style={{padding: 36, display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 24}}>
-            {[
+            {(d.tiles ?? [
               ['Kaltmiete', '750 €', INK],
               ['Kreditrate', '850 €', INK],
               ['Cashflow nach Steuer', '−86 €', RED],
               ['Steuerersparnis', '+1.126 € / Jahr', GREEN],
-            ].map(([l, v, c], i) => (
+            ]).map(([l, v, c], i) => (
               <Card key={i} at={t(sc.from) + 8 + i * 5} style={{padding: 30, borderRadius: 28, boxShadow: '0 6px 20px rgba(17,24,39,0.06)'}}>
                 <div style={{fontSize: 26, color: MUTED, fontWeight: 700}}>{l}</div>
                 <div style={{fontSize: 46, fontWeight: 900, color: c as string, marginTop: 8, whiteSpace: 'nowrap'}}>{v}</div>
               </Card>
             ))}
             <Card at={t(sc.from) + 30} style={{gridColumn: '1 / 3', padding: 34, borderRadius: 28, background: BLUE, color: '#fff'}}>
-              <div style={{fontSize: 28, fontWeight: 700, opacity: 0.8}}>Vermögenszuwachs</div>
-              <div style={{fontSize: 84, fontWeight: 900}}>+164 € <span style={{fontSize: 36, fontWeight: 700}}>/ Monat</span></div>
+              <div style={{fontSize: 28, fontWeight: 700, opacity: 0.8}}>{d.bigLabel ?? 'Vermögenszuwachs'}</div>
+              <div style={{fontSize: d.bigSize ?? 84, fontWeight: 900}}>{d.bigValue ?? '+164 €'} <span style={{fontSize: 36, fontWeight: 700}}>{d.bigUnit ?? '/ Monat'}</span></div>
             </Card>
           </div>
         </div>
       );
+    case 'reveal': {
+      const hit = d.hitAt ?? t(sc.from);
+      const p = sp(f - hit, 30, 7, 220);
+      const glow = d.color ?? RED;
+      return (
+        <div style={{display: 'flex', flexDirection: 'column', alignItems: 'center', fontFamily: FONT}}>
+          {d.old && <div style={{fontSize: 110, fontWeight: 900, color: '#6b7280', textDecoration: f >= hit ? 'line-through' : 'none', textDecorationColor: glow, opacity: f >= hit ? 0.5 : 1, marginBottom: 30}}>{d.old}</div>}
+          {f >= hit && <div style={{fontSize: 230, fontWeight: 900, color: glow, letterSpacing: -6, transform: `scale(${0.6 + 0.4 * p})`, textShadow: `0 0 40px ${glow}, 0 0 90px ${glow}aa, 0 0 160px ${glow}66`}}>{d.value}</div>}
+          {f >= hit && d.sub && <div style={{fontSize: 56, fontWeight: 800, color: '#e5e7eb', marginTop: 10, opacity: p}}>{d.sub}</div>}
+        </div>
+      );
+    }
     case 'end':
       return (
         <div style={{display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 50}}>
@@ -193,17 +206,20 @@ const SceneView: React.FC<{sc: Scene; t: (i: number) => number; f: number}> = ({
   return null;
 };
 
-const Subtitle: React.FC<{s: SSentence; f: number}> = ({s, f}) => {
+const Subtitle: React.FC<{s: SSentence; f: number; dark?: boolean}> = ({s, f, dark}) => {
   const words = s.text.split(' ');
   const len = s.text.length;
   const fs = len > 70 ? 66 : len > 40 ? 76 : 92;
   return (
-    <div style={{fontFamily: FONT, fontSize: fs, fontWeight: 800, color: INK, lineHeight: 1.18, textAlign: 'center', letterSpacing: -1}}>
+    <div style={{fontFamily: FONT, fontSize: fs, fontWeight: 800, color: dark ? '#fff' : INK, lineHeight: 1.18, textAlign: 'center', letterSpacing: -1}}>
       {words.map((w, i) => {
         const st = Math.round((s.words[i]?.s ?? 0) * FPS);
         const p = interpolate(f, [st - 2, st + 4], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+        const em = w.includes('*');
+        const clean = w.replace(/\*/g, '');
+        const pop = em ? interpolate(f, [st, st + 4, st + 10], [1, 1.18, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}) : 1;
         return (
-          <span key={i} style={{display: 'inline-block', opacity: p, transform: `translateY(${(1 - p) * 18}px)`, marginRight: '0.25em'}}>{w}</span>
+          <span key={i} style={{display: 'inline-block', opacity: p, transform: `translateY(${(1 - p) * 18}px) scale(${pop})`, marginRight: '0.25em', color: em ? (dark ? '#ff5d5d' : BLUE) : undefined}}>{clean}</span>
         );
       })}
     </div>
@@ -219,14 +235,15 @@ export const Story: React.FC<StoryProps> = (p) => {
   const sc = p.scenes[scIdx];
   const scStart = t(sc.from);
   const enter = spring({frame: f - scStart, fps: FPS, config: {damping: 16, stiffness: 120}});
-  const drift = 1 + (f - scStart) * 0.0004;
+  const drift = 1 + Math.min(0.035, (f - scStart) * 0.0004);
+  const dark = sc.type === 'reveal';
   const musicVol = (p.music ?? 0.08) * interpolate(f, [total - 25, total], [1, 0], {extrapolateLeft: 'clamp'});
   return (
-    <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 40%, #ffffff 0%, #f6f7fa 60%, #eceef3 100%)'}}>
+    <AbsoluteFill style={{background: dark ? 'radial-gradient(ellipse at 50% 50%, #1a1f2e 0%, #07090f 70%)' : 'radial-gradient(ellipse at 50% 40%, #ffffff 0%, #f6f7fa 60%, #eceef3 100%)'}}>
       {/* feine Kreuz-Markierungen wie ein Raster */}
       <AbsoluteFill style={{backgroundImage: 'radial-gradient(circle, rgba(17,24,39,0.10) 2px, transparent 2.5px)', backgroundSize: '180px 180px', backgroundPosition: '90px 90px', opacity: 0.6}} />
       <div style={{position: 'absolute', top: 250, left: 70, right: 70, minHeight: 330, display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
-        <Subtitle s={p.sentences[si]} f={f} />
+        <Subtitle s={p.sentences[si]} f={f} dark={dark} />
       </div>
       <div style={{position: 'absolute', top: 700, left: 0, right: 0, bottom: 260, display: 'flex', alignItems: 'center', justifyContent: 'center', transform: `translateY(${(1 - enter) * 120}px) scale(${(0.92 + 0.08 * enter) * drift})`, opacity: Math.min(1, enter * 1.3)}}>
         <SceneView sc={sc} t={t} f={f} />
