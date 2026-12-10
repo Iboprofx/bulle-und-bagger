@@ -1,7 +1,7 @@
 {
  "audio": "vo/story/st002.mp3",
- "musicSrc": "music.mp3",
- "music": 0.07,
+ "musicSrc": "music_story_tension.mp3",
+ "music": 0.2,
  "sentences": [
   {
    "text": "Du willst deine erste *Wohnung* kaufen.",
@@ -846,5 +846,18 @@
   }
  ],
  "end": 76.001,
- "footnote": "Beispielrechnung vor Steuern: Hausgeld 280 €, davon 120 € nicht umlagefähig; Rücklage Sondereigentum 60 €/Monat; Mietausfall 1 Monatsmiete in 4 Jahren. Keine Finanz- oder Steuerberatung."
+ "footnote": "Beispielrechnung vor Steuern: Hausgeld 280 €, davon 120 € nicht umlagefähig; Rücklage Sondereigentum 60 €/Monat; Mietausfall 1 Monatsmiete in 4 Jahren. Keine Finanz- oder Steuerberatung.",
+ "musicDelay": 1.13,
+ "sfx": [
+  {
+   "at": 1474,
+   "src": "sfx/hit.mp3",
+   "volume": 0.7
+  },
+  {
+   "at": 0,
+   "src": "sfx/intro_boom.mp3",
+   "volume": 0.35
+  }
+ ]
 }

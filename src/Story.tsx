@@ -1,7 +1,7 @@
 // Format „STORY“: kleine Alltagsgeschichte als Werbung für immoevaluator.de.
 // Weißer Hintergrund, Text erscheint Wort für Wort zur Stimme, darunter nachgebaute UI-Karten.
 import React from 'react';
-import {AbsoluteFill, Audio, Img, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
+import {AbsoluteFill, Audio, Img, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {emojiFile} from './Immonews';
 
 const FONT = '"Inter Display", "Inter", sans-serif';
@@ -15,7 +15,7 @@ const FPS = 30;
 export type SWord = {w: string; s: number; e: number};
 export type SSentence = {text: string; words: SWord[]};
 export type Scene = {from: number; to: number; type: string; data?: any};
-export type StoryProps = {audio: string; musicSrc?: string; music?: number; sentences: SSentence[]; scenes: Scene[]; end: number; footnote?: string};
+export type StoryProps = {audio: string; musicSrc?: string; music?: number; musicDelay?: number; sfx?: {at: number; src: string; volume?: number}[]; sentences: SSentence[]; scenes: Scene[]; end: number; footnote?: string};
 
 export const storyDuration = (p: StoryProps) => Math.ceil(p.end * FPS) + 15;
 
@@ -251,7 +251,16 @@ export const Story: React.FC<StoryProps> = (p) => {
       {sc.type === 'calc' && p.footnote && <div style={{position: 'absolute', bottom: 190, left: 80, right: 80, textAlign: 'center', fontFamily: FONT, fontSize: 24, color: MUTED, fontWeight: 600, lineHeight: 1.35}}>{p.footnote}</div>}
       <div style={{position: 'absolute', top: 120, right: 60, fontFamily: FONT, fontSize: 24, fontWeight: 700, color: MUTED, background: 'rgba(255,255,255,0.85)', padding: '6px 14px', borderRadius: 10}}>KI-Stimme</div>
       <Audio src={staticFile(p.audio)} />
-      {p.musicSrc && <Audio src={staticFile(p.musicSrc)} volume={musicVol} />}
+      {p.musicSrc && (
+        <Sequence from={Math.round((p.musicDelay ?? 0) * FPS)}>
+          <Audio src={staticFile(p.musicSrc)} volume={musicVol} />
+        </Sequence>
+      )}
+      {(p.sfx ?? []).map((x, i) => (
+        <Sequence key={i} from={x.at}>
+          <Audio src={staticFile(x.src)} volume={x.volume ?? 0.6} />
+        </Sequence>
+      ))}
     </AbsoluteFill>
   );
 };
