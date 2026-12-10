@@ -252,8 +252,8 @@ export const Story: React.FC<StoryProps> = (p) => {
       <div style={{position: 'absolute', top: 120, right: 60, fontFamily: FONT, fontSize: 24, fontWeight: 700, color: MUTED, background: 'rgba(255,255,255,0.85)', padding: '6px 14px', borderRadius: 10}}>KI-Stimme</div>
       <Audio src={staticFile(p.audio)} />
       {p.musicSrc && (
-        <Sequence from={Math.round((p.musicDelay ?? 0) * FPS)}>
-          <Audio src={staticFile(p.musicSrc)} volume={musicVol} />
+        <Sequence from={Math.max(0, Math.round((p.musicDelay ?? 0) * FPS))}>
+          <Audio src={staticFile(p.musicSrc)} volume={musicVol} startFrom={Math.max(0, Math.round(-(p.musicDelay ?? 0) * FPS))} />
         </Sequence>
       )}
       {(p.sfx ?? []).map((x, i) => (
