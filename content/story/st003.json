@@ -1,0 +1,503 @@
+{
+ "audio": "vo/story/st003.mp3",
+ "musicSrc": "music_story_tension.mp3",
+ "music": 0.2,
+ "sentences": [
+  {
+   "text": "Auf dem Exposé stehen *250.000 €* – zahlen wirst du *mehr.*",
+   "words": [
+    {
+     "w": "Auf",
+     "s": 0.0,
+     "e": 0.286
+    },
+    {
+     "w": "dem",
+     "s": 0.286,
+     "e": 0.411
+    },
+    {
+     "w": "Exposé",
+     "s": 0.411,
+     "e": 0.893
+    },
+    {
+     "w": "stehen",
+     "s": 0.893,
+     "e": 1.125
+    },
+    {
+     "w": "*250.000 €*",
+     "s": 1.125,
+     "e": 1.851
+    },
+    {
+     "w": "–",
+     "s": 1.851,
+     "e": 2.214
+    },
+    {
+     "w": "zahlen",
+     "s": 2.768,
+     "e": 3.0
+    },
+    {
+     "w": "wirst",
+     "s": 3.0,
+     "e": 3.179
+    },
+    {
+     "w": "du",
+     "s": 3.179,
+     "e": 3.286
+    },
+    {
+     "w": "*mehr.*",
+     "s": 3.286,
+     "e": 3.446
+    }
+   ]
+  },
+  {
+   "text": "Du hast *30.000 €* gespart und denkst: Passt doch.",
+   "words": [
+    {
+     "w": "Du",
+     "s": 3.799,
+     "e": 3.865
+    },
+    {
+     "w": "hast",
+     "s": 3.865,
+     "e": 3.949
+    },
+    {
+     "w": "*30.000 €*",
+     "s": 3.949,
+     "e": 4.632
+    },
+    {
+     "w": "gespart",
+     "s": 4.832,
+     "e": 5.165
+    },
+    {
+     "w": "und",
+     "s": 5.165,
+     "e": 5.299
+    },
+    {
+     "w": "denkst:",
+     "s": 5.299,
+     "e": 5.665
+    },
+    {
+     "w": "Passt",
+     "s": 5.782,
+     "e": 5.899
+    },
+    {
+     "w": "doch.",
+     "s": 5.899,
+     "e": 6.099
+    }
+   ]
+  },
+  {
+   "text": "Dann kommt die *Grunderwerbsteuer.*",
+   "words": [
+    {
+     "w": "Dann",
+     "s": 6.305,
+     "e": 6.405
+    },
+    {
+     "w": "kommt",
+     "s": 6.405,
+     "e": 6.622
+    },
+    {
+     "w": "die",
+     "s": 6.622,
+     "e": 6.722
+    },
+    {
+     "w": "*Grunderwerbsteuer.*",
+     "s": 6.722,
+     "e": 7.422
+    }
+   ]
+  },
+  {
+   "text": "In NRW *6,5 %,* also *16.250 €.*",
+   "words": [
+    {
+     "w": "In",
+     "s": 7.695,
+     "e": 7.778
+    },
+    {
+     "w": "NRW",
+     "s": 7.778,
+     "e": 8.145
+    },
+    {
+     "w": "*6,5 %,*",
+     "s": 8.145,
+     "e": 8.878
+    },
+    {
+     "w": "also",
+     "s": 9.395,
+     "e": 9.545
+    },
+    {
+     "w": "*16.250 €.*",
+     "s": 9.545,
+     "e": 11.078
+    }
+   ]
+  },
+  {
+   "text": "Notar und Grundbuch: rund *5.000 €.*",
+   "words": [
+    {
+     "w": "Notar",
+     "s": 11.374,
+     "e": 11.657
+    },
+    {
+     "w": "und",
+     "s": 11.724,
+     "e": 11.741
+    },
+    {
+     "w": "Grundbuch:",
+     "s": 11.741,
+     "e": 12.091
+    },
+    {
+     "w": "rund",
+     "s": 12.091,
+     "e": 12.374
+    },
+    {
+     "w": "*5.000 €.*",
+     "s": 12.374,
+     "e": 13.107
+    }
+   ]
+  },
+  {
+   "text": "Der Makler will *8.925 €.*",
+   "words": [
+    {
+     "w": "Der",
+     "s": 13.422,
+     "e": 13.509
+    },
+    {
+     "w": "Makler",
+     "s": 13.509,
+     "e": 13.822
+    },
+    {
+     "w": "will",
+     "s": 13.822,
+     "e": 14.083
+    },
+    {
+     "w": "*8.925 €.*",
+     "s": 14.083,
+     "e": 15.666
+    }
+   ]
+  },
+  {
+   "text": "Zusammen: *30.175 €.*",
+   "words": [
+    {
+     "w": "Zusammen:",
+     "s": 16.316,
+     "e": 16.564
+    },
+    {
+     "w": "*30.175 €.*",
+     "s": 16.564,
+     "e": 18.83
+    }
+   ]
+  },
+  {
+   "text": "Dein ganzes Erspartes ist weg, bevor du einen *Stein* besitzt.",
+   "words": [
+    {
+     "w": "Dein",
+     "s": 19.599,
+     "e": 19.724
+    },
+    {
+     "w": "ganzes",
+     "s": 19.724,
+     "e": 19.992
+    },
+    {
+     "w": "Erspartes",
+     "s": 19.992,
+     "e": 20.42
+    },
+    {
+     "w": "ist",
+     "s": 20.42,
+     "e": 20.527
+    },
+    {
+     "w": "weg,",
+     "s": 20.527,
+     "e": 20.706
+    },
+    {
+     "w": "bevor",
+     "s": 20.902,
+     "e": 21.099
+    },
+    {
+     "w": "du",
+     "s": 21.099,
+     "e": 21.206
+    },
+    {
+     "w": "einen",
+     "s": 21.206,
+     "e": 21.349
+    },
+    {
+     "w": "*Stein*",
+     "s": 21.349,
+     "e": 21.527
+    },
+    {
+     "w": "besitzt.",
+     "s": 21.527,
+     "e": 21.938
+    }
+   ]
+  },
+  {
+   "text": "immoevaluator rechnet dir das vorher aus.",
+   "words": [
+    {
+     "w": "immoevaluator",
+     "s": 22.255,
+     "e": 22.922
+    },
+    {
+     "w": "rechnet",
+     "s": 22.922,
+     "e": 23.305
+    },
+    {
+     "w": "dir",
+     "s": 23.305,
+     "e": 23.422
+    },
+    {
+     "w": "das",
+     "s": 23.422,
+     "e": 23.555
+    },
+    {
+     "w": "vorher",
+     "s": 23.555,
+     "e": 23.755
+    },
+    {
+     "w": "aus.",
+     "s": 23.755,
+     "e": 24.022
+    }
+   ]
+  },
+  {
+   "text": "Denn *250.000 €* sind nie der ganze Preis.",
+   "words": [
+    {
+     "w": "Denn",
+     "s": 24.381,
+     "e": 24.454
+    },
+    {
+     "w": "*250.000 €*",
+     "s": 24.454,
+     "e": 25.454
+    },
+    {
+     "w": "sind",
+     "s": 25.763,
+     "e": 25.927
+    },
+    {
+     "w": "nie",
+     "s": 25.927,
+     "e": 26.109
+    },
+    {
+     "w": "der",
+     "s": 26.109,
+     "e": 26.236
+    },
+    {
+     "w": "ganze",
+     "s": 26.236,
+     "e": 26.418
+    },
+    {
+     "w": "Preis.",
+     "s": 26.418,
+     "e": 26.672
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "from": 0,
+   "to": 0,
+   "type": "listing",
+   "data": {
+    "kind": "EIGENTUMSWOHNUNG",
+    "title": "3 Zimmer · 72 m²",
+    "price": "250.000 €",
+    "unit": "Kaufpreis",
+    "cta": "Kaufen",
+    "emoji": "🏡"
+   }
+  },
+  {
+   "from": 1,
+   "to": 2,
+   "type": "chat",
+   "data": {
+    "label": "DU",
+    "msg": "30.000 € gespart 💪",
+    "msg2": "Passt doch. 😎",
+    "msg2At": 1,
+    "reply": "Grunderwerbsteuer?",
+    "replyAt": 2
+   }
+  },
+  {
+   "from": 3,
+   "to": 3,
+   "type": "calc",
+   "data": {
+    "chips": [
+     "Kaufpreis 250.000 €",
+     "NRW"
+    ],
+    "rows": [
+     {
+      "label": "Grunderwerbsteuer (6,5 %)",
+      "value": "−16.250 €",
+      "color": "#d93636",
+      "at": 3
+     }
+    ]
+   }
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "type": "calc",
+   "data": {
+    "chips": [
+     "Kaufnebenkosten"
+    ],
+    "rows": [
+     {
+      "label": "Grunderwerbsteuer",
+      "value": "−16.250 €",
+      "color": "#d93636",
+      "at": 4
+     },
+     {
+      "label": "Notar & Grundbuch (≈ 2 %)",
+      "value": "−5.000 €",
+      "color": "#d93636",
+      "at": 4
+     },
+     {
+      "label": "Makler (3,57 %)",
+      "value": "−8.925 €",
+      "color": "#d93636",
+      "at": 5
+     }
+    ]
+   }
+  },
+  {
+   "from": 6,
+   "to": 7,
+   "type": "reveal",
+   "data": {
+    "old": "30.000 € gespart",
+    "value": "30.175 €",
+    "sub": "nur Nebenkosten",
+    "hitAt": 497,
+    "color": "#d93636"
+   }
+  },
+  {
+   "from": 8,
+   "to": 8,
+   "type": "app",
+   "data": {
+    "tiles": [
+     [
+      "Kaufpreis",
+      "250.000 €",
+      "#111827"
+     ],
+     [
+      "Grunderwerbsteuer",
+      "+16.250 €",
+      "#d93636"
+     ],
+     [
+      "Notar & Grundbuch",
+      "+5.000 €",
+      "#d93636"
+     ],
+     [
+      "Makler",
+      "+8.925 €",
+      "#d93636"
+     ]
+    ],
+    "bigLabel": "Was du wirklich zahlst",
+    "bigValue": "280.175 €",
+    "bigUnit": ""
+   }
+  },
+  {
+   "from": 9,
+   "to": 9,
+   "type": "end"
+  }
+ ],
+ "end": 27.872,
+ "footnote": "Beispielrechnung: Kaufpreis 250.000 € in NRW; Grunderwerbsteuer 6,5 %, Notar & Grundbuch ca. 2 % (gerundet 5.000 €), Maklerprovision Käuferanteil 3,57 % inkl. MwSt. Sätze je Bundesland und Fall verschieden. Keine Finanz- oder Steuerberatung.",
+ "musicDelay": -31.433,
+ "sfx": [
+  {
+   "at": 497,
+   "src": "sfx/hit.mp3",
+   "volume": 0.7
+  },
+  {
+   "at": 0,
+   "src": "sfx/intro_boom.mp3",
+   "volume": 0.35
+  }
+ ]
+}

@@ -57,13 +57,13 @@ const SceneView: React.FC<{sc: Scene; t: (i: number) => number; f: number}> = ({
     case 'listing':
       return (
         <Card at={t(sc.from)} style={{width: 860, padding: 0, overflow: 'hidden'}}>
-          <div style={{height: 380, background: 'linear-gradient(135deg,#dfe7f7,#f3f6fc)', display: 'flex', alignItems: 'center', justifyContent: 'center'}}><Emoji e="🏢" size={230} at={t(sc.from) + 6} /></div>
+          <div style={{height: 380, background: 'linear-gradient(135deg,#dfe7f7,#f3f6fc)', display: 'flex', alignItems: 'center', justifyContent: 'center'}}><Emoji e={d.emoji ?? "🏢"} size={230} at={t(sc.from) + 6} /></div>
           <div style={{padding: 40}}>
-            <div style={{fontSize: 30, color: MUTED, fontWeight: 600, letterSpacing: 2}}>MIETWOHNUNG</div>
-            <div style={{fontSize: 52, fontWeight: 800, color: INK, marginTop: 8}}>2 Zimmer · 58 m²</div>
+            <div style={{fontSize: 30, color: MUTED, fontWeight: 600, letterSpacing: 2}}>{d.kind ?? 'MIETWOHNUNG'}</div>
+            <div style={{fontSize: 52, fontWeight: 800, color: INK, marginTop: 8}}>{d.title ?? '2 Zimmer · 58 m²'}</div>
             <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginTop: 24}}>
-              <div style={{fontSize: 60, fontWeight: 900, color: INK}}>890 € <span style={{fontSize: 34, color: MUTED, fontWeight: 600}}>kalt</span></div>
-              <div style={{background: BLUE, color: '#fff', fontSize: 30, fontWeight: 700, padding: '18px 30px', borderRadius: 999}}>Anfragen</div>
+              <div style={{fontSize: 60, fontWeight: 900, color: INK}}>{d.price ?? '890 €'} <span style={{fontSize: 34, color: MUTED, fontWeight: 600}}>{d.unit ?? 'kalt'}</span></div>
+              <div style={{background: BLUE, color: '#fff', fontSize: 30, fontWeight: 700, padding: '18px 30px', borderRadius: 999}}>{d.cta ?? 'Anfragen'}</div>
             </div>
           </div>
         </Card>
