@@ -1,0 +1,452 @@
+{
+ "audio": "vo/story/st004.mp3",
+ "musicSrc": "music_story_tension.mp3",
+ "music": 0.2,
+ "sentences": [
+  {
+   "text": "Ein Satz deines Malers kostet dich *300 €.*",
+   "words": [
+    {
+     "w": "Ein",
+     "s": 0.0,
+     "e": 0.396
+    },
+    {
+     "w": "Satz",
+     "s": 0.396,
+     "e": 0.65
+    },
+    {
+     "w": "deines",
+     "s": 0.65,
+     "e": 1.007
+    },
+    {
+     "w": "Malers",
+     "s": 1.007,
+     "e": 1.364
+    },
+    {
+     "w": "kostet",
+     "s": 1.364,
+     "e": 1.721
+    },
+    {
+     "w": "dich",
+     "s": 1.721,
+     "e": 1.976
+    },
+    {
+     "w": "*300 €.*",
+     "s": 1.976,
+     "e": 2.435
+    }
+   ]
+  },
+  {
+   "text": "Du ziehst um, er streicht die ganze *Wohnung.*",
+   "words": [
+    {
+     "w": "Du",
+     "s": 3.269,
+     "e": 3.37
+    },
+    {
+     "w": "ziehst",
+     "s": 3.37,
+     "e": 3.606
+    },
+    {
+     "w": "um,",
+     "s": 3.606,
+     "e": 3.741
+    },
+    {
+     "w": "er",
+     "s": 3.741,
+     "e": 3.842
+    },
+    {
+     "w": "streicht",
+     "s": 3.842,
+     "e": 4.145
+    },
+    {
+     "w": "die",
+     "s": 4.145,
+     "e": 4.28
+    },
+    {
+     "w": "ganze",
+     "s": 4.28,
+     "e": 4.482
+    },
+    {
+     "w": "*Wohnung.*",
+     "s": 4.482,
+     "e": 4.853
+    }
+   ]
+  },
+  {
+   "text": "Arbeitslohn: *1.500 €.*",
+   "words": [
+    {
+     "w": "Arbeitslohn:",
+     "s": 5.775,
+     "e": 6.534
+    },
+    {
+     "w": "*1.500 €.*",
+     "s": 6.534,
+     "e": 7.175
+    }
+   ]
+  },
+  {
+   "text": "Dann sagt er: *Bar* wär einfacher.",
+   "words": [
+    {
+     "w": "Dann",
+     "s": 7.942,
+     "e": 8.142
+    },
+    {
+     "w": "sagt",
+     "s": 8.142,
+     "e": 8.342
+    },
+    {
+     "w": "er:",
+     "s": 8.342,
+     "e": 8.502
+    },
+    {
+     "w": "*Bar*",
+     "s": 8.502,
+     "e": 8.742
+    },
+    {
+     "w": "wär",
+     "s": 8.742,
+     "e": 8.902
+    },
+    {
+     "w": "einfacher.",
+     "s": 8.902,
+     "e": 9.342
+    }
+   ]
+  },
+  {
+   "text": "Aber das Finanzamt zählt nur *Überweisungen.*",
+   "words": [
+    {
+     "w": "Aber",
+     "s": 9.789,
+     "e": 9.965
+    },
+    {
+     "w": "das",
+     "s": 9.965,
+     "e": 10.106
+    },
+    {
+     "w": "Finanzamt",
+     "s": 10.106,
+     "e": 10.457
+    },
+    {
+     "w": "zählt",
+     "s": 10.457,
+     "e": 10.668
+    },
+    {
+     "w": "nur",
+     "s": 10.668,
+     "e": 10.809
+    },
+    {
+     "w": "*Überweisungen.*",
+     "s": 10.809,
+     "e": 11.406
+    }
+   ]
+  },
+  {
+   "text": "Denn vom Handwerkerlohn gibt's *20 %* zurück, bei dir *300 €.*",
+   "words": [
+    {
+     "w": "Denn",
+     "s": 12.323,
+     "e": 12.553
+    },
+    {
+     "w": "vom",
+     "s": 12.553,
+     "e": 12.737
+    },
+    {
+     "w": "Handwerkerlohn",
+     "s": 12.737,
+     "e": 13.428
+    },
+    {
+     "w": "gibt's",
+     "s": 13.428,
+     "e": 13.749
+    },
+    {
+     "w": "*20 %*",
+     "s": 13.749,
+     "e": 14.072
+    },
+    {
+     "w": "zurück,",
+     "s": 14.072,
+     "e": 14.44
+    },
+    {
+     "w": "bei",
+     "s": 14.44,
+     "e": 14.624
+    },
+    {
+     "w": "dir",
+     "s": 14.624,
+     "e": 14.809
+    },
+    {
+     "w": "*300 €.*",
+     "s": 14.809,
+     "e": 15.223
+    }
+   ]
+  },
+  {
+   "text": "Bar bezahlt: *0 €.*",
+   "words": [
+    {
+     "w": "Bar",
+     "s": 16.357,
+     "e": 16.673
+    },
+    {
+     "w": "bezahlt:",
+     "s": 16.673,
+     "e": 17.384
+    },
+    {
+     "w": "*0 €.*",
+     "s": 17.384,
+     "e": 17.938
+    }
+   ]
+  },
+  {
+   "text": "immoevaluator rechnet dir solche Posten vorher aus.",
+   "words": [
+    {
+     "w": "immoevaluator",
+     "s": 18.892,
+     "e": 19.477
+    },
+    {
+     "w": "rechnet",
+     "s": 19.477,
+     "e": 19.813
+    },
+    {
+     "w": "dir",
+     "s": 19.813,
+     "e": 19.98
+    },
+    {
+     "w": "solche",
+     "s": 19.98,
+     "e": 20.273
+    },
+    {
+     "w": "Posten",
+     "s": 20.273,
+     "e": 20.565
+    },
+    {
+     "w": "vorher",
+     "s": 20.565,
+     "e": 20.858
+    },
+    {
+     "w": "aus.",
+     "s": 20.858,
+     "e": 21.068
+    }
+   ]
+  },
+  {
+   "text": "Also: Sagt dein Maler *bar,* sag du *Überweisung.*",
+   "words": [
+    {
+     "w": "Also:",
+     "s": 21.82,
+     "e": 22.1
+    },
+    {
+     "w": "Sagt",
+     "s": 22.1,
+     "e": 22.334
+    },
+    {
+     "w": "dein",
+     "s": 22.334,
+     "e": 22.568
+    },
+    {
+     "w": "Maler",
+     "s": 22.568,
+     "e": 22.848
+    },
+    {
+     "w": "*bar,*",
+     "s": 22.848,
+     "e": 23.175
+    },
+    {
+     "w": "sag",
+     "s": 23.175,
+     "e": 23.362
+    },
+    {
+     "w": "du",
+     "s": 23.362,
+     "e": 23.502
+    },
+    {
+     "w": "*Überweisung.*",
+     "s": 23.502,
+     "e": 24.203
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "from": 0,
+   "to": 1,
+   "type": "grid",
+   "data": {
+    "emojis": [
+     "🎨",
+     "🖌️",
+     "🪜",
+     "📦",
+     "🏠",
+     "🧾"
+    ],
+    "second": 1
+   }
+  },
+  {
+   "from": 2,
+   "to": 4,
+   "type": "chat",
+   "data": {
+    "label": "DEIN MALER",
+    "msg": "Arbeitslohn: 1.500 € 🧾",
+    "msg2": "Bar wär einfacher. 😉",
+    "msg2At": 3,
+    "reply": "Finanzamt? 🤔",
+    "replyAt": 4
+   }
+  },
+  {
+   "from": 5,
+   "to": 5,
+   "type": "calc",
+   "data": {
+    "chips": [
+     "Handwerkerbonus",
+     "§ 35a EStG"
+    ],
+    "rows": [
+     {
+      "label": "Arbeitslohn Maler",
+      "value": "1.500 €",
+      "at": 5
+     },
+     {
+      "label": "Davon 20 % zurück",
+      "value": "+300 €",
+      "color": "#139a5b",
+      "at": 5,
+      "big": true
+     }
+    ]
+   }
+  },
+  {
+   "from": 6,
+   "to": 6,
+   "type": "reveal",
+   "data": {
+    "old": "+300 €",
+    "value": "0 €",
+    "sub": "bar bezahlt",
+    "hitAt": 522,
+    "color": "#d93636"
+   }
+  },
+  {
+   "from": 7,
+   "to": 7,
+   "type": "app",
+   "data": {
+    "tiles": [
+     [
+      "Arbeitslohn",
+      "1.500 €",
+      "#111827"
+     ],
+     [
+      "Per Überweisung",
+      "+300 €",
+      "#139a5b"
+     ],
+     [
+      "Bar bezahlt",
+      "0 €",
+      "#d93636"
+     ],
+     [
+      "Max. pro Jahr",
+      "1.200 €",
+      "#111827"
+     ]
+    ],
+    "bigLabel": "Dein Steuerbonus",
+    "bigValue": "300 €",
+    "bigUnit": ""
+   }
+  },
+  {
+   "from": 8,
+   "to": 8,
+   "type": "end"
+  }
+ ],
+ "end": 25.403,
+ "footnote": "Beispielrechnung: Steuerermäßigung für Handwerkerleistungen (§ 35a EStG) = 20 % der Arbeitskosten, max. 1.200 € pro Jahr; gilt auch für Mieter (z. B. Schönheitsreparaturen). Voraussetzung: Rechnung und unbare Zahlung (Überweisung). Wirkt nur, soweit Einkommensteuer anfällt. Keine Finanz- oder Steuerberatung.",
+ "musicDelay": -30.6,
+ "sfx": [
+  {
+   "at": 522,
+   "src": "sfx/hit.mp3",
+   "volume": 0.7
+  },
+  {
+   "at": 0,
+   "src": "sfx/intro_boom.mp3",
+   "volume": 0.35
+  }
+ ]
+}
