@@ -1,0 +1,550 @@
+{
+ "audio": "vo/story/st005.mp3",
+ "musicSrc": "music_story_tension.mp3",
+ "music": 0.2,
+ "sentences": [
+  {
+   "text": "Noch *16 Tage,* dann behält das Finanzamt vielleicht *dein Geld.*",
+   "words": [
+    {
+     "w": "Noch",
+     "s": 0.052,
+     "e": 0.331
+    },
+    {
+     "w": "*16",
+     "s": 0.331,
+     "e": 0.555
+    },
+    {
+     "w": "Tage,*",
+     "s": 0.555,
+     "e": 0.945
+    },
+    {
+     "w": "dann",
+     "s": 1.114,
+     "e": 1.268
+    },
+    {
+     "w": "behält",
+     "s": 1.268,
+     "e": 1.483
+    },
+    {
+     "w": "das",
+     "s": 1.483,
+     "e": 1.607
+    },
+    {
+     "w": "Finanzamt",
+     "s": 1.607,
+     "e": 1.915
+    },
+    {
+     "w": "vielleicht",
+     "s": 1.915,
+     "e": 2.254
+    },
+    {
+     "w": "*dein",
+     "s": 2.254,
+     "e": 2.439
+    },
+    {
+     "w": "Geld.*",
+     "s": 2.439,
+     "e": 2.655
+    }
+   ]
+  },
+  {
+   "text": "2022: Nebenjob, Ausbildung oder dein erster richtiger *Job.*",
+   "words": [
+    {
+     "w": "2022:",
+     "s": 3.12,
+     "e": 4.048
+    },
+    {
+     "w": "Nebenjob,",
+     "s": 4.214,
+     "e": 4.565
+    },
+    {
+     "w": "Ausbildung",
+     "s": 4.782,
+     "e": 5.147
+    },
+    {
+     "w": "oder",
+     "s": 5.147,
+     "e": 5.313
+    },
+    {
+     "w": "dein",
+     "s": 5.313,
+     "e": 5.479
+    },
+    {
+     "w": "erster",
+     "s": 5.479,
+     "e": 5.711
+    },
+    {
+     "w": "richtiger",
+     "s": 5.711,
+     "e": 6.043
+    },
+    {
+     "w": "*Job.*",
+     "s": 6.043,
+     "e": 6.275
+    }
+   ]
+  },
+  {
+   "text": "Eine Steuererklärung hast du *nie* gemacht.",
+   "words": [
+    {
+     "w": "Eine",
+     "s": 6.636,
+     "e": 6.793
+    },
+    {
+     "w": "Steuererklärung",
+     "s": 6.793,
+     "e": 7.297
+    },
+    {
+     "w": "hast",
+     "s": 7.297,
+     "e": 7.455
+    },
+    {
+     "w": "du",
+     "s": 7.455,
+     "e": 7.55
+    },
+    {
+     "w": "*nie*",
+     "s": 7.55,
+     "e": 7.739
+    },
+    {
+     "w": "gemacht.",
+     "s": 7.739,
+     "e": 8.022
+    }
+   ]
+  },
+  {
+   "text": "Und heute denkst du: *zu spät.*",
+   "words": [
+    {
+     "w": "Und",
+     "s": 8.397,
+     "e": 8.532
+    },
+    {
+     "w": "heute",
+     "s": 8.532,
+     "e": 8.733
+    },
+    {
+     "w": "denkst",
+     "s": 8.733,
+     "e": 8.968
+    },
+    {
+     "w": "du:",
+     "s": 8.968,
+     "e": 9.103
+    },
+    {
+     "w": "*zu",
+     "s": 9.382,
+     "e": 9.539
+    },
+    {
+     "w": "spät.*",
+     "s": 9.539,
+     "e": 9.813
+    }
+   ]
+  },
+  {
+   "text": "Stimmt nicht, denn freiwillig geht das *4 Jahre* rückwirkend.",
+   "words": [
+    {
+     "w": "Stimmt",
+     "s": 10.333,
+     "e": 10.541
+    },
+    {
+     "w": "nicht,",
+     "s": 10.541,
+     "e": 10.748
+    },
+    {
+     "w": "denn",
+     "s": 10.891,
+     "e": 11.058
+    },
+    {
+     "w": "freiwillig",
+     "s": 11.058,
+     "e": 11.423
+    },
+    {
+     "w": "geht",
+     "s": 11.423,
+     "e": 11.589
+    },
+    {
+     "w": "das",
+     "s": 11.589,
+     "e": 11.723
+    },
+    {
+     "w": "*4",
+     "s": 11.723,
+     "e": 11.822
+    },
+    {
+     "w": "Jahre*",
+     "s": 11.822,
+     "e": 12.055
+    },
+    {
+     "w": "rückwirkend.",
+     "s": 12.055,
+     "e": 12.487
+    }
+   ]
+  },
+  {
+   "text": "Für 2022 ist also an *Silvester* Schluss.",
+   "words": [
+    {
+     "w": "Für",
+     "s": 12.85,
+     "e": 13.036
+    },
+    {
+     "w": "2022",
+     "s": 13.036,
+     "e": 13.269
+    },
+    {
+     "w": "ist",
+     "s": 13.269,
+     "e": 13.456
+    },
+    {
+     "w": "also",
+     "s": 13.456,
+     "e": 13.688
+    },
+    {
+     "w": "an",
+     "s": 13.688,
+     "e": 13.829
+    },
+    {
+     "w": "*Silvester*",
+     "s": 13.829,
+     "e": 14.388
+    },
+    {
+     "w": "Schluss.",
+     "s": 14.388,
+     "e": 14.806
+    }
+   ]
+  },
+  {
+   "text": "Und im Schnitt gab es zurück: *1.240 €.*",
+   "words": [
+    {
+     "w": "Und",
+     "s": 15.493,
+     "e": 15.658
+    },
+    {
+     "w": "im",
+     "s": 15.658,
+     "e": 15.782
+    },
+    {
+     "w": "Schnitt",
+     "s": 15.782,
+     "e": 16.112
+    },
+    {
+     "w": "gab",
+     "s": 16.112,
+     "e": 16.276
+    },
+    {
+     "w": "es",
+     "s": 16.276,
+     "e": 16.399
+    },
+    {
+     "w": "zurück:",
+     "s": 16.399,
+     "e": 16.729
+    },
+    {
+     "w": "*1.240 €.*",
+     "s": 17.109,
+     "e": 18.572
+    }
+   ]
+  },
+  {
+   "text": "Das ist ein Anfang für deine *erste Wohnung.*",
+   "words": [
+    {
+     "w": "Das",
+     "s": 19.416,
+     "e": 19.551
+    },
+    {
+     "w": "ist",
+     "s": 19.551,
+     "e": 19.688
+    },
+    {
+     "w": "ein",
+     "s": 19.688,
+     "e": 19.823
+    },
+    {
+     "w": "Anfang",
+     "s": 19.823,
+     "e": 20.062
+    },
+    {
+     "w": "für",
+     "s": 20.062,
+     "e": 20.197
+    },
+    {
+     "w": "deine",
+     "s": 20.197,
+     "e": 20.402
+    },
+    {
+     "w": "*erste",
+     "s": 20.402,
+     "e": 20.639
+    },
+    {
+     "w": "Wohnung.*",
+     "s": 20.639,
+     "e": 20.979
+    }
+   ]
+  },
+  {
+   "text": "immoevaluator rechnet dir aus, was dein *Eigenkapital* bringt.",
+   "words": [
+    {
+     "w": "immoevaluator",
+     "s": 21.35,
+     "e": 21.874
+    },
+    {
+     "w": "rechnet",
+     "s": 21.874,
+     "e": 22.174
+    },
+    {
+     "w": "dir",
+     "s": 22.174,
+     "e": 22.323
+    },
+    {
+     "w": "aus,",
+     "s": 22.323,
+     "e": 22.511
+    },
+    {
+     "w": "was",
+     "s": 22.511,
+     "e": 22.661
+    },
+    {
+     "w": "dein",
+     "s": 22.661,
+     "e": 22.848
+    },
+    {
+     "w": "*Eigenkapital*",
+     "s": 22.848,
+     "e": 23.41
+    },
+    {
+     "w": "bringt.",
+     "s": 23.41,
+     "e": 23.71
+    }
+   ]
+  },
+  {
+   "text": "Aber nur noch *16 Tage.*",
+   "words": [
+    {
+     "w": "Aber",
+     "s": 24.103,
+     "e": 24.323
+    },
+    {
+     "w": "nur",
+     "s": 24.323,
+     "e": 24.499
+    },
+    {
+     "w": "noch",
+     "s": 24.499,
+     "e": 24.719
+    },
+    {
+     "w": "*16",
+     "s": 24.719,
+     "e": 24.895
+    },
+    {
+     "w": "Tage.*",
+     "s": 24.895,
+     "e": 25.204
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "from": 0,
+   "to": 1,
+   "type": "grid",
+   "data": {
+    "emojis": [
+     "⏳",
+     "🏛️",
+     "💸",
+     "🎓",
+     "🍕",
+     "💼"
+    ],
+    "second": 1
+   }
+  },
+  {
+   "from": 2,
+   "to": 3,
+   "type": "chat",
+   "data": {
+    "label": "DEIN KUMPEL",
+    "msg": "Steuererklärung 2022? 🧾",
+    "reply": "Zu spät, oder? 😬",
+    "replyAt": 3
+   }
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "type": "calc",
+   "data": {
+    "chips": [
+     "Freiwillige Abgabe",
+     "4 Jahre Zeit"
+    ],
+    "rows": [
+     {
+      "label": "Steuerjahr",
+      "value": "2022",
+      "at": 4
+     },
+     {
+      "label": "Muss beim Finanzamt sein",
+      "value": "31.12.2026",
+      "at": 5
+     },
+     {
+      "label": "Dir bleiben",
+      "value": "16 Tage",
+      "color": "#d93636",
+      "at": 5,
+      "big": true
+     }
+    ]
+   }
+  },
+  {
+   "from": 6,
+   "to": 6,
+   "type": "reveal",
+   "data": {
+    "old": "0 €",
+    "value": "1.240 €",
+    "sub": "Erstattung im Schnitt für 2022",
+    "hitAt": 513,
+    "color": "#22c55e"
+   }
+  },
+  {
+   "from": 7,
+   "to": 8,
+   "type": "app",
+   "data": {
+    "tiles": [
+     [
+      "Kaufpreis",
+      "180.000 €",
+      "#111827"
+     ],
+     [
+      "Erspartes",
+      "20.000 €",
+      "#111827"
+     ],
+     [
+      "Steuererstattung",
+      "+1.240 €",
+      "#139a5b"
+     ],
+     [
+      "Kredit (o. Nebenk.)",
+      "158.760 €",
+      "#111827"
+     ]
+    ],
+    "bigLabel": "Dein Eigenkapital",
+    "bigValue": "21.240 €",
+    "bigUnit": ""
+   }
+  },
+  {
+   "from": 9,
+   "to": 9,
+   "type": "end"
+  }
+ ],
+ "end": 26.404,
+ "footnote": "Stand 15.12.2026. Gilt, wenn du nicht zur Abgabe verpflichtet bist (Antragsveranlagung). Ø-Erstattung 2022 laut Destatis: 1.240 € bei 13,2 Mio. Erstattungen; nicht jeder bekommt Geld zurück, Nachzahlungen sind möglich. Wohnungskauf: Beispielrechnung. Keine Finanz- oder Steuerberatung.",
+ "musicDelay": -30.9,
+ "sfx": [
+  {
+   "at": 513,
+   "src": "sfx/hit.mp3",
+   "volume": 0.7
+  },
+  {
+   "at": 0,
+   "src": "sfx/intro_boom.mp3",
+   "volume": 0.35
+  }
+ ]
+}
