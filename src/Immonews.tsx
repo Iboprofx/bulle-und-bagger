@@ -52,8 +52,8 @@ const BgPattern: React.FC<{icon?: string; seed: number}> = ({icon, seed}) => {
   return <AbsoluteFill>{items}</AbsoluteFill>;
 };
 
-const IconBlock: React.FC<{icon: string; label?: string}> = ({icon, label}) => {
-  const f = useCurrentFrame();
+const IconBlock: React.FC<{icon: string; label?: string; instant?: boolean}> = ({icon, label, instant}) => {
+  const f = useCurrentFrame() + (instant ? 30 : 0);
   const {fps} = useVideoConfig();
   const p = spring({frame: f, fps, config: {damping: 9, stiffness: 180}});
   const lp = spring({frame: f - 4, fps, config: {damping: 12, stiffness: 160}});
@@ -70,8 +70,8 @@ const IconBlock: React.FC<{icon: string; label?: string}> = ({icon, label}) => {
   );
 };
 
-const BigCard: React.FC<{b: Big}> = ({b}) => {
-  const f = useCurrentFrame();
+const BigCard: React.FC<{b: Big; instant?: boolean}> = ({b, instant}) => {
+  const f = useCurrentFrame() + (instant ? 30 : 0);
   const {fps} = useVideoConfig();
   const p = spring({frame: f, fps, config: {damping: 10, stiffness: 170}});
   const col = COLORS[b.color ?? 'red'] ?? b.color ?? C.red;
@@ -136,7 +136,7 @@ export const Immonews: React.FC<ImmonewsProps> = (p) => {
         const to = i < p.beats.length - 1 ? toF(p.beats[i + 1].t) : total;
         return (
           <Sequence key={i} from={from} durationInFrames={Math.max(1, to - from)}>
-            {b.big ? <BigCard b={b.big} /> : b.icon ? <IconBlock icon={b.icon} label={b.label} /> : null}
+            {b.big ? <BigCard b={b.big} instant={from === 0} /> : b.icon ? <IconBlock icon={b.icon} label={b.label} instant={from === 0} /> : null}
             {b.big && <Audio src={staticFile('sfx/hit.mp3')} volume={0.35} />}
           </Sequence>
         );
