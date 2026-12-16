@@ -1,0 +1,553 @@
+{
+ "audio": "vo/story/st006.mp3",
+ "musicSrc": "music_story_tension.mp3",
+ "music": 0.2,
+ "sentences": [
+  {
+   "text": "Dein alter Vermieter wartet gerade auf *Silvester.*",
+   "words": [
+    {
+     "w": "Dein",
+     "s": 0.056,
+     "e": 0.278
+    },
+    {
+     "w": "alter",
+     "s": 0.278,
+     "e": 0.5
+    },
+    {
+     "w": "Vermieter",
+     "s": 0.5,
+     "e": 0.87
+    },
+    {
+     "w": "wartet",
+     "s": 0.87,
+     "e": 1.167
+    },
+    {
+     "w": "gerade",
+     "s": 1.167,
+     "e": 1.463
+    },
+    {
+     "w": "auf",
+     "s": 1.463,
+     "e": 1.648
+    },
+    {
+     "w": "*Silvester.*",
+     "s": 1.648,
+     "e": 2.056
+    }
+   ]
+  },
+  {
+   "text": "Anfang 2023 bist du *ausgezogen.*",
+   "words": [
+    {
+     "w": "Anfang",
+     "s": 2.83,
+     "e": 3.113
+    },
+    {
+     "w": "2023",
+     "s": 3.113,
+     "e": 3.913
+    },
+    {
+     "w": "bist",
+     "s": 3.913,
+     "e": 4.197
+    },
+    {
+     "w": "du",
+     "s": 4.197,
+     "e": 4.313
+    },
+    {
+     "w": "*ausgezogen.*",
+     "s": 4.313,
+     "e": 4.797
+    }
+   ]
+  },
+  {
+   "text": "Deine Kaution: 3 Kaltmieten, *1.500 €.*",
+   "words": [
+    {
+     "w": "Deine",
+     "s": 5.87,
+     "e": 6.087
+    },
+    {
+     "w": "Kaution:",
+     "s": 6.087,
+     "e": 6.583
+    },
+    {
+     "w": "3",
+     "s": 6.896,
+     "e": 7.078
+    },
+    {
+     "w": "Kaltmieten,",
+     "s": 7.078,
+     "e": 7.548
+    },
+    {
+     "w": "*1.500 €.*",
+     "s": 7.635,
+     "e": 8.652
+    }
+   ]
+  },
+  {
+   "text": "Du hast geschrieben, er antwortet *nie.*",
+   "words": [
+    {
+     "w": "Du",
+     "s": 9.002,
+     "e": 9.118
+    },
+    {
+     "w": "hast",
+     "s": 9.118,
+     "e": 9.252
+    },
+    {
+     "w": "geschrieben,",
+     "s": 9.252,
+     "e": 9.618
+    },
+    {
+     "w": "er",
+     "s": 9.702,
+     "e": 9.835
+    },
+    {
+     "w": "antwortet",
+     "s": 9.835,
+     "e": 10.135
+    },
+    {
+     "w": "*nie.*",
+     "s": 10.135,
+     "e": 10.335
+    }
+   ]
+  },
+  {
+   "text": "Und nach *3 Jahren* darf er einfach *Nein* sagen.",
+   "words": [
+    {
+     "w": "Und",
+     "s": 11.14,
+     "e": 11.248
+    },
+    {
+     "w": "nach",
+     "s": 11.248,
+     "e": 11.39
+    },
+    {
+     "w": "*3",
+     "s": 11.39,
+     "e": 11.587
+    },
+    {
+     "w": "Jahren*",
+     "s": 11.587,
+     "e": 11.837
+    },
+    {
+     "w": "darf",
+     "s": 11.837,
+     "e": 12.015
+    },
+    {
+     "w": "er",
+     "s": 12.015,
+     "e": 12.087
+    },
+    {
+     "w": "einfach",
+     "s": 12.087,
+     "e": 12.355
+    },
+    {
+     "w": "*Nein*",
+     "s": 12.355,
+     "e": 12.533
+    },
+    {
+     "w": "sagen.",
+     "s": 12.533,
+     "e": 12.819
+    }
+   ]
+  },
+  {
+   "text": "Noch *15 Tage,* dann sind sie verjährt:",
+   "words": [
+    {
+     "w": "Noch",
+     "s": 13.403,
+     "e": 13.573
+    },
+    {
+     "w": "*15",
+     "s": 13.573,
+     "e": 13.93
+    },
+    {
+     "w": "Tage,*",
+     "s": 13.93,
+     "e": 14.162
+    },
+    {
+     "w": "dann",
+     "s": 14.251,
+     "e": 14.323
+    },
+    {
+     "w": "sind",
+     "s": 14.323,
+     "e": 14.465
+    },
+    {
+     "w": "sie",
+     "s": 14.465,
+     "e": 14.572
+    },
+    {
+     "w": "verjährt:",
+     "s": 14.572,
+     "e": 15.037
+    }
+   ]
+  },
+  {
+   "text": "deine *1.500 €.*",
+   "words": [
+    {
+     "w": "deine",
+     "s": 15.768,
+     "e": 15.987
+    },
+    {
+     "w": "*1.500 €.*",
+     "s": 15.987,
+     "e": 17.197
+    }
+   ]
+  },
+  {
+   "text": "Eine Mail stoppt die Frist *nicht,*",
+   "words": [
+    {
+     "w": "Eine",
+     "s": 18.405,
+     "e": 18.563
+    },
+    {
+     "w": "Mail",
+     "s": 18.563,
+     "e": 18.788
+    },
+    {
+     "w": "stoppt",
+     "s": 18.788,
+     "e": 19.022
+    },
+    {
+     "w": "die",
+     "s": 19.022,
+     "e": 19.138
+    },
+    {
+     "w": "Frist",
+     "s": 19.138,
+     "e": 19.322
+    },
+    {
+     "w": "*nicht,*",
+     "s": 19.322,
+     "e": 19.522
+    }
+   ]
+  },
+  {
+   "text": "ein *Mahnbescheid* vom Gericht schon.",
+   "words": [
+    {
+     "w": "ein",
+     "s": 19.616,
+     "e": 19.755
+    },
+    {
+     "w": "*Mahnbescheid*",
+     "s": 19.755,
+     "e": 20.12
+    },
+    {
+     "w": "vom",
+     "s": 20.12,
+     "e": 20.242
+    },
+    {
+     "w": "Gericht",
+     "s": 20.242,
+     "e": 20.485
+    },
+    {
+     "w": "schon.",
+     "s": 20.485,
+     "e": 20.711
+    }
+   ]
+  },
+  {
+   "text": "immoevaluator rechnet dir aus, was das Geld als *Eigenkapital* bringt.",
+   "words": [
+    {
+     "w": "immoevaluator",
+     "s": 21.272,
+     "e": 21.952
+    },
+    {
+     "w": "rechnet",
+     "s": 21.952,
+     "e": 22.207
+    },
+    {
+     "w": "dir",
+     "s": 22.207,
+     "e": 22.346
+    },
+    {
+     "w": "aus,",
+     "s": 22.346,
+     "e": 22.526
+    },
+    {
+     "w": "was",
+     "s": 22.625,
+     "e": 22.69
+    },
+    {
+     "w": "das",
+     "s": 22.69,
+     "e": 22.838
+    },
+    {
+     "w": "Geld",
+     "s": 22.838,
+     "e": 23.002
+    },
+    {
+     "w": "als",
+     "s": 23.002,
+     "e": 23.149
+    },
+    {
+     "w": "*Eigenkapital*",
+     "s": 23.149,
+     "e": 23.69
+    },
+    {
+     "w": "bringt.",
+     "s": 23.69,
+     "e": 23.944
+    }
+   ]
+  },
+  {
+   "text": "Sonst freut sich an *Silvester* nur einer: dein alter Vermieter.",
+   "words": [
+    {
+     "w": "Sonst",
+     "s": 24.41,
+     "e": 24.628
+    },
+    {
+     "w": "freut",
+     "s": 24.628,
+     "e": 24.81
+    },
+    {
+     "w": "sich",
+     "s": 24.81,
+     "e": 24.937
+    },
+    {
+     "w": "an",
+     "s": 24.937,
+     "e": 25.046
+    },
+    {
+     "w": "*Silvester*",
+     "s": 25.046,
+     "e": 25.419
+    },
+    {
+     "w": "nur",
+     "s": 25.419,
+     "e": 25.564
+    },
+    {
+     "w": "einer:",
+     "s": 25.564,
+     "e": 25.837
+    },
+    {
+     "w": "dein",
+     "s": 26.373,
+     "e": 26.537
+    },
+    {
+     "w": "alter",
+     "s": 26.537,
+     "e": 26.719
+    },
+    {
+     "w": "Vermieter.",
+     "s": 26.719,
+     "e": 27.119
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "from": 0,
+   "to": 1,
+   "type": "grid",
+   "data": {
+    "emojis": [
+     "🎆",
+     "🍾",
+     "😏",
+     "📦",
+     "🔑",
+     "📅"
+    ],
+    "second": 1
+   }
+  },
+  {
+   "from": 2,
+   "to": 2,
+   "type": "listing",
+   "data": {
+    "emoji": "🔑",
+    "kind": "DEINE ALTE WOHNUNG",
+    "title": "1 Zimmer · 500 € kalt",
+    "price": "1.500 €",
+    "unit": "Kaution",
+    "cta": "3 × 500 €"
+   }
+  },
+  {
+   "from": 3,
+   "to": 4,
+   "type": "chat",
+   "data": {
+    "label": "DU, SEIT 2023",
+    "msg": "Wo bleibt meine Kaution? 😕",
+    "reply": "Nein. Verjährt. 😎",
+    "replyAt": 4,
+    "chips": [
+     "Dein alter Vermieter"
+    ]
+   }
+  },
+  {
+   "from": 5,
+   "to": 6,
+   "type": "reveal",
+   "data": {
+    "old": "1.500 €",
+    "value": "0 €",
+    "sub": "ab dem 1. Januar",
+    "hitAt": 480
+   }
+  },
+  {
+   "from": 7,
+   "to": 8,
+   "type": "check",
+   "data": {
+    "title": "WAS DIE FRIST STOPPT",
+    "footnote": true,
+    "items": [
+     {
+      "label": "E-Mail, Mahnung",
+      "ok": false,
+      "at": 7
+     },
+     {
+      "label": "Mahnbescheid",
+      "ok": true,
+      "at": 8,
+      "sub": "Antrag bis 31.12. beim Mahngericht"
+     }
+    ]
+   }
+  },
+  {
+   "from": 9,
+   "to": 9,
+   "type": "app",
+   "data": {
+    "footnote": true,
+    "tiles": [
+     [
+      "Kaufpreis",
+      "150.000 €",
+      "#111827"
+     ],
+     [
+      "Erspartes",
+      "15.000 €",
+      "#111827"
+     ],
+     [
+      "Kaution zurück",
+      "+1.500 €",
+      "#139a5b"
+     ],
+     [
+      "Kredit (o. Nebenk.)",
+      "133.500 €",
+      "#111827"
+     ]
+    ],
+    "bigLabel": "Dein Eigenkapital",
+    "bigValue": "16.500 €",
+    "bigUnit": ""
+   }
+  },
+  {
+   "from": 10,
+   "to": 10,
+   "type": "end"
+  }
+ ],
+ "end": 28.319,
+ "footnote": "Stand 16.12.2026. Gilt für Kautionen, die 2023 zur Rückzahlung fällig wurden (§§ 195, 199, 204 BGB). Anerkenntnis oder Verhandlungen können die Frist verschieben. Beispielrechnung, keine Rechts- oder Finanzberatung.",
+ "musicDelay": -32.0,
+ "sfx": [
+  {
+   "at": 480,
+   "src": "sfx/hit.mp3",
+   "volume": 0.7
+  },
+  {
+   "at": 0,
+   "src": "sfx/intro_boom.mp3",
+   "volume": 0.35
+  }
+ ]
+}

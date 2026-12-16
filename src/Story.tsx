@@ -113,7 +113,7 @@ const SceneView: React.FC<{sc: Scene; t: (i: number) => number; f: number}> = ({
       const items: {label: string; ok: boolean; at: number; sub?: string}[] = d.items;
       return (
         <Card at={t(sc.from)} style={{width: 880}}>
-          <div style={{fontSize: 28, fontWeight: 700, color: MUTED, letterSpacing: 3, marginBottom: 20}}>WAS DU ABSETZEN KANNST</div>
+          <div style={{fontSize: 28, fontWeight: 700, color: MUTED, letterSpacing: 3, marginBottom: 20}}>{d.title ?? 'WAS DU ABSETZEN KANNST'}</div>
           {items.map((it, i) => {
             const p = sp(local(it.at), 30, 12, 180);
             if (f < t(it.at)) return null;
@@ -248,7 +248,7 @@ export const Story: React.FC<StoryProps> = (p) => {
       <div style={{position: 'absolute', top: 700, left: 0, right: 0, bottom: 260, display: 'flex', alignItems: 'center', justifyContent: 'center', transform: `translateY(${(1 - enter) * 120}px) scale(${(0.92 + 0.08 * enter) * drift})`, opacity: Math.min(1, enter * 1.3)}}>
         <SceneView sc={sc} t={t} f={f} />
       </div>
-      {sc.type === 'calc' && p.footnote && <div style={{position: 'absolute', bottom: 190, left: 80, right: 80, textAlign: 'center', fontFamily: FONT, fontSize: 24, color: MUTED, fontWeight: 600, lineHeight: 1.35}}>{p.footnote}</div>}
+      {(sc.type === 'calc' || (sc.data?.footnote && sc.type !== 'reveal')) && p.footnote && <div style={{position: 'absolute', bottom: 190, left: 80, right: 80, textAlign: 'center', fontFamily: FONT, fontSize: 24, color: MUTED, fontWeight: 600, lineHeight: 1.35}}>{p.footnote}</div>}
       <div style={{position: 'absolute', top: 120, right: 60, fontFamily: FONT, fontSize: 24, fontWeight: 700, color: MUTED, background: 'rgba(255,255,255,0.85)', padding: '6px 14px', borderRadius: 10}}>KI-Stimme</div>
       <Audio src={staticFile(p.audio)} />
       {p.musicSrc && (
