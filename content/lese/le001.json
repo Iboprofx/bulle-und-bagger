@@ -1,0 +1,99 @@
+{
+ "hook": [
+  "Ohne Eigenkapital kaufen?",
+  ""
+ ],
+ "hook2": "Das kostet dich 26.000 € mehr Zinsen",
+ "left": "Ohne Eigenkapital",
+ "right": "Mit 50.000 € EK",
+ "blocks": [
+  {
+   "rows": [
+    [
+     "Kaufpreis",
+     "250.000 €",
+     "250.000 €"
+    ],
+    [
+     "Nebenkosten",
+     "25.000 €",
+     "25.000 €"
+    ],
+    [
+     "Eigenkapital",
+     "0 €",
+     "50.000 €"
+    ],
+    [
+     "Kredit",
+     "275.000 €",
+     "225.000 €"
+    ],
+    [
+     "Zins",
+     "4,2 %",
+     "3,8 %"
+    ],
+    [
+     "Tilgung",
+     "2 %",
+     "2 %"
+    ],
+    [
+     "Rate",
+     "1.421 €",
+     "1.088 €"
+    ]
+   ]
+  },
+  {
+   "rows": [
+    [
+     "Kaltmiete",
+     "900 €",
+     "900 €"
+    ],
+    [
+     "Nicht umlagef.",
+     "100 €",
+     "100 €"
+    ],
+    [
+     "Cashflow n. St.",
+     "−402 €",
+     "−173 €"
+    ]
+   ]
+  },
+  {
+   "title": "Nach 10 Jahren:",
+   "rows": [
+    [
+     "Zinsen gezahlt",
+     "102.300 €",
+     "75.900 €"
+    ],
+    [
+     "Eigenleistung",
+     "53.400 €",
+     "74.500 €"
+    ],
+    [
+     "Vermögen*",
+     "43.200 €",
+     "79.600 €"
+    ]
+   ]
+  }
+ ],
+ "highlight": [
+  2,
+  0
+ ],
+ "footnote": "*Kaufpreis minus Restschuld, ohne Wertsteigerung. Eigenleistung = Eigenkapital + Zuzahlungen nach Steuer. Annahmen: 42 % Grenzsteuersatz, 2 % AfA auf 80 % Gebäudeanteil. Beispielrechnung, keine Finanzberatung.",
+ "bg": "bg/lese_bulle.jpg",
+ "musicSrc": "music_story_tension.mp3",
+ "musicStart": 40,
+ "music": 0.55,
+ "seconds": 7
+}

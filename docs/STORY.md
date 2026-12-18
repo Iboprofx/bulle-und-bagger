@@ -10,6 +10,9 @@ Referenz-Videos: content/story/st001.json (Steuern sparen) und content/story/st0
 - Themen-Ideen (jede nur einmal, vorher in content/story/ prüfen): Mieten vs. Kaufen mit 25; Eigenkapital – wie viel wirklich?; Nebenkostenabrechnung prüfen; Kaufnebenkosten (warum 10 % extra); Tilgung 1 % vs. 3 %; Wohnung als Kapitalanlage mit 30 – lohnt das?; Zinsbindung 10 vs. 15 Jahre; Bausparvertrag – sinnvoll?; Instandhaltungsrücklage; Mietrendite brutto vs. netto; Leerstand; Sonder-AfA Neubau; Erbschaft Wohnung – behalten oder verkaufen?; WG-Zimmer vermieten.
 - Zahlen: nur eigene, mit Python nachgerechnete Beispielrechnungen mit realistischen Annahmen, oder Fakten aus Quellen (WebSearch). Nichts schönrechnen. Annahmen kommen als `footnote` ins JSON, dazu „Keine Finanz-/Steuerberatung“.
 
+## Aussprache (WICHTIG)
+script_tts.txt NICHT von Hand schreiben, sondern aus script_display.txt erzeugen: `python pipeline/normalize_de.py work/NNN/script_display.txt work/NNN/script_tts.txt` (schreibt Zahlen, €, %, Jahreszahlen, Abkürzungen wie EZB/AfA/immoevaluator korrekt aus). Neue Problemwörter in AUSSPRACHE in pipeline/normalize_de.py ergänzen. Stimme läuft jetzt mit dem größeren Modell (1.7B, natürlicher; ca. 7× Echtzeit).
+
 ## Pipeline
 1. `work/stNNN/script_tts.txt` (Zahlen ausgeschrieben, „Immo-Evaluator“) und `script_display.txt` (gleiche Sätze; Ziffern mit €/%, Schlüsselwörter mit *Sternchen* für blaue Hervorhebung). Satztrennung an . ? ! – beide Dateien gleich viele Sätze (prüfen!).
 2. Setup: `pip install --break-system-packages --index-url https://download.pytorch.org/whl/cpu torch torchaudio && pip install --break-system-packages qwen-tts soundfile faster-whisper`

@@ -14,7 +14,7 @@ refs = os.path.join(here, '..', 'refs', 'voices')
 text = open(txt_p).read().strip()
 t = time.time()
 if who in ('bulle', 'bagger', 'erzaehler'):
-    m = Qwen3TTSModel.from_pretrained('Qwen/Qwen3-TTS-12Hz-0.6B-Base', device_map='cpu', dtype=torch.bfloat16)
+    m = Qwen3TTSModel.from_pretrained('Qwen/Qwen3-TTS-12Hz-1.7B-Base', device_map='cpu', dtype=torch.bfloat16)
     rt = 'erzaehler_ref_text.txt' if who == 'erzaehler' else 'ref_text.txt'
     w, sr = m.generate_voice_clone(text=text, language='German', ref_audio=os.path.join(refs, f'{who}.wav'), ref_text=open(os.path.join(refs, rt)).read().strip())
 else:  # 'design': freie Stimme per Beschreibung (VOICE_INSTRUCT)

@@ -16,6 +16,9 @@ Vorbild für den Aufbau: große Finanz-News-Reels (finanz.lehre). Eigener Look: 
 - Bagger: bagger_serious, bagger_talk, bagger_explain, bagger_point, bagger_think, bagger_shock, bagger_worried, bagger_up, bagger_hint
 - Dieselbe Pose nicht zweimal hintereinander.
 
+## Aussprache (WICHTIG)
+script_tts.txt NICHT von Hand schreiben, sondern aus script_display.txt erzeugen: `python pipeline/normalize_de.py work/NNN/script_display.txt work/NNN/script_tts.txt` (schreibt Zahlen, €, %, Jahreszahlen, Abkürzungen wie EZB/AfA/immoevaluator korrekt aus). Neue Problemwörter in AUSSPRACHE in pipeline/normalize_de.py ergänzen. Stimme läuft jetzt mit dem größeren Modell (1.7B, natürlicher; ca. 7× Echtzeit).
+
 ## Pipeline
 1. Thema + Fakten recherchieren (WebSearch), Skript ~110–130 Wörter.
 2. Stimme (KOSTENLOS, lokal – ab 10.12.2026 Standard, kein ElevenLabs mehr für Sprache):
