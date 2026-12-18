@@ -1,0 +1,574 @@
+{
+ "audio": "vo/story/st007.mp3",
+ "musicSrc": "music_story_tension.mp3",
+ "music": 0.2,
+ "sentences": [
+  {
+   "text": "In deiner Schublade liegt Geld, das in *13 Tagen* verfällt.",
+   "words": [
+    {
+     "w": "In",
+     "s": 0.046,
+     "e": 0.194
+    },
+    {
+     "w": "deiner",
+     "s": 0.194,
+     "e": 0.537
+    },
+    {
+     "w": "Schublade",
+     "s": 0.537,
+     "e": 1.028
+    },
+    {
+     "w": "liegt",
+     "s": 1.028,
+     "e": 1.322
+    },
+    {
+     "w": "Geld,",
+     "s": 1.322,
+     "e": 1.617
+    },
+    {
+     "w": "das",
+     "s": 1.617,
+     "e": 1.813
+    },
+    {
+     "w": "in",
+     "s": 1.813,
+     "e": 1.96
+    },
+    {
+     "w": "*13",
+     "s": 1.96,
+     "e": 2.156
+    },
+    {
+     "w": "Tagen*",
+     "s": 2.156,
+     "e": 2.5
+    },
+    {
+     "w": "verfällt.",
+     "s": 2.5,
+     "e": 2.991
+    }
+   ]
+  },
+  {
+   "text": "Oma hat dir mal einen *Bausparvertrag* geschenkt.",
+   "words": [
+    {
+     "w": "Oma",
+     "s": 3.477,
+     "e": 3.621
+    },
+    {
+     "w": "hat",
+     "s": 3.621,
+     "e": 3.764
+    },
+    {
+     "w": "dir",
+     "s": 3.764,
+     "e": 3.908
+    },
+    {
+     "w": "mal",
+     "s": 3.908,
+     "e": 4.052
+    },
+    {
+     "w": "einen",
+     "s": 4.052,
+     "e": 4.267
+    },
+    {
+     "w": "*Bausparvertrag*",
+     "s": 4.267,
+     "e": 4.878
+    },
+    {
+     "w": "geschenkt.",
+     "s": 4.878,
+     "e": 5.273
+    }
+   ]
+  },
+  {
+   "text": "Seit 2024 zahlst du *700 €* im Jahr ein.",
+   "words": [
+    {
+     "w": "Seit",
+     "s": 5.583,
+     "e": 5.897
+    },
+    {
+     "w": "2024",
+     "s": 5.897,
+     "e": 6.211
+    },
+    {
+     "w": "zahlst",
+     "s": 6.211,
+     "e": 6.65
+    },
+    {
+     "w": "du",
+     "s": 6.65,
+     "e": 6.838
+    },
+    {
+     "w": "*700 €*",
+     "s": 6.838,
+     "e": 7.34
+    },
+    {
+     "w": "im",
+     "s": 7.34,
+     "e": 7.529
+    },
+    {
+     "w": "Jahr",
+     "s": 7.529,
+     "e": 7.842
+    },
+    {
+     "w": "ein.",
+     "s": 7.842,
+     "e": 8.156
+    }
+   ]
+  },
+  {
+   "text": "Den Rest macht die Bank, denkst du.",
+   "words": [
+    {
+     "w": "Den",
+     "s": 8.438,
+     "e": 8.583
+    },
+    {
+     "w": "Rest",
+     "s": 8.583,
+     "e": 8.764
+    },
+    {
+     "w": "macht",
+     "s": 8.764,
+     "e": 8.982
+    },
+    {
+     "w": "die",
+     "s": 8.982,
+     "e": 9.127
+    },
+    {
+     "w": "Bank,",
+     "s": 9.127,
+     "e": 9.345
+    },
+    {
+     "w": "denkst",
+     "s": 9.345,
+     "e": 9.599
+    },
+    {
+     "w": "du.",
+     "s": 9.599,
+     "e": 9.744
+    }
+   ]
+  },
+  {
+   "text": "Macht sie *nicht.*",
+   "words": [
+    {
+     "w": "Macht",
+     "s": 10.27,
+     "e": 10.447
+    },
+    {
+     "w": "sie",
+     "s": 10.447,
+     "e": 10.565
+    },
+    {
+     "w": "*nicht.*",
+     "s": 10.565,
+     "e": 10.83
+    }
+   ]
+  },
+  {
+   "text": "Der Staat legt *10 %* drauf, aber nur auf *Antrag.*",
+   "words": [
+    {
+     "w": "Der",
+     "s": 11.366,
+     "e": 11.534
+    },
+    {
+     "w": "Staat",
+     "s": 11.534,
+     "e": 11.787
+    },
+    {
+     "w": "legt",
+     "s": 11.787,
+     "e": 11.997
+    },
+    {
+     "w": "*10 %*",
+     "s": 11.997,
+     "e": 12.291
+    },
+    {
+     "w": "drauf,",
+     "s": 12.291,
+     "e": 12.585
+    },
+    {
+     "w": "aber",
+     "s": 12.585,
+     "e": 12.795
+    },
+    {
+     "w": "nur",
+     "s": 12.795,
+     "e": 12.963
+    },
+    {
+     "w": "auf",
+     "s": 12.963,
+     "e": 13.131
+    },
+    {
+     "w": "*Antrag.*",
+     "s": 13.131,
+     "e": 13.551
+    }
+   ]
+  },
+  {
+   "text": "Drei Jahre, zusammen: *210 €.*",
+   "words": [
+    {
+     "w": "Drei",
+     "s": 14.137,
+     "e": 14.462
+    },
+    {
+     "w": "Jahre,",
+     "s": 14.462,
+     "e": 14.918
+    },
+    {
+     "w": "zusammen:",
+     "s": 14.918,
+     "e": 15.57
+    },
+    {
+     "w": "*210 €.*",
+     "s": 15.22,
+     "e": 16.157
+    }
+   ]
+  },
+  {
+   "text": "Und für das *erste Jahr* ist an *Silvester* Schluss.",
+   "words": [
+    {
+     "w": "Und",
+     "s": 16.89,
+     "e": 17.029
+    },
+    {
+     "w": "für",
+     "s": 17.029,
+     "e": 17.168
+    },
+    {
+     "w": "das",
+     "s": 17.168,
+     "e": 17.306
+    },
+    {
+     "w": "*erste",
+     "s": 17.306,
+     "e": 17.549
+    },
+    {
+     "w": "Jahr*",
+     "s": 17.549,
+     "e": 17.758
+    },
+    {
+     "w": "ist",
+     "s": 17.758,
+     "e": 17.897
+    },
+    {
+     "w": "an",
+     "s": 17.897,
+     "e": 18.001
+    },
+    {
+     "w": "*Silvester*",
+     "s": 18.001,
+     "e": 18.417
+    },
+    {
+     "w": "Schluss.",
+     "s": 18.417,
+     "e": 18.73
+    }
+   ]
+  },
+  {
+   "text": "immoevaluator rechnet dir aus, was dein *Eigenkapital* bringt.",
+   "words": [
+    {
+     "w": "immoevaluator",
+     "s": 19.177,
+     "e": 19.72
+    },
+    {
+     "w": "rechnet",
+     "s": 19.72,
+     "e": 20.031
+    },
+    {
+     "w": "dir",
+     "s": 20.031,
+     "e": 20.186
+    },
+    {
+     "w": "aus,",
+     "s": 20.186,
+     "e": 20.38
+    },
+    {
+     "w": "was",
+     "s": 20.38,
+     "e": 20.536
+    },
+    {
+     "w": "dein",
+     "s": 20.536,
+     "e": 20.73
+    },
+    {
+     "w": "*Eigenkapital*",
+     "s": 20.73,
+     "e": 21.312
+    },
+    {
+     "w": "bringt.",
+     "s": 21.312,
+     "e": 21.622
+    }
+   ]
+  },
+  {
+   "text": "Schau heute noch in die *Schublade.*",
+   "words": [
+    {
+     "w": "Schau",
+     "s": 22.102,
+     "e": 22.314
+    },
+    {
+     "w": "heute",
+     "s": 22.314,
+     "e": 22.526
+    },
+    {
+     "w": "noch",
+     "s": 22.526,
+     "e": 22.704
+    },
+    {
+     "w": "in",
+     "s": 22.704,
+     "e": 22.81
+    },
+    {
+     "w": "die",
+     "s": 22.81,
+     "e": 22.951
+    },
+    {
+     "w": "*Schublade.*",
+     "s": 22.951,
+     "e": 23.412
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "from": 0,
+   "to": 1,
+   "type": "grid",
+   "data": {
+    "emojis": [
+     "🗄️",
+     "💶",
+     "⏳",
+     "👵",
+     "📄",
+     "🎁"
+    ],
+    "second": 1
+   }
+  },
+  {
+   "from": 2,
+   "to": 2,
+   "type": "listing",
+   "data": {
+    "emoji": "👵",
+    "kind": "DEIN BAUSPARVERTRAG",
+    "title": "Von Oma, für später",
+    "price": "700 €",
+    "unit": "im Jahr",
+    "cta": "Seit 2024"
+   }
+  },
+  {
+   "from": 3,
+   "to": 4,
+   "type": "chat",
+   "data": {
+    "label": "DU DENKST",
+    "msg": "Den Rest macht die Bank 😌",
+    "reply": "Macht sie nicht.",
+    "replyAt": 4,
+    "chips": [
+     "Ohne Antrag: 0 €"
+    ]
+   }
+  },
+  {
+   "from": 5,
+   "to": 5,
+   "type": "check",
+   "data": {
+    "title": "WOHNUNGSBAUPRÄMIE",
+    "footnote": true,
+    "items": [
+     {
+      "label": "10 % vom Staat",
+      "ok": true,
+      "at": 5,
+      "sub": "auf höchstens 700 € im Jahr"
+     },
+     {
+      "label": "Kommt von allein",
+      "ok": false,
+      "at": 5,
+      "sub": "Antrag bei der Bausparkasse"
+     }
+    ]
+   }
+  },
+  {
+   "from": 6,
+   "to": 6,
+   "type": "reveal",
+   "data": {
+    "old": "0 €",
+    "value": "210 €",
+    "sub": "3 × 70 €, mit Antrag",
+    "hitAt": 457,
+    "color": "#22c97a"
+   }
+  },
+  {
+   "from": 7,
+   "to": 7,
+   "type": "calc",
+   "data": {
+    "chips": [
+     "Antrag möglich bis"
+    ],
+    "rows": [
+     {
+      "label": "Für 2024",
+      "value": "31.12.2026",
+      "color": "#d93636",
+      "bold": true,
+      "at": 7
+     },
+     {
+      "label": "Für 2025",
+      "value": "31.12.2027",
+      "at": 7
+     },
+     {
+      "label": "Für 2026",
+      "value": "31.12.2028",
+      "at": 7
+     }
+    ]
+   }
+  },
+  {
+   "from": 8,
+   "to": 8,
+   "type": "app",
+   "data": {
+    "footnote": true,
+    "tiles": [
+     [
+      "Kaufpreis",
+      "150.000 €",
+      "#111827"
+     ],
+     [
+      "Erspartes",
+      "15.000 €",
+      "#111827"
+     ],
+     [
+      "Bausparer (3 × 700 €)",
+      "2.100 €",
+      "#111827"
+     ],
+     [
+      "Prämie vom Staat",
+      "+210 €",
+      "#139a5b"
+     ]
+    ],
+    "bigLabel": "Dein Eigenkapital",
+    "bigValue": "17.310 €",
+    "bigUnit": ""
+   }
+  },
+  {
+   "from": 9,
+   "to": 9,
+   "type": "end"
+  }
+ ],
+ "end": 24.612,
+ "footnote": "Stand 18.12.2026. Ab 16 Jahren, zu versteuerndes Einkommen bis 35.000 € (Singles). Nicht für Beiträge mit Anspruch auf Arbeitnehmer-Sparzulage. Auszahlung in der Regel nur fürs Wohnen. Beispielrechnung, keine Finanz- oder Steuerberatung.",
+ "musicDelay": -32.767,
+ "sfx": [
+  {
+   "at": 457,
+   "src": "sfx/hit.mp3",
+   "volume": 0.7
+  },
+  {
+   "at": 0,
+   "src": "sfx/intro_boom.mp3",
+   "volume": 0.35
+  }
+ ]
+}
