@@ -1,0 +1,412 @@
+{
+ "lines": [
+  {
+   "who": "bagger",
+   "text": "Ich hab eine Wohnung gekauft und bin sofort 26.000 € im Minus?"
+  },
+  {
+   "who": "bulle",
+   "text": "Ganz normal. Das sind die Kaufnebenkosten. Und die zahlst du sofort, bevor die Wohnung dir überhaupt gehört."
+  },
+  {
+   "who": "bagger",
+   "text": "Wofür denn bitte?"
+  },
+  {
+   "who": "bulle",
+   "text": "Für drei Dinge. Nummer eins: die Grunderwerbsteuer. In Baden-Württemberg sind das 5 % vom Kaufpreis. Bei 250.000 € also 12.500 €. Direkt ans Finanzamt."
+  },
+  {
+   "who": "bagger",
+   "text": "Zwölftausend Euro nur für eine Steuer?"
+  },
+  {
+   "who": "bulle",
+   "text": "Nummer zwei: Notar und Grundbuch. Rund 2 %, also etwa 5.000 €. Ohne Grundbucheintrag gehört dir die Wohnung nicht."
+  },
+  {
+   "who": "bulle",
+   "text": "Und Nummer drei: der Makler. Für dich als Käufer meistens 3,57 %. Das sind knapp 9.000 €."
+  },
+  {
+   "who": "bagger",
+   "text": "Und das Geld ist einfach weg?"
+  },
+  {
+   "who": "bulle",
+   "text": "Nicht ganz. Wenn du die Wohnung vermietest, schreibst du den Gebäudeanteil davon über die Jahre steuerlich ab."
+  },
+  {
+   "who": "bulle",
+   "text": "Ein Teil kommt also zurück."
+  },
+  {
+   "who": "bulle",
+   "text": "Wie viel genau bei deiner Wohnung, rechnet dir immoevaluator.de aus. Schreib RECHNER in die Kommentare."
+  }
+ ],
+ "beats": [
+  {
+   "line": 0,
+   "word": 0,
+   "head": [
+    "Sofort 26.000 € im",
+    "Minus?"
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_crossed"
+  },
+  {
+   "line": 0,
+   "word": 8,
+   "head": [
+    "Sofort 26.000 € im",
+    "Minus?"
+   ],
+   "big": {
+    "value": "−26.000 €",
+    "label": "direkt nach dem Kauf",
+    "tone": "red"
+   },
+   "cam": "duo",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_crossed"
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "head": [
+    "Sofort 26.000 € im",
+    "Minus?"
+   ],
+   "big": {
+    "value": "−26.000 €",
+    "label": "direkt nach dem Kauf",
+    "tone": "red"
+   },
+   "cam": "duo",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_explain"
+  },
+  {
+   "line": 1,
+   "word": 5,
+   "head": [
+    "Das sind die",
+    "Kaufnebenkosten"
+   ],
+   "icons": [
+    {
+     "e": "🏛️",
+     "label": "Steuer",
+     "tone": "red"
+    },
+    {
+     "e": "📜",
+     "label": "Notar",
+     "tone": "red"
+    },
+    {
+     "e": "🤝",
+     "label": "Makler",
+     "tone": "red"
+    }
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_explain"
+  },
+  {
+   "line": 1,
+   "word": 10,
+   "head": [
+    "Das sind die",
+    "Kaufnebenkosten"
+   ],
+   "icons": [
+    {
+     "e": "🏛️",
+     "label": "Steuer",
+     "tone": "red"
+    },
+    {
+     "e": "📜",
+     "label": "Notar",
+     "tone": "red"
+    },
+    {
+     "e": "🤝",
+     "label": "Makler",
+     "tone": "red"
+    }
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_you"
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "head": [
+    "Das sind die",
+    "Kaufnebenkosten"
+   ],
+   "icons": [
+    {
+     "e": "🏛️",
+     "label": "Steuer",
+     "tone": "red"
+    },
+    {
+     "e": "📜",
+     "label": "Notar",
+     "tone": "red"
+    },
+    {
+     "e": "🤝",
+     "label": "Makler",
+     "tone": "red"
+    }
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_talk",
+   "bulle": "bulle_you"
+  },
+  {
+   "line": 3,
+   "word": 3,
+   "head": [
+    "Nummer 1",
+    "Grunderwerbsteuer"
+   ],
+   "icons": [
+    {
+     "e": "🏛️",
+     "label": "5 % vom Kaufpreis",
+     "tone": "red"
+    }
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_point"
+  },
+  {
+   "line": 3,
+   "word": 16,
+   "head": [
+    "Nummer 1",
+    "Grunderwerbsteuer"
+   ],
+   "big": {
+    "value": "12.500 €",
+    "label": "ans Finanzamt",
+    "tone": "red"
+   },
+   "cam": "duo",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_explain"
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "head": [
+    "Nummer 1",
+    "Grunderwerbsteuer"
+   ],
+   "big": {
+    "value": "12.500 €",
+    "label": "ans Finanzamt",
+    "tone": "red"
+   },
+   "cam": "bagger",
+   "bagger": "bagger_point",
+   "bulle": "bulle_explain"
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "head": [
+    "Nummer 2",
+    "Notar + Grundbuch"
+   ],
+   "icons": [
+    {
+     "e": "📜",
+     "label": "Notar"
+    },
+    {
+     "e": "📒",
+     "label": "Grundbuch"
+    }
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_talk"
+  },
+  {
+   "line": 5,
+   "word": 9,
+   "head": [
+    "Nummer 2",
+    "Notar + Grundbuch"
+   ],
+   "big": {
+    "value": "5.000 €",
+    "label": "rund 2 % vom Kaufpreis",
+    "tone": "red"
+   },
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_explain"
+  },
+  {
+   "line": 6,
+   "word": 1,
+   "head": [
+    "Nummer 3",
+    "Makler"
+   ],
+   "icons": [
+    {
+     "e": "🤝",
+     "label": "3,57 % Käuferanteil",
+     "tone": "red"
+    }
+   ],
+   "cam": "duo",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_point"
+  },
+  {
+   "line": 6,
+   "word": 13,
+   "head": [
+    "Nummer 3",
+    "Makler"
+   ],
+   "big": {
+    "value": "8.925 €",
+    "label": "Provision für dich",
+    "tone": "red"
+   },
+   "cam": "duo",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_down"
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "head": [
+    "Zusammen",
+    "26.425 €"
+   ],
+   "tone": "red",
+   "icons": [
+    {
+     "e": "🏛️",
+     "label": "12.500 €",
+     "tone": "red"
+    },
+    {
+     "e": "📜",
+     "label": "5.000 €",
+     "tone": "red"
+    },
+    {
+     "e": "🤝",
+     "label": "8.925 €",
+     "tone": "red"
+    }
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_down"
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "head": [
+    "Aber:",
+    "Abschreibung"
+   ],
+   "tone": "green",
+   "icons": [
+    {
+     "e": "🧾",
+     "label": "steuerlich absetzbar",
+     "tone": "green"
+    },
+    {
+     "e": "📅",
+     "label": "über die Jahre",
+     "tone": "green"
+    }
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_up"
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "head": [
+    "Aber:",
+    "Abschreibung"
+   ],
+   "tone": "green",
+   "icons": [
+    {
+     "e": "💸",
+     "label": "ein Teil kommt zurück",
+     "tone": "green"
+    }
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_talk"
+  },
+  {
+   "line": 10,
+   "word": 0,
+   "head": [
+    "Wie viel bei dir?",
+    "immoevaluator.de"
+   ],
+   "tone": "blue",
+   "icons": [
+    {
+     "e": "🧮",
+     "label": "kostenlos rechnen",
+     "tone": "blue"
+    }
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_you"
+  },
+  {
+   "line": 10,
+   "word": 10,
+   "head": [
+    "Kommentiere",
+    "„Rechner“"
+   ],
+   "tone": "gold",
+   "icons": [
+    {
+     "e": "💬",
+     "label": "RECHNER",
+     "tone": "gold"
+    }
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_point"
+  }
+ ],
+ "note": "Beispiel: 250.000 € in BW, Notar/Grundbuch ca. 2 %, Makler 3,57 % · keine Steuerberatung",
+ "musicSrc": "music_story_tension.mp3",
+ "music": 0.06,
+ "musicStart": 0
+}

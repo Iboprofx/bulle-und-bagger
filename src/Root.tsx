@@ -9,6 +9,8 @@ import {Immonews, immonewsDuration} from './Immonews';
 import im25 from '../content/immonews/bb025.json';
 import {Story, storyDuration} from './Story';
 import {LeseReel, leseDuration} from './LeseReel';
+import {Duo, duoDuration} from './Duo';
+import duoPrev from '../content/duo/preview.json';
 import le1 from '../content/lese/le001.json';
 import st1 from '../content/story/st001.json';
 import newsDemo from '../content/shorts/news-demo.json';
@@ -19,6 +21,7 @@ import {Jingle, jingleDefaults} from './Jingle';
 
 export const RemotionRoot: React.FC = () => (
   <>
+  <Composition id="Duo" component={Duo as any} width={1080} height={1920} fps={30} durationInFrames={duoDuration(duoPrev as any)} defaultProps={duoPrev as any} calculateMetadata={({props}) => ({durationInFrames: duoDuration(props as any)})} />
   <Composition id="LeseReel" component={LeseReel as any} width={1080} height={1920} fps={30} durationInFrames={leseDuration(le1 as any)} defaultProps={le1 as any} calculateMetadata={({props}) => ({durationInFrames: leseDuration(props as any)})} />
   <Composition id="Story" component={Story as any} width={1080} height={1920} fps={30} durationInFrames={storyDuration(st1 as any)} defaultProps={st1 as any} calculateMetadata={({props}) => ({durationInFrames: storyDuration(props as any)})} />
   <Composition id="Immonews" component={Immonews as any} width={1080} height={1920} fps={30} durationInFrames={immonewsDuration(im25 as any)} defaultProps={im25 as any} calculateMetadata={({props}) => ({durationInFrames: immonewsDuration(props as any)})} />

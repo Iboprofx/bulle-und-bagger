@@ -1,0 +1,6 @@
+{"audio":"sfx/hit.mp3","end":6,"words":[{"w":"Minus?","s":0.0,"e":0.9,"who":"bagger"},{"w":"Kaufnebenkosten","s":3.0,"e":3.9,"who":"bulle"}],
+"beats":[
+{"t":0,"head":["Sofort 26.000 € im","Minus?"],"icons":[{"e":"🏠","label":"250.000 €"}],"cam":"bagger","bagger":"bagger_shock","bulle":"bulle_talk"},
+{"t":2,"head":["Sofort 26.000 € im","Minus?"],"icons":[{"e":"🏛️","label":"Steuer","tone":"red"},{"e":"📜","label":"Notar","tone":"red"},{"e":"🤝","label":"Makler","tone":"red"}],"cam":"duo","bagger":"bagger_worried","bulle":"bulle_explain"},
+{"t":4,"head":["Nummer 1","Grunderwerbsteuer"],"big":{"value":"12.500 €","label":"5 % vom Kaufpreis"},"cam":"duo","bagger":"bagger_think","bulle":"bulle_point"}
+]}

@@ -1,0 +1,1150 @@
+{
+ "audio": "vo/du001.mp3",
+ "musicSrc": "music_story_tension.mp3",
+ "music": 0.06,
+ "musicStart": 0,
+ "note": "Beispiel: 250.000 € in BW, Notar/Grundbuch ca. 2 %, Makler 3,57 % · keine Steuerberatung",
+ "end": 53.19,
+ "words": [
+  {
+   "w": "Ich",
+   "s": 0.004,
+   "e": 0.124,
+   "who": "bagger"
+  },
+  {
+   "w": "hab",
+   "s": 0.081,
+   "e": 0.201,
+   "who": "bagger"
+  },
+  {
+   "w": "eine",
+   "s": 0.143,
+   "e": 0.263,
+   "who": "bagger"
+  },
+  {
+   "w": "Wohnung",
+   "s": 0.228,
+   "e": 0.396,
+   "who": "bagger"
+  },
+  {
+   "w": "gekauft",
+   "s": 0.402,
+   "e": 0.56,
+   "who": "bagger"
+  },
+  {
+   "w": "und",
+   "s": 0.575,
+   "e": 0.705,
+   "who": "bagger"
+  },
+  {
+   "w": "bin",
+   "s": 0.719,
+   "e": 0.85,
+   "who": "bagger"
+  },
+  {
+   "w": "sofort",
+   "s": 0.864,
+   "e": 1.081,
+   "who": "bagger"
+  },
+  {
+   "w": "26.000 €",
+   "s": 1.091,
+   "e": 2.816,
+   "who": "bagger"
+  },
+  {
+   "w": "im",
+   "s": 2.836,
+   "e": 2.956,
+   "who": "bagger"
+  },
+  {
+   "w": "Minus?",
+   "s": 2.936,
+   "e": 3.153,
+   "who": "bagger"
+  },
+  {
+   "w": "Ganz",
+   "s": 3.48,
+   "e": 3.608,
+   "who": "bulle"
+  },
+  {
+   "w": "normal.",
+   "s": 3.62,
+   "e": 3.921,
+   "who": "bulle"
+  },
+  {
+   "w": "Das",
+   "s": 4.637,
+   "e": 4.797,
+   "who": "bulle"
+  },
+  {
+   "w": "sind",
+   "s": 4.815,
+   "e": 4.935,
+   "who": "bulle"
+  },
+  {
+   "w": "die",
+   "s": 4.933,
+   "e": 5.053,
+   "who": "bulle"
+  },
+  {
+   "w": "Kaufnebenkosten.",
+   "s": 5.032,
+   "e": 6.344,
+   "who": "bulle"
+  },
+  {
+   "w": "Und",
+   "s": 6.35,
+   "e": 6.47,
+   "who": "bulle"
+  },
+  {
+   "w": "die",
+   "s": 6.428,
+   "e": 6.553,
+   "who": "bulle"
+  },
+  {
+   "w": "zahlst",
+   "s": 6.567,
+   "e": 6.831,
+   "who": "bulle"
+  },
+  {
+   "w": "du",
+   "s": 6.845,
+   "e": 6.965,
+   "who": "bulle"
+  },
+  {
+   "w": "sofort,",
+   "s": 6.946,
+   "e": 7.564,
+   "who": "bulle"
+  },
+  {
+   "w": "bevor",
+   "s": 7.576,
+   "e": 7.765,
+   "who": "bulle"
+  },
+  {
+   "w": "die",
+   "s": 7.783,
+   "e": 7.939,
+   "who": "bulle"
+  },
+  {
+   "w": "Wohnung",
+   "s": 7.947,
+   "e": 8.138,
+   "who": "bulle"
+  },
+  {
+   "w": "dir",
+   "s": 8.156,
+   "e": 8.315,
+   "who": "bulle"
+  },
+  {
+   "w": "überhaupt",
+   "s": 8.324,
+   "e": 8.572,
+   "who": "bulle"
+  },
+  {
+   "w": "gehört.",
+   "s": 8.585,
+   "e": 8.848,
+   "who": "bulle"
+  },
+  {
+   "w": "Wofür",
+   "s": 9.312,
+   "e": 9.557,
+   "who": "bagger"
+  },
+  {
+   "w": "denn",
+   "s": 9.57,
+   "e": 9.699,
+   "who": "bagger"
+  },
+  {
+   "w": "bitte?",
+   "s": 9.709,
+   "e": 9.86,
+   "who": "bagger"
+  },
+  {
+   "w": "Für",
+   "s": 10.377,
+   "e": 10.497,
+   "who": "bulle"
+  },
+  {
+   "w": "drei",
+   "s": 10.449,
+   "e": 10.571,
+   "who": "bulle"
+  },
+  {
+   "w": "Dinge.",
+   "s": 10.582,
+   "e": 10.75,
+   "who": "bulle"
+  },
+  {
+   "w": "Nummer",
+   "s": 10.76,
+   "e": 11.525,
+   "who": "bulle"
+  },
+  {
+   "w": "eins:",
+   "s": 11.532,
+   "e": 11.652,
+   "who": "bulle"
+  },
+  {
+   "w": "die",
+   "s": 11.628,
+   "e": 11.748,
+   "who": "bulle"
+  },
+  {
+   "w": "Grunderwerbsteuer.",
+   "s": 11.713,
+   "e": 12.854,
+   "who": "bulle"
+  },
+  {
+   "w": "In",
+   "s": 12.867,
+   "e": 12.987,
+   "who": "bulle"
+  },
+  {
+   "w": "Baden-Württemberg",
+   "s": 12.954,
+   "e": 14.051,
+   "who": "bulle"
+  },
+  {
+   "w": "sind",
+   "s": 14.066,
+   "e": 14.222,
+   "who": "bulle"
+  },
+  {
+   "w": "das",
+   "s": 14.234,
+   "e": 14.354,
+   "who": "bulle"
+  },
+  {
+   "w": "5 %",
+   "s": 14.356,
+   "e": 14.725,
+   "who": "bulle"
+  },
+  {
+   "w": "vom",
+   "s": 14.736,
+   "e": 14.856,
+   "who": "bulle"
+  },
+  {
+   "w": "Kaufpreis.",
+   "s": 14.838,
+   "e": 15.047,
+   "who": "bulle"
+  },
+  {
+   "w": "Bei",
+   "s": 15.057,
+   "e": 15.199,
+   "who": "bulle"
+  },
+  {
+   "w": "250.000 €",
+   "s": 15.243,
+   "e": 18.006,
+   "who": "bulle"
+  },
+  {
+   "w": "also",
+   "s": 18.042,
+   "e": 18.271,
+   "who": "bulle"
+  },
+  {
+   "w": "12.500 €.",
+   "s": 18.286,
+   "e": 20.614,
+   "who": "bulle"
+  },
+  {
+   "w": "Direkt",
+   "s": 20.622,
+   "e": 20.924,
+   "who": "bulle"
+  },
+  {
+   "w": "ans",
+   "s": 20.937,
+   "e": 21.057,
+   "who": "bulle"
+  },
+  {
+   "w": "Finanzamt.",
+   "s": 21.068,
+   "e": 21.447,
+   "who": "bulle"
+  },
+  {
+   "w": "Zwölftausend",
+   "s": 21.784,
+   "e": 22.626,
+   "who": "bagger"
+  },
+  {
+   "w": "Euro",
+   "s": 22.642,
+   "e": 22.827,
+   "who": "bagger"
+  },
+  {
+   "w": "nur",
+   "s": 22.838,
+   "e": 22.958,
+   "who": "bagger"
+  },
+  {
+   "w": "für",
+   "s": 22.947,
+   "e": 23.067,
+   "who": "bagger"
+  },
+  {
+   "w": "eine",
+   "s": 23.018,
+   "e": 23.138,
+   "who": "bagger"
+  },
+  {
+   "w": "Steuer?",
+   "s": 23.126,
+   "e": 23.305,
+   "who": "bagger"
+  },
+  {
+   "w": "Nummer",
+   "s": 23.817,
+   "e": 23.937,
+   "who": "bulle"
+  },
+  {
+   "w": "zwei:",
+   "s": 23.931,
+   "e": 24.701,
+   "who": "bulle"
+  },
+  {
+   "w": "Notar",
+   "s": 24.722,
+   "e": 25.038,
+   "who": "bulle"
+  },
+  {
+   "w": "und",
+   "s": 25.046,
+   "e": 25.166,
+   "who": "bulle"
+  },
+  {
+   "w": "Grundbuch.",
+   "s": 25.128,
+   "e": 25.488,
+   "who": "bulle"
+  },
+  {
+   "w": "Rund",
+   "s": 25.5,
+   "e": 26.019,
+   "who": "bulle"
+  },
+  {
+   "w": "2 %,",
+   "s": 26.033,
+   "e": 27.206,
+   "who": "bulle"
+  },
+  {
+   "w": "also",
+   "s": 27.217,
+   "e": 27.43,
+   "who": "bulle"
+  },
+  {
+   "w": "etwa",
+   "s": 27.484,
+   "e": 27.824,
+   "who": "bulle"
+  },
+  {
+   "w": "5.000 €.",
+   "s": 27.849,
+   "e": 28.987,
+   "who": "bulle"
+  },
+  {
+   "w": "Ohne",
+   "s": 28.997,
+   "e": 29.129,
+   "who": "bulle"
+  },
+  {
+   "w": "Grundbucheintrag",
+   "s": 29.14,
+   "e": 29.656,
+   "who": "bulle"
+  },
+  {
+   "w": "gehört",
+   "s": 29.665,
+   "e": 29.86,
+   "who": "bulle"
+  },
+  {
+   "w": "dir",
+   "s": 29.868,
+   "e": 29.988,
+   "who": "bulle"
+  },
+  {
+   "w": "die",
+   "s": 29.95,
+   "e": 30.07,
+   "who": "bulle"
+  },
+  {
+   "w": "Wohnung",
+   "s": 30.02,
+   "e": 30.189,
+   "who": "bulle"
+  },
+  {
+   "w": "nicht.",
+   "s": 30.199,
+   "e": 30.368,
+   "who": "bulle"
+  },
+  {
+   "w": "Und",
+   "s": 30.693,
+   "e": 30.813,
+   "who": "bulle"
+  },
+  {
+   "w": "Nummer",
+   "s": 30.762,
+   "e": 30.884,
+   "who": "bulle"
+  },
+  {
+   "w": "drei:",
+   "s": 30.89,
+   "e": 31.01,
+   "who": "bulle"
+  },
+  {
+   "w": "der",
+   "s": 31.02,
+   "e": 31.717,
+   "who": "bulle"
+  },
+  {
+   "w": "Makler.",
+   "s": 31.726,
+   "e": 32.014,
+   "who": "bulle"
+  },
+  {
+   "w": "Für",
+   "s": 32.033,
+   "e": 32.208,
+   "who": "bulle"
+  },
+  {
+   "w": "dich",
+   "s": 32.228,
+   "e": 32.969,
+   "who": "bulle"
+  },
+  {
+   "w": "als",
+   "s": 32.993,
+   "e": 33.193,
+   "who": "bulle"
+  },
+  {
+   "w": "Käufer",
+   "s": 33.2,
+   "e": 33.326,
+   "who": "bulle"
+  },
+  {
+   "w": "meistens",
+   "s": 33.337,
+   "e": 33.642,
+   "who": "bulle"
+  },
+  {
+   "w": "3,57 %.",
+   "s": 33.654,
+   "e": 36.499,
+   "who": "bulle"
+  },
+  {
+   "w": "Das",
+   "s": 36.516,
+   "e": 36.657,
+   "who": "bulle"
+  },
+  {
+   "w": "sind",
+   "s": 36.664,
+   "e": 36.784,
+   "who": "bulle"
+  },
+  {
+   "w": "knapp",
+   "s": 36.761,
+   "e": 36.888,
+   "who": "bulle"
+  },
+  {
+   "w": "9.000 €.",
+   "s": 36.896,
+   "e": 37.841,
+   "who": "bulle"
+  },
+  {
+   "w": "Und",
+   "s": 38.253,
+   "e": 38.373,
+   "who": "bagger"
+  },
+  {
+   "w": "das",
+   "s": 38.354,
+   "e": 38.474,
+   "who": "bagger"
+  },
+  {
+   "w": "Geld",
+   "s": 38.475,
+   "e": 38.642,
+   "who": "bagger"
+  },
+  {
+   "w": "ist",
+   "s": 38.656,
+   "e": 38.8,
+   "who": "bagger"
+  },
+  {
+   "w": "einfach",
+   "s": 38.813,
+   "e": 39.043,
+   "who": "bagger"
+  },
+  {
+   "w": "weg?",
+   "s": 39.059,
+   "e": 39.257,
+   "who": "bagger"
+  },
+  {
+   "w": "Nicht",
+   "s": 39.586,
+   "e": 39.706,
+   "who": "bulle"
+  },
+  {
+   "w": "ganz.",
+   "s": 39.71,
+   "e": 39.895,
+   "who": "bulle"
+  },
+  {
+   "w": "Wenn",
+   "s": 40.469,
+   "e": 40.617,
+   "who": "bulle"
+  },
+  {
+   "w": "du",
+   "s": 40.633,
+   "e": 40.753,
+   "who": "bulle"
+  },
+  {
+   "w": "die",
+   "s": 40.768,
+   "e": 40.888,
+   "who": "bulle"
+  },
+  {
+   "w": "Wohnung",
+   "s": 40.867,
+   "e": 41.059,
+   "who": "bulle"
+  },
+  {
+   "w": "vermietest,",
+   "s": 41.072,
+   "e": 41.693,
+   "who": "bulle"
+  },
+  {
+   "w": "schreibst",
+   "s": 41.949,
+   "e": 42.336,
+   "who": "bulle"
+  },
+  {
+   "w": "du",
+   "s": 42.349,
+   "e": 42.469,
+   "who": "bulle"
+  },
+  {
+   "w": "den",
+   "s": 42.427,
+   "e": 42.547,
+   "who": "bulle"
+  },
+  {
+   "w": "Gebäudeanteil",
+   "s": 42.511,
+   "e": 43.234,
+   "who": "bulle"
+  },
+  {
+   "w": "davon",
+   "s": 43.25,
+   "e": 43.476,
+   "who": "bulle"
+  },
+  {
+   "w": "über",
+   "s": 43.492,
+   "e": 43.714,
+   "who": "bulle"
+  },
+  {
+   "w": "die",
+   "s": 43.73,
+   "e": 43.856,
+   "who": "bulle"
+  },
+  {
+   "w": "Jahre",
+   "s": 43.868,
+   "e": 44.037,
+   "who": "bulle"
+  },
+  {
+   "w": "steuerlich",
+   "s": 44.05,
+   "e": 44.535,
+   "who": "bulle"
+  },
+  {
+   "w": "ab.",
+   "s": 44.553,
+   "e": 44.673,
+   "who": "bulle"
+  },
+  {
+   "w": "Ein",
+   "s": 44.889,
+   "e": 45.009,
+   "who": "bulle"
+  },
+  {
+   "w": "Teil",
+   "s": 44.974,
+   "e": 45.196,
+   "who": "bulle"
+  },
+  {
+   "w": "kommt",
+   "s": 45.214,
+   "e": 45.515,
+   "who": "bulle"
+  },
+  {
+   "w": "also",
+   "s": 45.534,
+   "e": 45.756,
+   "who": "bulle"
+  },
+  {
+   "w": "zurück.",
+   "s": 45.772,
+   "e": 46.038,
+   "who": "bulle"
+  },
+  {
+   "w": "Wie",
+   "s": 46.379,
+   "e": 46.499,
+   "who": "bulle"
+  },
+  {
+   "w": "viel",
+   "s": 46.454,
+   "e": 46.625,
+   "who": "bulle"
+  },
+  {
+   "w": "genau",
+   "s": 46.639,
+   "e": 46.883,
+   "who": "bulle"
+  },
+  {
+   "w": "bei",
+   "s": 46.898,
+   "e": 47.035,
+   "who": "bulle"
+  },
+  {
+   "w": "deiner",
+   "s": 47.05,
+   "e": 47.274,
+   "who": "bulle"
+  },
+  {
+   "w": "Wohnung,",
+   "s": 47.285,
+   "e": 47.535,
+   "who": "bulle"
+  },
+  {
+   "w": "rechnet",
+   "s": 47.546,
+   "e": 48.081,
+   "who": "bulle"
+  },
+  {
+   "w": "dir",
+   "s": 48.11,
+   "e": 48.353,
+   "who": "bulle"
+  },
+  {
+   "w": "immoevaluator.de",
+   "s": 48.368,
+   "e": 50.348,
+   "who": "bulle"
+  },
+  {
+   "w": "aus.",
+   "s": 50.394,
+   "e": 51.153,
+   "who": "bulle"
+  },
+  {
+   "w": "Schreib",
+   "s": 51.168,
+   "e": 51.511,
+   "who": "bulle"
+  },
+  {
+   "w": "RECHNER",
+   "s": 51.527,
+   "e": 51.878,
+   "who": "bulle"
+  },
+  {
+   "w": "in",
+   "s": 51.892,
+   "e": 52.012,
+   "who": "bulle"
+  },
+  {
+   "w": "die",
+   "s": 51.969,
+   "e": 52.089,
+   "who": "bulle"
+  },
+  {
+   "w": "Kommentare.",
+   "s": 52.052,
+   "e": 52.233,
+   "who": "bulle"
+  }
+ ],
+ "beats": [
+  {
+   "head": [
+    "Sofort 26.000 € im",
+    "Minus?"
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_crossed",
+   "t": 0
+  },
+  {
+   "head": [
+    "Sofort 26.000 € im",
+    "Minus?"
+   ],
+   "big": {
+    "value": "−26.000 €",
+    "label": "direkt nach dem Kauf",
+    "tone": "red"
+   },
+   "cam": "duo",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_crossed",
+   "t": 1.041
+  },
+  {
+   "head": [
+    "Sofort 26.000 € im",
+    "Minus?"
+   ],
+   "big": {
+    "value": "−26.000 €",
+    "label": "direkt nach dem Kauf",
+    "tone": "red"
+   },
+   "cam": "duo",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_explain",
+   "t": 3.43
+  },
+  {
+   "head": [
+    "Das sind die",
+    "Kaufnebenkosten"
+   ],
+   "icons": [
+    {
+     "e": "🏛️",
+     "label": "Steuer",
+     "tone": "red"
+    },
+    {
+     "e": "📜",
+     "label": "Notar",
+     "tone": "red"
+    },
+    {
+     "e": "🤝",
+     "label": "Makler",
+     "tone": "red"
+    }
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_explain",
+   "t": 4.982
+  },
+  {
+   "head": [
+    "Das sind die",
+    "Kaufnebenkosten"
+   ],
+   "icons": [
+    {
+     "e": "🏛️",
+     "label": "Steuer",
+     "tone": "red"
+    },
+    {
+     "e": "📜",
+     "label": "Notar",
+     "tone": "red"
+    },
+    {
+     "e": "🤝",
+     "label": "Makler",
+     "tone": "red"
+    }
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_you",
+   "t": 6.896
+  },
+  {
+   "head": [
+    "Das sind die",
+    "Kaufnebenkosten"
+   ],
+   "icons": [
+    {
+     "e": "🏛️",
+     "label": "Steuer",
+     "tone": "red"
+    },
+    {
+     "e": "📜",
+     "label": "Notar",
+     "tone": "red"
+    },
+    {
+     "e": "🤝",
+     "label": "Makler",
+     "tone": "red"
+    }
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_talk",
+   "bulle": "bulle_you",
+   "t": 9.262
+  },
+  {
+   "head": [
+    "Nummer 1",
+    "Grunderwerbsteuer"
+   ],
+   "icons": [
+    {
+     "e": "🏛️",
+     "label": "5 % vom Kaufpreis",
+     "tone": "red"
+    }
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_point",
+   "t": 10.71
+  },
+  {
+   "head": [
+    "Nummer 1",
+    "Grunderwerbsteuer"
+   ],
+   "big": {
+    "value": "12.500 €",
+    "label": "ans Finanzamt",
+    "tone": "red"
+   },
+   "cam": "duo",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_explain",
+   "t": 17.992
+  },
+  {
+   "head": [
+    "Nummer 1",
+    "Grunderwerbsteuer"
+   ],
+   "big": {
+    "value": "12.500 €",
+    "label": "ans Finanzamt",
+    "tone": "red"
+   },
+   "cam": "bagger",
+   "bagger": "bagger_point",
+   "bulle": "bulle_explain",
+   "t": 21.734
+  },
+  {
+   "head": [
+    "Nummer 2",
+    "Notar + Grundbuch"
+   ],
+   "icons": [
+    {
+     "e": "📜",
+     "label": "Notar"
+    },
+    {
+     "e": "📒",
+     "label": "Grundbuch"
+    }
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_talk",
+   "t": 23.767
+  },
+  {
+   "head": [
+    "Nummer 2",
+    "Notar + Grundbuch"
+   ],
+   "big": {
+    "value": "5.000 €",
+    "label": "rund 2 % vom Kaufpreis",
+    "tone": "red"
+   },
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_explain",
+   "t": 27.799
+  },
+  {
+   "head": [
+    "Nummer 3",
+    "Makler"
+   ],
+   "icons": [
+    {
+     "e": "🤝",
+     "label": "3,57 % Käuferanteil",
+     "tone": "red"
+    }
+   ],
+   "cam": "duo",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_point",
+   "t": 30.712
+  },
+  {
+   "head": [
+    "Nummer 3",
+    "Makler"
+   ],
+   "big": {
+    "value": "8.925 €",
+    "label": "Provision für dich",
+    "tone": "red"
+   },
+   "cam": "duo",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_down",
+   "t": 36.711
+  },
+  {
+   "head": [
+    "Zusammen",
+    "26.425 €"
+   ],
+   "tone": "red",
+   "icons": [
+    {
+     "e": "🏛️",
+     "label": "12.500 €",
+     "tone": "red"
+    },
+    {
+     "e": "📜",
+     "label": "5.000 €",
+     "tone": "red"
+    },
+    {
+     "e": "🤝",
+     "label": "8.925 €",
+     "tone": "red"
+    }
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_down",
+   "t": 38.203
+  },
+  {
+   "head": [
+    "Aber:",
+    "Abschreibung"
+   ],
+   "tone": "green",
+   "icons": [
+    {
+     "e": "🧾",
+     "label": "steuerlich absetzbar",
+     "tone": "green"
+    },
+    {
+     "e": "📅",
+     "label": "über die Jahre",
+     "tone": "green"
+    }
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_up",
+   "t": 39.536
+  },
+  {
+   "head": [
+    "Aber:",
+    "Abschreibung"
+   ],
+   "tone": "green",
+   "icons": [
+    {
+     "e": "💸",
+     "label": "ein Teil kommt zurück",
+     "tone": "green"
+    }
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_talk",
+   "t": 44.839
+  },
+  {
+   "head": [
+    "Wie viel bei dir?",
+    "immoevaluator.de"
+   ],
+   "tone": "blue",
+   "icons": [
+    {
+     "e": "🧮",
+     "label": "kostenlos rechnen",
+     "tone": "blue"
+    }
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_you",
+   "t": 46.329
+  },
+  {
+   "head": [
+    "Kommentiere",
+    "„Rechner“"
+   ],
+   "tone": "gold",
+   "icons": [
+    {
+     "e": "💬",
+     "label": "RECHNER",
+     "tone": "gold"
+    }
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_point",
+   "t": 51.118
+  }
+ ]
+}
