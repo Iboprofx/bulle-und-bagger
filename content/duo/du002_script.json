@@ -1,0 +1,438 @@
+{
+ "lines": [
+  {
+   "who": "bagger",
+   "text": "Mein Mieter zahlt mir 900 € im Monat, und ich zahl trotzdem 203 € drauf?"
+  },
+  {
+   "who": "bulle",
+   "text": "Ganz normal. Die Miete ist nämlich nicht dein Gewinn. Davon gehen drei Dinge ab."
+  },
+  {
+   "who": "bagger",
+   "text": "Und welche?"
+  },
+  {
+   "who": "bulle",
+   "text": "Nummer eins: die Zinsen. Zum Beispiel 200.000 € Kredit zu 3,9 %. Das sind 650 € im Monat für die Bank."
+  },
+  {
+   "who": "bagger",
+   "text": "650 € nur für Zinsen?"
+  },
+  {
+   "who": "bulle",
+   "text": "Nummer zwei: die Tilgung. Bei 2 % im Jahr sind das rund 333 € im Monat."
+  },
+  {
+   "who": "bulle",
+   "text": "Und Nummer drei: Verwaltung und Rücklage. Das darfst du nicht auf den Mieter umlegen. Hier etwa 120 €."
+  },
+  {
+   "who": "bagger",
+   "text": "Also gehen 1.103 € raus, und nur 900 € kommen rein?"
+  },
+  {
+   "who": "bulle",
+   "text": "Genau. Dir fehlen 203 €. Aber: Die Tilgung ist nicht weg."
+  },
+  {
+   "who": "bulle",
+   "text": "Dein Kredit sinkt jeden Monat um 333 €. Das ist mehr, als du drauflegst."
+  },
+  {
+   "who": "bagger",
+   "text": "Dann ist das Minus gar nicht schlimm?"
+  },
+  {
+   "who": "bulle",
+   "text": "Nur, wenn du es dir leisten kannst. Auch bei Leerstand oder Reparaturen."
+  },
+  {
+   "who": "bulle",
+   "text": "Rechne es vor dem Kauf durch, mit immoevaluator.de. Schreib RECHNER in die Kommentare."
+  }
+ ],
+ "beats": [
+  {
+   "line": 0,
+   "word": 0,
+   "head": [
+    "900 € Miete, ich zahl",
+    "drauf?"
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_crossed"
+  },
+  {
+   "line": 0,
+   "word": 7,
+   "head": [
+    "900 € Miete, ich zahl",
+    "drauf?"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_crossed",
+   "big": {
+    "value": "−203 €",
+    "label": "jeden Monat",
+    "tone": "red"
+   }
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "head": [
+    "900 € Miete, ich zahl",
+    "drauf?"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_explain",
+   "big": {
+    "value": "−203 €",
+    "label": "jeden Monat",
+    "tone": "red"
+   }
+  },
+  {
+   "line": 1,
+   "word": 9,
+   "head": [
+    "Das geht von der",
+    "Miete ab"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_you",
+   "icons": [
+    {
+     "e": "🏦",
+     "label": "Zinsen",
+     "tone": "red"
+    },
+    {
+     "e": "📉",
+     "label": "Tilgung",
+     "tone": "red"
+    },
+    {
+     "e": "🔧",
+     "label": "Kosten",
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "head": [
+    "Das geht von der",
+    "Miete ab"
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_think",
+   "bulle": "bulle_crossed",
+   "icons": [
+    {
+     "e": "🏦",
+     "label": "Zinsen",
+     "tone": "red"
+    },
+    {
+     "e": "📉",
+     "label": "Tilgung",
+     "tone": "red"
+    },
+    {
+     "e": "🔧",
+     "label": "Kosten",
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "head": [
+    "Nummer 1",
+    "Zinsen"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_point",
+   "icons": [
+    {
+     "e": "🏦",
+     "label": "200.000 € zu 3,9 %",
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "word": 12,
+   "head": [
+    "Nummer 1",
+    "Zinsen"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_explain",
+   "big": {
+    "value": "650 €",
+    "label": "im Monat für die Bank",
+    "tone": "red"
+   }
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "head": [
+    "Nummer 1",
+    "Zinsen"
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_think",
+   "bulle": "bulle_explain",
+   "big": {
+    "value": "650 €",
+    "label": "im Monat für die Bank",
+    "tone": "red"
+   }
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "head": [
+    "Nummer 2",
+    "Tilgung"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_talk",
+   "icons": [
+    {
+     "e": "📉",
+     "label": "2 % im Jahr",
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "word": 11,
+   "head": [
+    "Nummer 2",
+    "Tilgung"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_explain",
+   "big": {
+    "value": "333 €",
+    "label": "im Monat an die Bank",
+    "tone": "red"
+   }
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "head": [
+    "Nummer 3",
+    "Verwaltung + Rücklage"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_point",
+   "icons": [
+    {
+     "e": "🏢",
+     "label": "Verwaltung",
+     "tone": "red"
+    },
+    {
+     "e": "🔧",
+     "label": "Rücklage",
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "word": 16,
+   "head": [
+    "Nummer 3",
+    "Verwaltung + Rücklage"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_down",
+   "big": {
+    "value": "120 €",
+    "label": "nicht umlagefähig",
+    "tone": "red"
+   }
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "head": [
+    "Zusammen",
+    "1.103 €"
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_crossed",
+   "tone": "red",
+   "icons": [
+    {
+     "e": "🏦",
+     "label": "650 €",
+     "tone": "red"
+    },
+    {
+     "e": "📉",
+     "label": "333 €",
+     "tone": "red"
+    },
+    {
+     "e": "🔧",
+     "label": "120 €",
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "head": [
+    "900 € rein, 1.103 € raus",
+    "Minus 203 €"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_explain",
+   "tone": "red",
+   "big": {
+    "value": "−203 €",
+    "label": "jeden Monat",
+    "tone": "red"
+   }
+  },
+  {
+   "line": 8,
+   "word": 4,
+   "head": [
+    "Aber:",
+    "Tilgung"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_up",
+   "tone": "green",
+   "icons": [
+    {
+     "e": "💶",
+     "label": "ist nicht weg",
+     "tone": "green"
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "head": [
+    "Aber:",
+    "Tilgung"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_talk",
+   "tone": "green",
+   "big": {
+    "value": "−333 €",
+    "label": "Schulden jeden Monat",
+    "tone": "green"
+   }
+  },
+  {
+   "line": 10,
+   "word": 0,
+   "head": [
+    "Ist das Minus",
+    "okay?"
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_talk",
+   "bulle": "bulle_talk"
+  },
+  {
+   "line": 11,
+   "word": 0,
+   "head": [
+    "Nur mit",
+    "Reserve"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_you",
+   "icons": [
+    {
+     "e": "🏚️",
+     "label": "Leerstand",
+     "tone": "red"
+    },
+    {
+     "e": "🔧",
+     "label": "Reparaturen",
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "word": 0,
+   "head": [
+    "Vor dem Kauf rechnen",
+    "immoevaluator.de"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_you",
+   "tone": "blue",
+   "icons": [
+    {
+     "e": "🧮",
+     "label": "kostenlos rechnen",
+     "tone": "blue"
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "word": 8,
+   "head": [
+    "Kommentiere",
+    "„Rechner“"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_point",
+   "tone": "gold",
+   "icons": [
+    {
+     "e": "💬",
+     "label": "RECHNER",
+     "tone": "gold"
+    }
+   ]
+  }
+ ],
+ "note": "Beispiel: 200.000 € Kredit, 3,9 % Zins · keine Steuerberatung",
+ "musicSrc": "music_story_tension.mp3",
+ "music": 0.06,
+ "musicStart": 0
+}

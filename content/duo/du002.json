@@ -1,0 +1,1244 @@
+{
+ "audio": "vo/du002.mp3",
+ "musicSrc": "music_story_tension.mp3",
+ "music": 0.06,
+ "musicStart": 0,
+ "note": "Beispiel: 200.000 € Kredit, 3,9 % Zins · keine Steuerberatung",
+ "end": 59.41,
+ "words": [
+  {
+   "w": "Mein",
+   "s": 0.005,
+   "e": 0.131,
+   "who": "bagger"
+  },
+  {
+   "w": "Mieter",
+   "s": 0.141,
+   "e": 0.387,
+   "who": "bagger"
+  },
+  {
+   "w": "zahlt",
+   "s": 0.4,
+   "e": 0.589,
+   "who": "bagger"
+  },
+  {
+   "w": "mir",
+   "s": 0.598,
+   "e": 0.718,
+   "who": "bagger"
+  },
+  {
+   "w": "900 €",
+   "s": 0.689,
+   "e": 1.621,
+   "who": "bagger"
+  },
+  {
+   "w": "im",
+   "s": 1.645,
+   "e": 1.765,
+   "who": "bagger"
+  },
+  {
+   "w": "Monat,",
+   "s": 1.766,
+   "e": 2.188,
+   "who": "bagger"
+  },
+  {
+   "w": "und",
+   "s": 2.216,
+   "e": 2.433,
+   "who": "bagger"
+  },
+  {
+   "w": "ich",
+   "s": 2.441,
+   "e": 2.561,
+   "who": "bagger"
+  },
+  {
+   "w": "zahl",
+   "s": 2.516,
+   "e": 2.636,
+   "who": "bagger"
+  },
+  {
+   "w": "trotzdem",
+   "s": 2.617,
+   "e": 2.936,
+   "who": "bagger"
+  },
+  {
+   "w": "203 €",
+   "s": 2.948,
+   "e": 4.489,
+   "who": "bagger"
+  },
+  {
+   "w": "drauf?",
+   "s": 4.499,
+   "e": 4.655,
+   "who": "bagger"
+  },
+  {
+   "w": "Ganz",
+   "s": 5.115,
+   "e": 5.246,
+   "who": "bulle"
+  },
+  {
+   "w": "normal.",
+   "s": 5.262,
+   "e": 6.13,
+   "who": "bulle"
+  },
+  {
+   "w": "Die",
+   "s": 6.146,
+   "e": 6.292,
+   "who": "bulle"
+  },
+  {
+   "w": "Miete",
+   "s": 6.306,
+   "e": 6.535,
+   "who": "bulle"
+  },
+  {
+   "w": "ist",
+   "s": 6.55,
+   "e": 6.673,
+   "who": "bulle"
+  },
+  {
+   "w": "nämlich",
+   "s": 6.68,
+   "e": 6.848,
+   "who": "bulle"
+  },
+  {
+   "w": "nicht",
+   "s": 6.867,
+   "e": 7.171,
+   "who": "bulle"
+  },
+  {
+   "w": "dein",
+   "s": 7.189,
+   "e": 7.413,
+   "who": "bulle"
+  },
+  {
+   "w": "Gewinn.",
+   "s": 7.431,
+   "e": 8.125,
+   "who": "bulle"
+  },
+  {
+   "w": "Davon",
+   "s": 8.145,
+   "e": 8.444,
+   "who": "bulle"
+  },
+  {
+   "w": "gehen",
+   "s": 8.451,
+   "e": 8.587,
+   "who": "bulle"
+  },
+  {
+   "w": "drei",
+   "s": 8.603,
+   "e": 8.804,
+   "who": "bulle"
+  },
+  {
+   "w": "Dinge",
+   "s": 8.818,
+   "e": 9.041,
+   "who": "bulle"
+  },
+  {
+   "w": "ab.",
+   "s": 9.053,
+   "e": 9.173,
+   "who": "bulle"
+  },
+  {
+   "w": "Und",
+   "s": 9.422,
+   "e": 9.542,
+   "who": "bagger"
+  },
+  {
+   "w": "welche?",
+   "s": 9.542,
+   "e": 9.77,
+   "who": "bagger"
+  },
+  {
+   "w": "Nummer",
+   "s": 10.339,
+   "e": 10.459,
+   "who": "bulle"
+  },
+  {
+   "w": "eins:",
+   "s": 10.464,
+   "e": 10.584,
+   "who": "bulle"
+  },
+  {
+   "w": "die",
+   "s": 10.589,
+   "e": 10.72,
+   "who": "bulle"
+  },
+  {
+   "w": "Zinsen.",
+   "s": 10.734,
+   "e": 11.441,
+   "who": "bulle"
+  },
+  {
+   "w": "Zum",
+   "s": 11.459,
+   "e": 11.615,
+   "who": "bulle"
+  },
+  {
+   "w": "Beispiel",
+   "s": 11.632,
+   "e": 12.432,
+   "who": "bulle"
+  },
+  {
+   "w": "200.000 €",
+   "s": 12.439,
+   "e": 13.583,
+   "who": "bulle"
+  },
+  {
+   "w": "Kredit",
+   "s": 13.603,
+   "e": 13.803,
+   "who": "bulle"
+  },
+  {
+   "w": "zu",
+   "s": 13.819,
+   "e": 13.939,
+   "who": "bulle"
+  },
+  {
+   "w": "3,9 %.",
+   "s": 13.925,
+   "e": 15.57,
+   "who": "bulle"
+  },
+  {
+   "w": "Das",
+   "s": 15.581,
+   "e": 16.377,
+   "who": "bulle"
+  },
+  {
+   "w": "sind",
+   "s": 16.398,
+   "e": 16.644,
+   "who": "bulle"
+  },
+  {
+   "w": "650 €",
+   "s": 16.654,
+   "e": 18.276,
+   "who": "bulle"
+  },
+  {
+   "w": "im",
+   "s": 18.289,
+   "e": 18.409,
+   "who": "bulle"
+  },
+  {
+   "w": "Monat",
+   "s": 18.378,
+   "e": 18.498,
+   "who": "bulle"
+  },
+  {
+   "w": "für",
+   "s": 18.501,
+   "e": 18.621,
+   "who": "bulle"
+  },
+  {
+   "w": "die",
+   "s": 18.556,
+   "e": 18.676,
+   "who": "bulle"
+  },
+  {
+   "w": "Bank.",
+   "s": 18.636,
+   "e": 18.756,
+   "who": "bulle"
+  },
+  {
+   "w": "650 €",
+   "s": 19.152,
+   "e": 20.682,
+   "who": "bagger"
+  },
+  {
+   "w": "nur",
+   "s": 20.691,
+   "e": 20.811,
+   "who": "bagger"
+  },
+  {
+   "w": "für",
+   "s": 20.814,
+   "e": 20.936,
+   "who": "bagger"
+  },
+  {
+   "w": "Zinsen?",
+   "s": 20.95,
+   "e": 21.207,
+   "who": "bagger"
+  },
+  {
+   "w": "Nummer",
+   "s": 21.544,
+   "e": 21.664,
+   "who": "bulle"
+  },
+  {
+   "w": "zwei:",
+   "s": 21.616,
+   "e": 21.736,
+   "who": "bulle"
+  },
+  {
+   "w": "die",
+   "s": 21.689,
+   "e": 22.565,
+   "who": "bulle"
+  },
+  {
+   "w": "Tilgung.",
+   "s": 22.571,
+   "e": 22.781,
+   "who": "bulle"
+  },
+  {
+   "w": "Bei",
+   "s": 22.794,
+   "e": 22.914,
+   "who": "bulle"
+  },
+  {
+   "w": "2 %",
+   "s": 22.927,
+   "e": 23.923,
+   "who": "bulle"
+  },
+  {
+   "w": "im",
+   "s": 23.969,
+   "e": 24.498,
+   "who": "bulle"
+  },
+  {
+   "w": "Jahr",
+   "s": 24.521,
+   "e": 24.743,
+   "who": "bulle"
+  },
+  {
+   "w": "sind",
+   "s": 24.752,
+   "e": 24.872,
+   "who": "bulle"
+  },
+  {
+   "w": "das",
+   "s": 24.872,
+   "e": 24.992,
+   "who": "bulle"
+  },
+  {
+   "w": "rund",
+   "s": 24.973,
+   "e": 25.106,
+   "who": "bulle"
+  },
+  {
+   "w": "333 €",
+   "s": 25.117,
+   "e": 27.109,
+   "who": "bulle"
+  },
+  {
+   "w": "im",
+   "s": 27.12,
+   "e": 27.24,
+   "who": "bulle"
+  },
+  {
+   "w": "Monat.",
+   "s": 27.197,
+   "e": 27.376,
+   "who": "bulle"
+  },
+  {
+   "w": "Und",
+   "s": 27.587,
+   "e": 27.707,
+   "who": "bulle"
+  },
+  {
+   "w": "Nummer",
+   "s": 27.656,
+   "e": 27.785,
+   "who": "bulle"
+  },
+  {
+   "w": "drei:",
+   "s": 27.792,
+   "e": 28.641,
+   "who": "bulle"
+  },
+  {
+   "w": "Verwaltung",
+   "s": 28.657,
+   "e": 29.153,
+   "who": "bulle"
+  },
+  {
+   "w": "und",
+   "s": 29.168,
+   "e": 29.538,
+   "who": "bulle"
+  },
+  {
+   "w": "Rücklage.",
+   "s": 29.582,
+   "e": 30.07,
+   "who": "bulle"
+  },
+  {
+   "w": "Das",
+   "s": 30.086,
+   "e": 30.72,
+   "who": "bulle"
+  },
+  {
+   "w": "darfst",
+   "s": 30.742,
+   "e": 31.079,
+   "who": "bulle"
+  },
+  {
+   "w": "du",
+   "s": 31.093,
+   "e": 31.213,
+   "who": "bulle"
+  },
+  {
+   "w": "nicht",
+   "s": 31.184,
+   "e": 31.334,
+   "who": "bulle"
+  },
+  {
+   "w": "auf",
+   "s": 31.339,
+   "e": 31.459,
+   "who": "bulle"
+  },
+  {
+   "w": "den",
+   "s": 31.39,
+   "e": 31.51,
+   "who": "bulle"
+  },
+  {
+   "w": "Mieter",
+   "s": 31.471,
+   "e": 31.693,
+   "who": "bulle"
+  },
+  {
+   "w": "umlegen.",
+   "s": 31.704,
+   "e": 31.97,
+   "who": "bulle"
+  },
+  {
+   "w": "Hier",
+   "s": 31.982,
+   "e": 32.135,
+   "who": "bulle"
+  },
+  {
+   "w": "etwa",
+   "s": 32.148,
+   "e": 32.301,
+   "who": "bulle"
+  },
+  {
+   "w": "120 €.",
+   "s": 32.313,
+   "e": 33.934,
+   "who": "bulle"
+  },
+  {
+   "w": "Also",
+   "s": 34.348,
+   "e": 34.468,
+   "who": "bagger"
+  },
+  {
+   "w": "gehen",
+   "s": 34.463,
+   "e": 34.59,
+   "who": "bagger"
+  },
+  {
+   "w": "1.103 €",
+   "s": 34.597,
+   "e": 36.403,
+   "who": "bagger"
+  },
+  {
+   "w": "raus,",
+   "s": 36.422,
+   "e": 36.653,
+   "who": "bagger"
+  },
+  {
+   "w": "und",
+   "s": 36.666,
+   "e": 36.786,
+   "who": "bagger"
+  },
+  {
+   "w": "nur",
+   "s": 36.793,
+   "e": 36.96,
+   "who": "bagger"
+  },
+  {
+   "w": "900 €",
+   "s": 36.983,
+   "e": 37.822,
+   "who": "bagger"
+  },
+  {
+   "w": "kommen",
+   "s": 37.828,
+   "e": 38.006,
+   "who": "bagger"
+  },
+  {
+   "w": "rein?",
+   "s": 38.02,
+   "e": 38.197,
+   "who": "bagger"
+  },
+  {
+   "w": "Genau.",
+   "s": 38.663,
+   "e": 38.827,
+   "who": "bulle"
+  },
+  {
+   "w": "Dir",
+   "s": 38.837,
+   "e": 39.367,
+   "who": "bulle"
+  },
+  {
+   "w": "fehlen",
+   "s": 39.376,
+   "e": 39.587,
+   "who": "bulle"
+  },
+  {
+   "w": "203 €.",
+   "s": 39.599,
+   "e": 41.578,
+   "who": "bulle"
+  },
+  {
+   "w": "Aber:",
+   "s": 41.61,
+   "e": 41.897,
+   "who": "bulle"
+  },
+  {
+   "w": "Die",
+   "s": 41.909,
+   "e": 42.029,
+   "who": "bulle"
+  },
+  {
+   "w": "Tilgung",
+   "s": 42.024,
+   "e": 42.278,
+   "who": "bulle"
+  },
+  {
+   "w": "ist",
+   "s": 42.289,
+   "e": 42.409,
+   "who": "bulle"
+  },
+  {
+   "w": "nicht",
+   "s": 42.374,
+   "e": 42.508,
+   "who": "bulle"
+  },
+  {
+   "w": "weg.",
+   "s": 42.522,
+   "e": 42.651,
+   "who": "bulle"
+  },
+  {
+   "w": "Dein",
+   "s": 42.947,
+   "e": 43.067,
+   "who": "bulle"
+  },
+  {
+   "w": "Kredit",
+   "s": 43.035,
+   "e": 43.212,
+   "who": "bulle"
+  },
+  {
+   "w": "sinkt",
+   "s": 43.222,
+   "e": 43.403,
+   "who": "bulle"
+  },
+  {
+   "w": "jeden",
+   "s": 43.419,
+   "e": 43.665,
+   "who": "bulle"
+  },
+  {
+   "w": "Monat",
+   "s": 43.681,
+   "e": 43.801,
+   "who": "bulle"
+  },
+  {
+   "w": "um",
+   "s": 43.797,
+   "e": 43.917,
+   "who": "bulle"
+  },
+  {
+   "w": "333 €.",
+   "s": 43.838,
+   "e": 46.658,
+   "who": "bulle"
+  },
+  {
+   "w": "Das",
+   "s": 46.669,
+   "e": 46.789,
+   "who": "bulle"
+  },
+  {
+   "w": "ist",
+   "s": 46.778,
+   "e": 46.959,
+   "who": "bulle"
+  },
+  {
+   "w": "mehr,",
+   "s": 46.966,
+   "e": 47.101,
+   "who": "bulle"
+  },
+  {
+   "w": "als",
+   "s": 47.119,
+   "e": 47.244,
+   "who": "bulle"
+  },
+  {
+   "w": "du",
+   "s": 47.255,
+   "e": 47.375,
+   "who": "bulle"
+  },
+  {
+   "w": "drauflegst.",
+   "s": 47.331,
+   "e": 47.698,
+   "who": "bulle"
+  },
+  {
+   "w": "Dann",
+   "s": 48.017,
+   "e": 48.146,
+   "who": "bagger"
+  },
+  {
+   "w": "ist",
+   "s": 48.156,
+   "e": 48.276,
+   "who": "bagger"
+  },
+  {
+   "w": "das",
+   "s": 48.258,
+   "e": 48.384,
+   "who": "bagger"
+  },
+  {
+   "w": "Minus",
+   "s": 48.403,
+   "e": 48.779,
+   "who": "bagger"
+  },
+  {
+   "w": "gar",
+   "s": 48.797,
+   "e": 48.917,
+   "who": "bagger"
+  },
+  {
+   "w": "nicht",
+   "s": 48.916,
+   "e": 49.066,
+   "who": "bagger"
+  },
+  {
+   "w": "schlimm?",
+   "s": 49.076,
+   "e": 49.306,
+   "who": "bagger"
+  },
+  {
+   "w": "Nur,",
+   "s": 49.79,
+   "e": 49.952,
+   "who": "bulle"
+  },
+  {
+   "w": "wenn",
+   "s": 49.968,
+   "e": 50.134,
+   "who": "bulle"
+  },
+  {
+   "w": "du",
+   "s": 50.148,
+   "e": 50.268,
+   "who": "bulle"
+  },
+  {
+   "w": "es",
+   "s": 50.248,
+   "e": 50.368,
+   "who": "bulle"
+  },
+  {
+   "w": "dir",
+   "s": 50.345,
+   "e": 50.465,
+   "who": "bulle"
+  },
+  {
+   "w": "leisten",
+   "s": 50.428,
+   "e": 50.734,
+   "who": "bulle"
+  },
+  {
+   "w": "kannst.",
+   "s": 50.751,
+   "e": 51.131,
+   "who": "bulle"
+  },
+  {
+   "w": "Auch",
+   "s": 51.546,
+   "e": 51.676,
+   "who": "bulle"
+  },
+  {
+   "w": "bei",
+   "s": 51.69,
+   "e": 51.852,
+   "who": "bulle"
+  },
+  {
+   "w": "Leerstand",
+   "s": 51.868,
+   "e": 52.294,
+   "who": "bulle"
+  },
+  {
+   "w": "oder",
+   "s": 52.311,
+   "e": 52.551,
+   "who": "bulle"
+  },
+  {
+   "w": "Reparaturen.",
+   "s": 52.57,
+   "e": 53.232,
+   "who": "bulle"
+  },
+  {
+   "w": "Rechne",
+   "s": 53.464,
+   "e": 53.727,
+   "who": "bulle"
+  },
+  {
+   "w": "es",
+   "s": 53.74,
+   "e": 53.86,
+   "who": "bulle"
+  },
+  {
+   "w": "vor",
+   "s": 53.847,
+   "e": 53.967,
+   "who": "bulle"
+  },
+  {
+   "w": "dem",
+   "s": 53.968,
+   "e": 54.088,
+   "who": "bulle"
+  },
+  {
+   "w": "Kauf",
+   "s": 54.065,
+   "e": 54.243,
+   "who": "bulle"
+  },
+  {
+   "w": "durch,",
+   "s": 54.259,
+   "e": 54.543,
+   "who": "bulle"
+  },
+  {
+   "w": "mit",
+   "s": 54.562,
+   "e": 54.797,
+   "who": "bulle"
+  },
+  {
+   "w": "immoevaluator.de.",
+   "s": 54.84,
+   "e": 57.471,
+   "who": "bulle"
+  },
+  {
+   "w": "Schreib",
+   "s": 57.483,
+   "e": 57.77,
+   "who": "bulle"
+  },
+  {
+   "w": "RECHNER",
+   "s": 57.786,
+   "e": 58.12,
+   "who": "bulle"
+  },
+  {
+   "w": "in",
+   "s": 58.131,
+   "e": 58.251,
+   "who": "bulle"
+  },
+  {
+   "w": "die",
+   "s": 58.189,
+   "e": 58.309,
+   "who": "bulle"
+  },
+  {
+   "w": "Kommentare.",
+   "s": 58.258,
+   "e": 58.455,
+   "who": "bulle"
+  }
+ ],
+ "beats": [
+  {
+   "head": [
+    "900 € Miete, ich zahl",
+    "drauf?"
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_crossed",
+   "t": 0
+  },
+  {
+   "head": [
+    "900 € Miete, ich zahl",
+    "drauf?"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_crossed",
+   "big": {
+    "value": "−203 €",
+    "label": "jeden Monat",
+    "tone": "red"
+   },
+   "t": 2.166
+  },
+  {
+   "head": [
+    "900 € Miete, ich zahl",
+    "drauf?"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_explain",
+   "big": {
+    "value": "−203 €",
+    "label": "jeden Monat",
+    "tone": "red"
+   },
+   "t": 5.065
+  },
+  {
+   "head": [
+    "Das geht von der",
+    "Miete ab"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_you",
+   "icons": [
+    {
+     "e": "🏦",
+     "label": "Zinsen",
+     "tone": "red"
+    },
+    {
+     "e": "📉",
+     "label": "Tilgung",
+     "tone": "red"
+    },
+    {
+     "e": "🔧",
+     "label": "Kosten",
+     "tone": "red"
+    }
+   ],
+   "t": 8.095
+  },
+  {
+   "head": [
+    "Das geht von der",
+    "Miete ab"
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_think",
+   "bulle": "bulle_crossed",
+   "icons": [
+    {
+     "e": "🏦",
+     "label": "Zinsen",
+     "tone": "red"
+    },
+    {
+     "e": "📉",
+     "label": "Tilgung",
+     "tone": "red"
+    },
+    {
+     "e": "🔧",
+     "label": "Kosten",
+     "tone": "red"
+    }
+   ],
+   "t": 9.372
+  },
+  {
+   "head": [
+    "Nummer 1",
+    "Zinsen"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_point",
+   "icons": [
+    {
+     "e": "🏦",
+     "label": "200.000 € zu 3,9 %",
+     "tone": "red"
+    }
+   ],
+   "t": 10.289
+  },
+  {
+   "head": [
+    "Nummer 1",
+    "Zinsen"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_explain",
+   "big": {
+    "value": "650 €",
+    "label": "im Monat für die Bank",
+    "tone": "red"
+   },
+   "t": 16.604
+  },
+  {
+   "head": [
+    "Nummer 1",
+    "Zinsen"
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_think",
+   "bulle": "bulle_explain",
+   "big": {
+    "value": "650 €",
+    "label": "im Monat für die Bank",
+    "tone": "red"
+   },
+   "t": 19.102
+  },
+  {
+   "head": [
+    "Nummer 2",
+    "Tilgung"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_talk",
+   "icons": [
+    {
+     "e": "📉",
+     "label": "2 % im Jahr",
+     "tone": "red"
+    }
+   ],
+   "t": 21.494
+  },
+  {
+   "head": [
+    "Nummer 2",
+    "Tilgung"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_explain",
+   "big": {
+    "value": "333 €",
+    "label": "im Monat an die Bank",
+    "tone": "red"
+   },
+   "t": 25.067
+  },
+  {
+   "head": [
+    "Nummer 3",
+    "Verwaltung + Rücklage"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_point",
+   "icons": [
+    {
+     "e": "🏢",
+     "label": "Verwaltung",
+     "tone": "red"
+    },
+    {
+     "e": "🔧",
+     "label": "Rücklage",
+     "tone": "red"
+    }
+   ],
+   "t": 27.537
+  },
+  {
+   "head": [
+    "Nummer 3",
+    "Verwaltung + Rücklage"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_down",
+   "big": {
+    "value": "120 €",
+    "label": "nicht umlagefähig",
+    "tone": "red"
+   },
+   "t": 32.263
+  },
+  {
+   "head": [
+    "Zusammen",
+    "1.103 €"
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_crossed",
+   "tone": "red",
+   "icons": [
+    {
+     "e": "🏦",
+     "label": "650 €",
+     "tone": "red"
+    },
+    {
+     "e": "📉",
+     "label": "333 €",
+     "tone": "red"
+    },
+    {
+     "e": "🔧",
+     "label": "120 €",
+     "tone": "red"
+    }
+   ],
+   "t": 34.298
+  },
+  {
+   "head": [
+    "900 € rein, 1.103 € raus",
+    "Minus 203 €"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_explain",
+   "tone": "red",
+   "big": {
+    "value": "−203 €",
+    "label": "jeden Monat",
+    "tone": "red"
+   },
+   "t": 38.613
+  },
+  {
+   "head": [
+    "Aber:",
+    "Tilgung"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_up",
+   "tone": "green",
+   "icons": [
+    {
+     "e": "💶",
+     "label": "ist nicht weg",
+     "tone": "green"
+    }
+   ],
+   "t": 41.56
+  },
+  {
+   "head": [
+    "Aber:",
+    "Tilgung"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_talk",
+   "tone": "green",
+   "big": {
+    "value": "−333 €",
+    "label": "Schulden jeden Monat",
+    "tone": "green"
+   },
+   "t": 42.897
+  },
+  {
+   "head": [
+    "Ist das Minus",
+    "okay?"
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_talk",
+   "bulle": "bulle_talk",
+   "t": 47.967
+  },
+  {
+   "head": [
+    "Nur mit",
+    "Reserve"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_you",
+   "icons": [
+    {
+     "e": "🏚️",
+     "label": "Leerstand",
+     "tone": "red"
+    },
+    {
+     "e": "🔧",
+     "label": "Reparaturen",
+     "tone": "red"
+    }
+   ],
+   "t": 49.74
+  },
+  {
+   "head": [
+    "Vor dem Kauf rechnen",
+    "immoevaluator.de"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_you",
+   "tone": "blue",
+   "icons": [
+    {
+     "e": "🧮",
+     "label": "kostenlos rechnen",
+     "tone": "blue"
+    }
+   ],
+   "t": 53.414
+  },
+  {
+   "head": [
+    "Kommentiere",
+    "„Rechner“"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_point",
+   "tone": "gold",
+   "icons": [
+    {
+     "e": "💬",
+     "label": "RECHNER",
+     "tone": "gold"
+    }
+   ],
+   "t": 57.433
+  }
+ ]
+}

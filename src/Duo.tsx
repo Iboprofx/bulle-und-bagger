@@ -150,7 +150,7 @@ export const Duo: React.FC<DuoProps> = (p) => {
     const txt = word.w.replace(/[.,:;!]+$/, '').toUpperCase();
     const fs = Math.min(92, Math.floor(1250 / Math.max(5, txt.length)));
     const pc = spring({frame: sinceW, fps, config: {damping: 10, stiffness: 280}});
-    const x = Math.max(60 + txt.length * fs * 0.22, Math.min(1020 - txt.length * fs * 0.22, sx));
+    const x = Math.max(60 + txt.length * fs * 0.3, Math.min(1020 - txt.length * fs * 0.3, sx));
     const y = Math.max(960, Math.min(1500, sy));
     cap = <div style={{position: 'absolute', left: x, top: y, transform: `translate(-50%,-50%) skewX(-9deg) scale(${0.8 + 0.2 * pc})`, fontFamily: OSWALD, fontSize: fs, color: '#111', whiteSpace: 'nowrap', letterSpacing: 1, textShadow: '0 0 18px rgba(255,255,255,0.9), 0 0 6px rgba(255,255,255,0.9)'}}>{txt}</div>;
   }
