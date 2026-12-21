@@ -1,0 +1,478 @@
+{
+ "lines": [
+  {
+   "who": "bagger",
+   "text": "Meine Wohnung bringt 840 € Miete. Warum bleiben mir davon nur 694 € übrig?"
+  },
+  {
+   "who": "bulle",
+   "text": "Ganz normal. Das sind die drei Kosten, die dir beim Kauf keiner sagt."
+  },
+  {
+   "who": "bagger",
+   "text": "Und welche sind das?"
+  },
+  {
+   "who": "bulle",
+   "text": "Nummer eins: das Hausgeld. Verwaltung und Rücklage darfst du nicht auf den Mieter umlegen. Hier 70 €."
+  },
+  {
+   "who": "bagger",
+   "text": "70 € jeden Monat, obwohl ich vermiete?"
+  },
+  {
+   "who": "bulle",
+   "text": "Nummer zwei: Leerstand. Zieht der Mieter aus, fehlt oft ein Monat Miete. Etwa alle vier Jahre."
+  },
+  {
+   "who": "bulle",
+   "text": "Auf den Monat gerechnet sind das rund 18 €."
+  },
+  {
+   "who": "bulle",
+   "text": "Und Nummer drei: Reparaturen in deiner Wohnung. Bad, Boden, Therme. Etwa 10 € pro Quadratmeter im Jahr."
+  },
+  {
+   "who": "bagger",
+   "text": "Bei 70 Quadratmetern?"
+  },
+  {
+   "who": "bulle",
+   "text": "Sind das 700 € im Jahr, also rund 58 € im Monat. Zusammen fehlen dir 146 €."
+  },
+  {
+   "who": "bagger",
+   "text": "Und das Geld ist dann einfach weg?"
+  },
+  {
+   "who": "bulle",
+   "text": "Nicht ganz. Verwaltung und Reparaturen sind Werbungskosten. Die senken deine Steuer."
+  },
+  {
+   "who": "bulle",
+   "text": "Wichtig ist nur: Rechne sie vor dem Kauf ein, sonst kaufst du zu teuer."
+  },
+  {
+   "who": "bagger",
+   "text": "Und wie rechne ich das für meine Wohnung?"
+  },
+  {
+   "who": "bulle",
+   "text": "Mit immoevaluator.de. Schreib RECHNER in die Kommentare."
+  }
+ ],
+ "beats": [
+  {
+   "line": 0,
+   "word": 0,
+   "head": [
+    "840 € Miete, nur 694 €",
+    "übrig?"
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_crossed"
+  },
+  {
+   "line": 0,
+   "word": 5,
+   "head": [
+    "840 € Miete, nur 694 €",
+    "übrig?"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_crossed",
+   "big": {
+    "value": "−146 €",
+    "label": "jeden Monat weg",
+    "tone": "red"
+   }
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "head": [
+    "840 € Miete, nur 694 €",
+    "übrig?"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_explain",
+   "big": {
+    "value": "−146 €",
+    "label": "jeden Monat weg",
+    "tone": "red"
+   }
+  },
+  {
+   "line": 1,
+   "word": 5,
+   "head": [
+    "3 Kosten, die dir",
+    "keiner sagt"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_you",
+   "icons": [
+    {
+     "e": "🏢",
+     "label": "Hausgeld",
+     "tone": "red"
+    },
+    {
+     "e": "🏚️",
+     "label": "Leerstand",
+     "tone": "red"
+    },
+    {
+     "e": "🔧",
+     "label": "Reparaturen",
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "head": [
+    "3 Kosten, die dir",
+    "keiner sagt"
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_think",
+   "bulle": "bulle_crossed",
+   "icons": [
+    {
+     "e": "🏢",
+     "label": "Hausgeld",
+     "tone": "red"
+    },
+    {
+     "e": "🏚️",
+     "label": "Leerstand",
+     "tone": "red"
+    },
+    {
+     "e": "🔧",
+     "label": "Reparaturen",
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "head": [
+    "Nummer 1",
+    "Hausgeld"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_point",
+   "icons": [
+    {
+     "e": "🏢",
+     "label": "Verwaltung",
+     "tone": "red"
+    },
+    {
+     "e": "🐷",
+     "label": "Rücklage",
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "word": 14,
+   "head": [
+    "Nummer 1",
+    "Hausgeld"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_explain",
+   "big": {
+    "value": "70 €",
+    "label": "im Monat, nicht umlagefähig",
+    "tone": "red"
+   }
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "head": [
+    "Nummer 1",
+    "Hausgeld"
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_explain",
+   "big": {
+    "value": "70 €",
+    "label": "im Monat, nicht umlagefähig",
+    "tone": "red"
+   }
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "head": [
+    "Nummer 2",
+    "Leerstand"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_talk",
+   "icons": [
+    {
+     "e": "🏚️",
+     "label": "1 Monat alle 4 Jahre",
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "head": [
+    "Nummer 2",
+    "Leerstand"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_explain",
+   "big": {
+    "value": "18 €",
+    "label": "im Monat",
+    "tone": "red"
+   }
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "head": [
+    "Nummer 3",
+    "Reparaturen"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_point",
+   "icons": [
+    {
+     "e": "🛁",
+     "label": "Bad",
+     "tone": "red"
+    },
+    {
+     "e": "🔧",
+     "label": "Boden, Therme",
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "word": 10,
+   "head": [
+    "Nummer 3",
+    "Reparaturen"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_explain",
+   "icons": [
+    {
+     "e": "📐",
+     "label": "10 € pro m² im Jahr",
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "head": [
+    "Nummer 3",
+    "Reparaturen"
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_talk",
+   "bulle": "bulle_explain",
+   "icons": [
+    {
+     "e": "📐",
+     "label": "70 m²",
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "head": [
+    "Nummer 3",
+    "Reparaturen"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_explain",
+   "big": {
+    "value": "58 €",
+    "label": "im Monat",
+    "tone": "red"
+   }
+  },
+  {
+   "line": 9,
+   "word": 10,
+   "head": [
+    "Zusammen",
+    "146 €"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_down",
+   "tone": "red",
+   "icons": [
+    {
+     "e": "🏢",
+     "label": "70 €",
+     "tone": "red"
+    },
+    {
+     "e": "🏚️",
+     "label": "18 €",
+     "tone": "red"
+    },
+    {
+     "e": "🔧",
+     "label": "58 €",
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "word": 0,
+   "head": [
+    "Ist das Geld",
+    "weg?"
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_crossed"
+  },
+  {
+   "line": 11,
+   "word": 0,
+   "head": [
+    "Aber:",
+    "Werbungskosten"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_up",
+   "tone": "green",
+   "icons": [
+    {
+     "e": "🧾",
+     "label": "Verwaltung + Reparaturen",
+     "tone": "green"
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "word": 7,
+   "head": [
+    "Aber:",
+    "Steuer sinkt"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_talk",
+   "tone": "green",
+   "icons": [
+    {
+     "e": "💶",
+     "label": "senkt deine Steuer",
+     "tone": "green"
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "word": 0,
+   "head": [
+    "Vor dem Kauf",
+    "einrechnen"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_you",
+   "icons": [
+    {
+     "e": "⚠️",
+     "label": "sonst zu teuer gekauft",
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "word": 0,
+   "head": [
+    "Und bei meiner",
+    "Wohnung?"
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_talk",
+   "bulle": "bulle_talk"
+  },
+  {
+   "line": 14,
+   "word": 0,
+   "head": [
+    "Vor dem Kauf rechnen",
+    "immoevaluator.de"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_you",
+   "tone": "blue",
+   "icons": [
+    {
+     "e": "🧮",
+     "label": "kostenlos rechnen",
+     "tone": "blue"
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "word": 2,
+   "head": [
+    "Kommentiere",
+    "„Rechner“"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_point",
+   "tone": "gold",
+   "icons": [
+    {
+     "e": "💬",
+     "label": "RECHNER",
+     "tone": "gold"
+    }
+   ]
+  }
+ ],
+ "note": "Beispiel: 70 m², 840 € Kaltmiete, Annahmen · keine Steuerberatung",
+ "musicSrc": "music_story_tension.mp3",
+ "music": 0.06,
+ "musicStart": 0
+}

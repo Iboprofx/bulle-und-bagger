@@ -1,0 +1,1328 @@
+{
+ "audio": "vo/du003.mp3",
+ "musicSrc": "music_story_tension.mp3",
+ "music": 0.06,
+ "musicStart": 0,
+ "note": "Beispiel: 70 m², 840 € Kaltmiete, Annahmen · keine Steuerberatung",
+ "end": 60.53,
+ "words": [
+  {
+   "w": "Meine",
+   "s": 0.003,
+   "e": 0.123,
+   "who": "bagger"
+  },
+  {
+   "w": "Wohnung",
+   "s": 0.104,
+   "e": 0.266,
+   "who": "bagger"
+  },
+  {
+   "w": "bringt",
+   "s": 0.274,
+   "e": 0.428,
+   "who": "bagger"
+  },
+  {
+   "w": "840 €",
+   "s": 0.437,
+   "e": 1.791,
+   "who": "bagger"
+  },
+  {
+   "w": "Miete.",
+   "s": 1.806,
+   "e": 2.031,
+   "who": "bagger"
+  },
+  {
+   "w": "Warum",
+   "s": 2.045,
+   "e": 2.57,
+   "who": "bagger"
+  },
+  {
+   "w": "bleiben",
+   "s": 2.579,
+   "e": 2.765,
+   "who": "bagger"
+  },
+  {
+   "w": "mir",
+   "s": 2.77,
+   "e": 2.89,
+   "who": "bagger"
+  },
+  {
+   "w": "davon",
+   "s": 2.825,
+   "e": 2.945,
+   "who": "bagger"
+  },
+  {
+   "w": "nur",
+   "s": 2.915,
+   "e": 3.035,
+   "who": "bagger"
+  },
+  {
+   "w": "694 €",
+   "s": 3.0,
+   "e": 5.024,
+   "who": "bagger"
+  },
+  {
+   "w": "übrig?",
+   "s": 5.033,
+   "e": 5.175,
+   "who": "bagger"
+  },
+  {
+   "w": "Ganz",
+   "s": 5.706,
+   "e": 5.826,
+   "who": "bulle"
+  },
+  {
+   "w": "normal.",
+   "s": 5.83,
+   "e": 6.134,
+   "who": "bulle"
+  },
+  {
+   "w": "Das",
+   "s": 6.608,
+   "e": 6.728,
+   "who": "bulle"
+  },
+  {
+   "w": "sind",
+   "s": 6.726,
+   "e": 6.846,
+   "who": "bulle"
+  },
+  {
+   "w": "die",
+   "s": 6.848,
+   "e": 6.968,
+   "who": "bulle"
+  },
+  {
+   "w": "drei",
+   "s": 6.967,
+   "e": 7.097,
+   "who": "bulle"
+  },
+  {
+   "w": "Kosten,",
+   "s": 7.109,
+   "e": 7.394,
+   "who": "bulle"
+  },
+  {
+   "w": "die",
+   "s": 7.411,
+   "e": 7.573,
+   "who": "bulle"
+  },
+  {
+   "w": "dir",
+   "s": 7.587,
+   "e": 7.707,
+   "who": "bulle"
+  },
+  {
+   "w": "beim",
+   "s": 7.687,
+   "e": 7.817,
+   "who": "bulle"
+  },
+  {
+   "w": "Kauf",
+   "s": 7.829,
+   "e": 8.014,
+   "who": "bulle"
+  },
+  {
+   "w": "keiner",
+   "s": 8.029,
+   "e": 8.295,
+   "who": "bulle"
+  },
+  {
+   "w": "sagt.",
+   "s": 8.312,
+   "e": 8.571,
+   "who": "bulle"
+  },
+  {
+   "w": "Und",
+   "s": 8.955,
+   "e": 9.075,
+   "who": "bagger"
+  },
+  {
+   "w": "welche",
+   "s": 9.056,
+   "e": 9.265,
+   "who": "bagger"
+  },
+  {
+   "w": "sind",
+   "s": 9.281,
+   "e": 9.54,
+   "who": "bagger"
+  },
+  {
+   "w": "das?",
+   "s": 9.559,
+   "e": 9.721,
+   "who": "bagger"
+  },
+  {
+   "w": "Nummer",
+   "s": 10.148,
+   "e": 10.269,
+   "who": "bulle"
+  },
+  {
+   "w": "eins:",
+   "s": 10.276,
+   "e": 11.251,
+   "who": "bulle"
+  },
+  {
+   "w": "das",
+   "s": 11.26,
+   "e": 11.387,
+   "who": "bulle"
+  },
+  {
+   "w": "Hausgeld.",
+   "s": 11.403,
+   "e": 12.376,
+   "who": "bulle"
+  },
+  {
+   "w": "Verwaltung",
+   "s": 12.39,
+   "e": 12.849,
+   "who": "bulle"
+  },
+  {
+   "w": "und",
+   "s": 12.864,
+   "e": 12.995,
+   "who": "bulle"
+  },
+  {
+   "w": "Rücklage",
+   "s": 13.009,
+   "e": 13.342,
+   "who": "bulle"
+  },
+  {
+   "w": "darfst",
+   "s": 13.355,
+   "e": 13.643,
+   "who": "bulle"
+  },
+  {
+   "w": "du",
+   "s": 13.658,
+   "e": 13.778,
+   "who": "bulle"
+  },
+  {
+   "w": "nicht",
+   "s": 13.745,
+   "e": 13.89,
+   "who": "bulle"
+  },
+  {
+   "w": "auf",
+   "s": 13.9,
+   "e": 14.02,
+   "who": "bulle"
+  },
+  {
+   "w": "den",
+   "s": 14.021,
+   "e": 14.163,
+   "who": "bulle"
+  },
+  {
+   "w": "Mieter",
+   "s": 14.176,
+   "e": 14.427,
+   "who": "bulle"
+  },
+  {
+   "w": "umlegen.",
+   "s": 14.441,
+   "e": 14.741,
+   "who": "bulle"
+  },
+  {
+   "w": "Hier",
+   "s": 14.755,
+   "e": 14.918,
+   "who": "bulle"
+  },
+  {
+   "w": "70 €.",
+   "s": 15.391,
+   "e": 16.314,
+   "who": "bulle"
+  },
+  {
+   "w": "70 €",
+   "s": 16.827,
+   "e": 17.664,
+   "who": "bagger"
+  },
+  {
+   "w": "jeden",
+   "s": 17.677,
+   "e": 18.011,
+   "who": "bagger"
+  },
+  {
+   "w": "Monat,",
+   "s": 18.036,
+   "e": 18.295,
+   "who": "bagger"
+  },
+  {
+   "w": "obwohl",
+   "s": 18.301,
+   "e": 18.474,
+   "who": "bagger"
+  },
+  {
+   "w": "ich",
+   "s": 18.491,
+   "e": 18.627,
+   "who": "bagger"
+  },
+  {
+   "w": "vermiete?",
+   "s": 18.639,
+   "e": 18.94,
+   "who": "bagger"
+  },
+  {
+   "w": "Nummer",
+   "s": 19.371,
+   "e": 19.493,
+   "who": "bulle"
+  },
+  {
+   "w": "zwei:",
+   "s": 19.499,
+   "e": 20.101,
+   "who": "bulle"
+  },
+  {
+   "w": "Leerstand.",
+   "s": 20.124,
+   "e": 21.365,
+   "who": "bulle"
+  },
+  {
+   "w": "Zieht",
+   "s": 21.394,
+   "e": 21.778,
+   "who": "bulle"
+  },
+  {
+   "w": "der",
+   "s": 21.787,
+   "e": 21.907,
+   "who": "bulle"
+  },
+  {
+   "w": "Mieter",
+   "s": 21.892,
+   "e": 22.141,
+   "who": "bulle"
+  },
+  {
+   "w": "aus,",
+   "s": 22.161,
+   "e": 22.343,
+   "who": "bulle"
+  },
+  {
+   "w": "fehlt",
+   "s": 22.613,
+   "e": 22.733,
+   "who": "bulle"
+  },
+  {
+   "w": "oft",
+   "s": 22.723,
+   "e": 22.926,
+   "who": "bulle"
+  },
+  {
+   "w": "ein",
+   "s": 22.95,
+   "e": 23.097,
+   "who": "bulle"
+  },
+  {
+   "w": "Monat",
+   "s": 23.112,
+   "e": 23.366,
+   "who": "bulle"
+  },
+  {
+   "w": "Miete.",
+   "s": 23.383,
+   "e": 23.668,
+   "who": "bulle"
+  },
+  {
+   "w": "Etwa",
+   "s": 23.687,
+   "e": 24.262,
+   "who": "bulle"
+  },
+  {
+   "w": "alle",
+   "s": 24.279,
+   "e": 24.507,
+   "who": "bulle"
+  },
+  {
+   "w": "vier",
+   "s": 24.528,
+   "e": 24.9,
+   "who": "bulle"
+  },
+  {
+   "w": "Jahre.",
+   "s": 24.914,
+   "e": 25.121,
+   "who": "bulle"
+  },
+  {
+   "w": "Auf",
+   "s": 25.45,
+   "e": 25.57,
+   "who": "bulle"
+  },
+  {
+   "w": "den",
+   "s": 25.536,
+   "e": 25.656,
+   "who": "bulle"
+  },
+  {
+   "w": "Monat",
+   "s": 25.637,
+   "e": 25.919,
+   "who": "bulle"
+  },
+  {
+   "w": "gerechnet",
+   "s": 25.938,
+   "e": 26.288,
+   "who": "bulle"
+  },
+  {
+   "w": "sind",
+   "s": 26.299,
+   "e": 26.426,
+   "who": "bulle"
+  },
+  {
+   "w": "das",
+   "s": 26.436,
+   "e": 26.556,
+   "who": "bulle"
+  },
+  {
+   "w": "rund",
+   "s": 26.54,
+   "e": 26.701,
+   "who": "bulle"
+  },
+  {
+   "w": "18 €.",
+   "s": 26.715,
+   "e": 27.537,
+   "who": "bulle"
+  },
+  {
+   "w": "Und",
+   "s": 27.846,
+   "e": 27.966,
+   "who": "bulle"
+  },
+  {
+   "w": "Nummer",
+   "s": 27.921,
+   "e": 28.082,
+   "who": "bulle"
+  },
+  {
+   "w": "drei:",
+   "s": 28.091,
+   "e": 29.329,
+   "who": "bulle"
+  },
+  {
+   "w": "Reparaturen",
+   "s": 29.344,
+   "e": 29.855,
+   "who": "bulle"
+  },
+  {
+   "w": "in",
+   "s": 29.87,
+   "e": 29.99,
+   "who": "bulle"
+  },
+  {
+   "w": "deiner",
+   "s": 29.947,
+   "e": 30.159,
+   "who": "bulle"
+  },
+  {
+   "w": "Wohnung.",
+   "s": 30.17,
+   "e": 31.009,
+   "who": "bulle"
+  },
+  {
+   "w": "Bad,",
+   "s": 31.041,
+   "e": 31.709,
+   "who": "bulle"
+  },
+  {
+   "w": "Boden,",
+   "s": 31.727,
+   "e": 32.49,
+   "who": "bulle"
+  },
+  {
+   "w": "Therme.",
+   "s": 32.507,
+   "e": 32.829,
+   "who": "bulle"
+  },
+  {
+   "w": "Etwa",
+   "s": 33.406,
+   "e": 33.615,
+   "who": "bulle"
+  },
+  {
+   "w": "10 €",
+   "s": 33.632,
+   "e": 34.261,
+   "who": "bulle"
+  },
+  {
+   "w": "pro",
+   "s": 34.282,
+   "e": 34.449,
+   "who": "bulle"
+  },
+  {
+   "w": "Quadratmeter",
+   "s": 34.464,
+   "e": 35.045,
+   "who": "bulle"
+  },
+  {
+   "w": "im",
+   "s": 35.076,
+   "e": 35.247,
+   "who": "bulle"
+  },
+  {
+   "w": "Jahr.",
+   "s": 35.261,
+   "e": 35.435,
+   "who": "bulle"
+  },
+  {
+   "w": "Bei",
+   "s": 35.808,
+   "e": 35.928,
+   "who": "bagger"
+  },
+  {
+   "w": "70",
+   "s": 35.871,
+   "e": 36.468,
+   "who": "bagger"
+  },
+  {
+   "w": "Quadratmetern?",
+   "s": 36.484,
+   "e": 37.157,
+   "who": "bagger"
+  },
+  {
+   "w": "Sind",
+   "s": 37.478,
+   "e": 37.648,
+   "who": "bulle"
+  },
+  {
+   "w": "das",
+   "s": 37.662,
+   "e": 37.782,
+   "who": "bulle"
+  },
+  {
+   "w": "700 €",
+   "s": 37.789,
+   "e": 38.813,
+   "who": "bulle"
+  },
+  {
+   "w": "im",
+   "s": 38.832,
+   "e": 38.952,
+   "who": "bulle"
+  },
+  {
+   "w": "Jahr,",
+   "s": 38.952,
+   "e": 39.072,
+   "who": "bulle"
+  },
+  {
+   "w": "also",
+   "s": 39.063,
+   "e": 39.481,
+   "who": "bulle"
+  },
+  {
+   "w": "rund",
+   "s": 39.488,
+   "e": 39.608,
+   "who": "bulle"
+  },
+  {
+   "w": "58 €",
+   "s": 39.587,
+   "e": 40.813,
+   "who": "bulle"
+  },
+  {
+   "w": "im",
+   "s": 40.83,
+   "e": 40.95,
+   "who": "bulle"
+  },
+  {
+   "w": "Monat.",
+   "s": 40.94,
+   "e": 41.367,
+   "who": "bulle"
+  },
+  {
+   "w": "Zusammen",
+   "s": 41.396,
+   "e": 41.893,
+   "who": "bulle"
+  },
+  {
+   "w": "fehlen",
+   "s": 41.902,
+   "e": 42.077,
+   "who": "bulle"
+  },
+  {
+   "w": "dir",
+   "s": 42.086,
+   "e": 42.206,
+   "who": "bulle"
+  },
+  {
+   "w": "146 €.",
+   "s": 42.183,
+   "e": 43.965,
+   "who": "bulle"
+  },
+  {
+   "w": "Und",
+   "s": 44.372,
+   "e": 44.492,
+   "who": "bagger"
+  },
+  {
+   "w": "das",
+   "s": 44.455,
+   "e": 44.581,
+   "who": "bagger"
+  },
+  {
+   "w": "Geld",
+   "s": 44.596,
+   "e": 44.8,
+   "who": "bagger"
+  },
+  {
+   "w": "ist",
+   "s": 44.817,
+   "e": 44.979,
+   "who": "bagger"
+  },
+  {
+   "w": "dann",
+   "s": 44.993,
+   "e": 45.123,
+   "who": "bagger"
+  },
+  {
+   "w": "einfach",
+   "s": 45.134,
+   "e": 45.382,
+   "who": "bagger"
+  },
+  {
+   "w": "weg?",
+   "s": 45.399,
+   "e": 45.597,
+   "who": "bagger"
+  },
+  {
+   "w": "Nicht",
+   "s": 45.978,
+   "e": 46.098,
+   "who": "bulle"
+  },
+  {
+   "w": "ganz.",
+   "s": 46.083,
+   "e": 46.268,
+   "who": "bulle"
+  },
+  {
+   "w": "Verwaltung",
+   "s": 46.922,
+   "e": 47.368,
+   "who": "bulle"
+  },
+  {
+   "w": "und",
+   "s": 47.383,
+   "e": 47.527,
+   "who": "bulle"
+  },
+  {
+   "w": "Reparaturen",
+   "s": 47.544,
+   "e": 48.147,
+   "who": "bulle"
+  },
+  {
+   "w": "sind",
+   "s": 48.16,
+   "e": 48.28,
+   "who": "bulle"
+  },
+  {
+   "w": "Werbungskosten.",
+   "s": 48.284,
+   "e": 49.106,
+   "who": "bulle"
+  },
+  {
+   "w": "Die",
+   "s": 49.419,
+   "e": 49.539,
+   "who": "bulle"
+  },
+  {
+   "w": "senken",
+   "s": 49.503,
+   "e": 49.807,
+   "who": "bulle"
+  },
+  {
+   "w": "deine",
+   "s": 49.82,
+   "e": 49.97,
+   "who": "bulle"
+  },
+  {
+   "w": "Steuer.",
+   "s": 49.982,
+   "e": 50.229,
+   "who": "bulle"
+  },
+  {
+   "w": "Wichtig",
+   "s": 50.602,
+   "e": 50.812,
+   "who": "bulle"
+  },
+  {
+   "w": "ist",
+   "s": 50.827,
+   "e": 51.007,
+   "who": "bulle"
+  },
+  {
+   "w": "nur:",
+   "s": 51.027,
+   "e": 51.207,
+   "who": "bulle"
+  },
+  {
+   "w": "Rechne",
+   "s": 51.587,
+   "e": 51.948,
+   "who": "bulle"
+  },
+  {
+   "w": "sie",
+   "s": 51.962,
+   "e": 52.082,
+   "who": "bulle"
+  },
+  {
+   "w": "vor",
+   "s": 52.065,
+   "e": 52.209,
+   "who": "bulle"
+  },
+  {
+   "w": "dem",
+   "s": 52.224,
+   "e": 52.35,
+   "who": "bulle"
+  },
+  {
+   "w": "Kauf",
+   "s": 52.365,
+   "e": 52.569,
+   "who": "bulle"
+  },
+  {
+   "w": "ein,",
+   "s": 52.592,
+   "e": 52.862,
+   "who": "bulle"
+  },
+  {
+   "w": "sonst",
+   "s": 53.221,
+   "e": 53.353,
+   "who": "bulle"
+  },
+  {
+   "w": "kaufst",
+   "s": 53.37,
+   "e": 53.845,
+   "who": "bulle"
+  },
+  {
+   "w": "du",
+   "s": 53.863,
+   "e": 53.983,
+   "who": "bulle"
+  },
+  {
+   "w": "zu",
+   "s": 53.946,
+   "e": 54.066,
+   "who": "bulle"
+  },
+  {
+   "w": "teuer.",
+   "s": 54.067,
+   "e": 54.387,
+   "who": "bulle"
+  },
+  {
+   "w": "Und",
+   "s": 54.714,
+   "e": 54.834,
+   "who": "bagger"
+  },
+  {
+   "w": "wie",
+   "s": 54.818,
+   "e": 54.98,
+   "who": "bagger"
+  },
+  {
+   "w": "rechne",
+   "s": 54.997,
+   "e": 55.301,
+   "who": "bagger"
+  },
+  {
+   "w": "ich",
+   "s": 55.313,
+   "e": 55.433,
+   "who": "bagger"
+  },
+  {
+   "w": "das",
+   "s": 55.395,
+   "e": 55.515,
+   "who": "bagger"
+  },
+  {
+   "w": "für",
+   "s": 55.516,
+   "e": 55.642,
+   "who": "bagger"
+  },
+  {
+   "w": "meine",
+   "s": 55.654,
+   "e": 55.804,
+   "who": "bagger"
+  },
+  {
+   "w": "Wohnung?",
+   "s": 55.814,
+   "e": 56.024,
+   "who": "bagger"
+  },
+  {
+   "w": "Mit",
+   "s": 56.484,
+   "e": 56.604,
+   "who": "bulle"
+  },
+  {
+   "w": "immoevaluator.de.",
+   "s": 56.574,
+   "e": 58.486,
+   "who": "bulle"
+  },
+  {
+   "w": "Schreib",
+   "s": 58.512,
+   "e": 58.99,
+   "who": "bulle"
+  },
+  {
+   "w": "RECHNER",
+   "s": 59.002,
+   "e": 59.285,
+   "who": "bulle"
+  },
+  {
+   "w": "in",
+   "s": 59.298,
+   "e": 59.418,
+   "who": "bulle"
+  },
+  {
+   "w": "die",
+   "s": 59.356,
+   "e": 59.476,
+   "who": "bulle"
+  },
+  {
+   "w": "Kommentare.",
+   "s": 59.434,
+   "e": 59.715,
+   "who": "bulle"
+  }
+ ],
+ "beats": [
+  {
+   "head": [
+    "840 € Miete, nur 694 €",
+    "übrig?"
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_crossed",
+   "t": 0
+  },
+  {
+   "head": [
+    "840 € Miete, nur 694 €",
+    "übrig?"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_crossed",
+   "big": {
+    "value": "−146 €",
+    "label": "jeden Monat weg",
+    "tone": "red"
+   },
+   "t": 1.995
+  },
+  {
+   "head": [
+    "840 € Miete, nur 694 €",
+    "übrig?"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_explain",
+   "big": {
+    "value": "−146 €",
+    "label": "jeden Monat weg",
+    "tone": "red"
+   },
+   "t": 5.656
+  },
+  {
+   "head": [
+    "3 Kosten, die dir",
+    "keiner sagt"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_you",
+   "icons": [
+    {
+     "e": "🏢",
+     "label": "Hausgeld",
+     "tone": "red"
+    },
+    {
+     "e": "🏚️",
+     "label": "Leerstand",
+     "tone": "red"
+    },
+    {
+     "e": "🔧",
+     "label": "Reparaturen",
+     "tone": "red"
+    }
+   ],
+   "t": 6.917
+  },
+  {
+   "head": [
+    "3 Kosten, die dir",
+    "keiner sagt"
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_think",
+   "bulle": "bulle_crossed",
+   "icons": [
+    {
+     "e": "🏢",
+     "label": "Hausgeld",
+     "tone": "red"
+    },
+    {
+     "e": "🏚️",
+     "label": "Leerstand",
+     "tone": "red"
+    },
+    {
+     "e": "🔧",
+     "label": "Reparaturen",
+     "tone": "red"
+    }
+   ],
+   "t": 8.905
+  },
+  {
+   "head": [
+    "Nummer 1",
+    "Hausgeld"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_point",
+   "icons": [
+    {
+     "e": "🏢",
+     "label": "Verwaltung",
+     "tone": "red"
+    },
+    {
+     "e": "🐷",
+     "label": "Rücklage",
+     "tone": "red"
+    }
+   ],
+   "t": 10.098
+  },
+  {
+   "head": [
+    "Nummer 1",
+    "Hausgeld"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_explain",
+   "big": {
+    "value": "70 €",
+    "label": "im Monat, nicht umlagefähig",
+    "tone": "red"
+   },
+   "t": 14.705
+  },
+  {
+   "head": [
+    "Nummer 1",
+    "Hausgeld"
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_explain",
+   "big": {
+    "value": "70 €",
+    "label": "im Monat, nicht umlagefähig",
+    "tone": "red"
+   },
+   "t": 16.777
+  },
+  {
+   "head": [
+    "Nummer 2",
+    "Leerstand"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_talk",
+   "icons": [
+    {
+     "e": "🏚️",
+     "label": "1 Monat alle 4 Jahre",
+     "tone": "red"
+    }
+   ],
+   "t": 19.321
+  },
+  {
+   "head": [
+    "Nummer 2",
+    "Leerstand"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_explain",
+   "big": {
+    "value": "18 €",
+    "label": "im Monat",
+    "tone": "red"
+   },
+   "t": 25.4
+  },
+  {
+   "head": [
+    "Nummer 3",
+    "Reparaturen"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_point",
+   "icons": [
+    {
+     "e": "🛁",
+     "label": "Bad",
+     "tone": "red"
+    },
+    {
+     "e": "🔧",
+     "label": "Boden, Therme",
+     "tone": "red"
+    }
+   ],
+   "t": 27.796
+  },
+  {
+   "head": [
+    "Nummer 3",
+    "Reparaturen"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_explain",
+   "icons": [
+    {
+     "e": "📐",
+     "label": "10 € pro m² im Jahr",
+     "tone": "red"
+    }
+   ],
+   "t": 33.356
+  },
+  {
+   "head": [
+    "Nummer 3",
+    "Reparaturen"
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_talk",
+   "bulle": "bulle_explain",
+   "icons": [
+    {
+     "e": "📐",
+     "label": "70 m²",
+     "tone": "red"
+    }
+   ],
+   "t": 35.758
+  },
+  {
+   "head": [
+    "Nummer 3",
+    "Reparaturen"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_explain",
+   "big": {
+    "value": "58 €",
+    "label": "im Monat",
+    "tone": "red"
+   },
+   "t": 37.428
+  },
+  {
+   "head": [
+    "Zusammen",
+    "146 €"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_down",
+   "tone": "red",
+   "icons": [
+    {
+     "e": "🏢",
+     "label": "70 €",
+     "tone": "red"
+    },
+    {
+     "e": "🏚️",
+     "label": "18 €",
+     "tone": "red"
+    },
+    {
+     "e": "🔧",
+     "label": "58 €",
+     "tone": "red"
+    }
+   ],
+   "t": 41.346
+  },
+  {
+   "head": [
+    "Ist das Geld",
+    "weg?"
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_crossed",
+   "t": 44.322
+  },
+  {
+   "head": [
+    "Aber:",
+    "Werbungskosten"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_up",
+   "tone": "green",
+   "icons": [
+    {
+     "e": "🧾",
+     "label": "Verwaltung + Reparaturen",
+     "tone": "green"
+    }
+   ],
+   "t": 45.928
+  },
+  {
+   "head": [
+    "Aber:",
+    "Steuer sinkt"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_talk",
+   "tone": "green",
+   "icons": [
+    {
+     "e": "💶",
+     "label": "senkt deine Steuer",
+     "tone": "green"
+    }
+   ],
+   "t": 49.369
+  },
+  {
+   "head": [
+    "Vor dem Kauf",
+    "einrechnen"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_you",
+   "icons": [
+    {
+     "e": "⚠️",
+     "label": "sonst zu teuer gekauft",
+     "tone": "red"
+    }
+   ],
+   "t": 50.552
+  },
+  {
+   "head": [
+    "Und bei meiner",
+    "Wohnung?"
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_talk",
+   "bulle": "bulle_talk",
+   "t": 54.664
+  },
+  {
+   "head": [
+    "Vor dem Kauf rechnen",
+    "immoevaluator.de"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_you",
+   "tone": "blue",
+   "icons": [
+    {
+     "e": "🧮",
+     "label": "kostenlos rechnen",
+     "tone": "blue"
+    }
+   ],
+   "t": 56.434
+  },
+  {
+   "head": [
+    "Kommentiere",
+    "„Rechner“"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_point",
+   "tone": "gold",
+   "icons": [
+    {
+     "e": "💬",
+     "label": "RECHNER",
+     "tone": "gold"
+    }
+   ],
+   "t": 58.462
+  }
+ ]
+}
