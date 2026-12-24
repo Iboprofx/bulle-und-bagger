@@ -1,0 +1,409 @@
+{
+ "lines": [
+  {
+   "who": "bagger",
+   "text": "Mein Kumpel spart mit seiner Wohnung 1.890 € Steuern im Jahr. Ohne was dafür zu zahlen. Wie geht das?"
+  },
+  {
+   "who": "bulle",
+   "text": "Ganz normal. Das nennt man Abschreibung. Dafür brauchst du drei Dinge."
+  },
+  {
+   "who": "bulle",
+   "text": "Nummer eins: Nur das Gebäude zählt. Das Grundstück nutzt sich nicht ab."
+  },
+  {
+   "who": "bulle",
+   "text": "Bei 300.000 € Kaufpreis und einem Viertel Grundstück bleiben 225.000 €."
+  },
+  {
+   "who": "bulle",
+   "text": "Nummer zwei: der Satz. Meistens zwei Prozent im Jahr, bei Neubauten ab 2023 drei Prozent."
+  },
+  {
+   "who": "bulle",
+   "text": "Bei zwei Prozent sind das 4.500 € jedes Jahr, fünfzig Jahre lang."
+  },
+  {
+   "who": "bagger",
+   "text": "Und das bekomme ich zurück?"
+  },
+  {
+   "who": "bulle",
+   "text": "Nummer drei: Du ziehst es von deinen Mieteinnahmen ab. Bei 42 % Steuersatz sparst du 1.890 €."
+  },
+  {
+   "who": "bulle",
+   "text": "Beim Neubau mit drei Prozent sogar 2.835 € im Jahr."
+  },
+  {
+   "who": "bagger",
+   "text": "Und das Geld muss ich nie ausgeben?"
+  },
+  {
+   "who": "bulle",
+   "text": "Richtig. Die Abschreibung kostet dich keinen Euro extra. Den Kaufpreis hast du ja schon bezahlt."
+  },
+  {
+   "who": "bulle",
+   "text": "Tipp: Lass Gebäude und Grundstück im Kaufvertrag aufteilen. Das hilft beim Finanzamt."
+  },
+  {
+   "who": "bagger",
+   "text": "Und wie viel wäre das bei meiner Wohnung?"
+  },
+  {
+   "who": "bulle",
+   "text": "Rechne es mit immoevaluator.de. Schreib RECHNER in die Kommentare."
+  }
+ ],
+ "beats": [
+  {
+   "line": 0,
+   "word": 0,
+   "head": [
+    "1.890 € Steuern sparen",
+    "ohne zahlen?"
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_crossed"
+  },
+  {
+   "line": 0,
+   "word": 6,
+   "head": [
+    "1.890 € Steuern sparen",
+    "ohne zahlen?"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_crossed",
+   "big": {
+    "value": "1.890 €",
+    "label": "Steuern weniger pro Jahr",
+    "tone": "green"
+   }
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "head": [
+    "Was ist eigentlich",
+    "die AfA?"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_explain",
+   "icons": [
+    {
+     "e": "📉",
+     "label": "Absetzung für Abnutzung",
+     "tone": "blue"
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "word": 6,
+   "head": [
+    "AfA in",
+    "3 Schritten"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_you",
+   "icons": [
+    {
+     "e": "🏠",
+     "label": "Gebäude",
+     "tone": "blue"
+    },
+    {
+     "e": "📅",
+     "label": "Satz",
+     "tone": "blue"
+    },
+    {
+     "e": "🧾",
+     "label": "Steuer",
+     "tone": "blue"
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "head": [
+    "Nummer 1",
+    "nur Gebäude"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_point",
+   "icons": [
+    {
+     "e": "🏠",
+     "label": "Gebäude: ja",
+     "tone": "green"
+    },
+    {
+     "e": "🌳",
+     "label": "Grundstück: nein",
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "head": [
+    "Nummer 1",
+    "nur Gebäude"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_explain",
+   "icons": [
+    {
+     "e": "💶",
+     "label": "Kaufpreis 300.000 €",
+     "tone": "blue"
+    },
+    {
+     "e": "🌳",
+     "label": "25 % Grundstück",
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "word": 7,
+   "head": [
+    "Nummer 1",
+    "nur Gebäude"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_explain",
+   "big": {
+    "value": "225.000 €",
+    "label": "Gebäudeanteil",
+    "tone": "green"
+   }
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "head": [
+    "Nummer 2",
+    "der Satz"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_point",
+   "icons": [
+    {
+     "e": "🏠",
+     "label": "1925–2022: 2 %",
+     "tone": "blue"
+    },
+    {
+     "e": "🏗️",
+     "label": "ab 2023: 3 %",
+     "tone": "green"
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "head": [
+    "Nummer 2",
+    "der Satz"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_explain",
+   "big": {
+    "value": "4.500 €",
+    "label": "pro Jahr, 50 Jahre lang",
+    "tone": "green"
+   }
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "head": [
+    "Nummer 2",
+    "der Satz"
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_talk",
+   "bulle": "bulle_explain",
+   "big": {
+    "value": "4.500 €",
+    "label": "pro Jahr, 50 Jahre lang",
+    "tone": "green"
+   }
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "head": [
+    "Nummer 3",
+    "Steuer"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_point",
+   "icons": [
+    {
+     "e": "🧾",
+     "label": "von den Mieteinnahmen ab",
+     "tone": "blue"
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "word": 12,
+   "head": [
+    "Nummer 3",
+    "Steuer"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_explain",
+   "big": {
+    "value": "1.890 €",
+    "label": "weniger Steuer pro Jahr",
+    "tone": "green"
+   }
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "head": [
+    "Neubau",
+    "3 %"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_talk",
+   "big": {
+    "value": "2.835 €",
+    "label": "weniger Steuer pro Jahr",
+    "tone": "green"
+   }
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "head": [
+    "Muss ich das",
+    "zahlen?"
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_think",
+   "bulle": "bulle_crossed"
+  },
+  {
+   "line": 10,
+   "word": 0,
+   "head": [
+    "Aber:",
+    "kostet nichts"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_up",
+   "tone": "green",
+   "icons": [
+    {
+     "e": "💶",
+     "label": "Kaufpreis schon bezahlt",
+     "tone": "green"
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "word": 0,
+   "head": [
+    "Tipp:",
+    "Kaufvertrag"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_you",
+   "tone": "gold",
+   "icons": [
+    {
+     "e": "📄",
+     "label": "Aufteilung reinschreiben",
+     "tone": "gold"
+    },
+    {
+     "e": "⚠️",
+     "label": "sonst weniger AfA",
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "word": 0,
+   "head": [
+    "Und bei meiner",
+    "Wohnung?"
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_talk",
+   "bulle": "bulle_talk"
+  },
+  {
+   "line": 13,
+   "word": 0,
+   "head": [
+    "Vor dem Kauf rechnen",
+    "immoevaluator.de"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_you",
+   "tone": "blue",
+   "icons": [
+    {
+     "e": "🧮",
+     "label": "kostenlos rechnen",
+     "tone": "blue"
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "word": 4,
+   "head": [
+    "Kommentiere",
+    "„Rechner“"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_point",
+   "tone": "gold",
+   "icons": [
+    {
+     "e": "💬",
+     "label": "RECHNER",
+     "tone": "gold"
+    }
+   ]
+  }
+ ],
+ "note": "Beispiel: 300.000 €, 25 % Grundstück, 42 % Steuersatz · keine Steuerberatung",
+ "musicSrc": "music_story_tension.mp3",
+ "music": 0.06,
+ "musicStart": 0
+}

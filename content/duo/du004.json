@@ -1,0 +1,1272 @@
+{
+ "audio": "vo/du004.mp3",
+ "musicSrc": "music_story_tension.mp3",
+ "music": 0.06,
+ "musicStart": 0,
+ "note": "Beispiel: 300.000 €, 25 % Grundstück, 42 % Steuersatz · keine Steuerberatung",
+ "end": 60.38,
+ "words": [
+  {
+   "w": "Mein",
+   "s": 0.003,
+   "e": 0.123,
+   "who": "bagger"
+  },
+  {
+   "w": "Kumpel",
+   "s": 0.083,
+   "e": 0.343,
+   "who": "bagger"
+  },
+  {
+   "w": "spart",
+   "s": 0.358,
+   "e": 0.597,
+   "who": "bagger"
+  },
+  {
+   "w": "mit",
+   "s": 0.612,
+   "e": 0.749,
+   "who": "bagger"
+  },
+  {
+   "w": "seiner",
+   "s": 0.765,
+   "e": 0.953,
+   "who": "bagger"
+  },
+  {
+   "w": "Wohnung",
+   "s": 0.961,
+   "e": 1.144,
+   "who": "bagger"
+  },
+  {
+   "w": "1.890 €",
+   "s": 1.154,
+   "e": 3.442,
+   "who": "bagger"
+  },
+  {
+   "w": "Steuern",
+   "s": 3.454,
+   "e": 4.049,
+   "who": "bagger"
+  },
+  {
+   "w": "im",
+   "s": 4.058,
+   "e": 4.178,
+   "who": "bagger"
+  },
+  {
+   "w": "Jahr.",
+   "s": 4.122,
+   "e": 4.28,
+   "who": "bagger"
+  },
+  {
+   "w": "Ohne",
+   "s": 4.294,
+   "e": 4.436,
+   "who": "bagger"
+  },
+  {
+   "w": "was",
+   "s": 4.446,
+   "e": 4.566,
+   "who": "bagger"
+  },
+  {
+   "w": "dafür",
+   "s": 4.552,
+   "e": 4.838,
+   "who": "bagger"
+  },
+  {
+   "w": "zu",
+   "s": 4.853,
+   "e": 4.973,
+   "who": "bagger"
+  },
+  {
+   "w": "zahlen.",
+   "s": 4.954,
+   "e": 5.357,
+   "who": "bagger"
+  },
+  {
+   "w": "Wie",
+   "s": 5.366,
+   "e": 5.486,
+   "who": "bagger"
+  },
+  {
+   "w": "geht",
+   "s": 5.477,
+   "e": 5.626,
+   "who": "bagger"
+  },
+  {
+   "w": "das?",
+   "s": 5.639,
+   "e": 5.759,
+   "who": "bagger"
+  },
+  {
+   "w": "Ganz",
+   "s": 6.172,
+   "e": 6.302,
+   "who": "bulle"
+  },
+  {
+   "w": "normal.",
+   "s": 6.317,
+   "e": 6.678,
+   "who": "bulle"
+  },
+  {
+   "w": "Das",
+   "s": 7.337,
+   "e": 7.517,
+   "who": "bulle"
+  },
+  {
+   "w": "nennt",
+   "s": 7.534,
+   "e": 7.76,
+   "who": "bulle"
+  },
+  {
+   "w": "man",
+   "s": 7.772,
+   "e": 7.892,
+   "who": "bulle"
+  },
+  {
+   "w": "Abschreibung.",
+   "s": 7.875,
+   "e": 8.519,
+   "who": "bulle"
+  },
+  {
+   "w": "Dafür",
+   "s": 8.878,
+   "e": 9.216,
+   "who": "bulle"
+  },
+  {
+   "w": "brauchst",
+   "s": 9.234,
+   "e": 9.6,
+   "who": "bulle"
+  },
+  {
+   "w": "du",
+   "s": 9.615,
+   "e": 9.735,
+   "who": "bulle"
+  },
+  {
+   "w": "drei",
+   "s": 9.712,
+   "e": 9.842,
+   "who": "bulle"
+  },
+  {
+   "w": "Dinge.",
+   "s": 9.854,
+   "e": 10.061,
+   "who": "bulle"
+  },
+  {
+   "w": "Nummer",
+   "s": 10.404,
+   "e": 10.548,
+   "who": "bulle"
+  },
+  {
+   "w": "eins:",
+   "s": 10.556,
+   "e": 11.456,
+   "who": "bulle"
+  },
+  {
+   "w": "Nur",
+   "s": 11.475,
+   "e": 11.631,
+   "who": "bulle"
+  },
+  {
+   "w": "das",
+   "s": 11.648,
+   "e": 11.795,
+   "who": "bulle"
+  },
+  {
+   "w": "Gebäude",
+   "s": 11.812,
+   "e": 12.186,
+   "who": "bulle"
+  },
+  {
+   "w": "zählt.",
+   "s": 12.204,
+   "e": 12.886,
+   "who": "bulle"
+  },
+  {
+   "w": "Das",
+   "s": 12.896,
+   "e": 13.016,
+   "who": "bulle"
+  },
+  {
+   "w": "Grundstück",
+   "s": 13.01,
+   "e": 13.439,
+   "who": "bulle"
+  },
+  {
+   "w": "nutzt",
+   "s": 13.455,
+   "e": 13.691,
+   "who": "bulle"
+  },
+  {
+   "w": "sich",
+   "s": 13.698,
+   "e": 13.818,
+   "who": "bulle"
+  },
+  {
+   "w": "nicht",
+   "s": 13.795,
+   "e": 13.919,
+   "who": "bulle"
+  },
+  {
+   "w": "ab.",
+   "s": 13.943,
+   "e": 14.087,
+   "who": "bulle"
+  },
+  {
+   "w": "Bei",
+   "s": 14.307,
+   "e": 14.427,
+   "who": "bulle"
+  },
+  {
+   "w": "300.000 €",
+   "s": 14.358,
+   "e": 15.609,
+   "who": "bulle"
+  },
+  {
+   "w": "Kaufpreis",
+   "s": 15.623,
+   "e": 16.011,
+   "who": "bulle"
+  },
+  {
+   "w": "und",
+   "s": 16.024,
+   "e": 16.144,
+   "who": "bulle"
+  },
+  {
+   "w": "einem",
+   "s": 16.1,
+   "e": 16.22,
+   "who": "bulle"
+  },
+  {
+   "w": "Viertel",
+   "s": 16.197,
+   "e": 16.353,
+   "who": "bulle"
+  },
+  {
+   "w": "Grundstück",
+   "s": 16.361,
+   "e": 16.622,
+   "who": "bulle"
+  },
+  {
+   "w": "bleiben",
+   "s": 16.63,
+   "e": 16.806,
+   "who": "bulle"
+  },
+  {
+   "w": "225.000 €.",
+   "s": 16.814,
+   "e": 19.017,
+   "who": "bulle"
+  },
+  {
+   "w": "Nummer",
+   "s": 19.376,
+   "e": 19.496,
+   "who": "bulle"
+  },
+  {
+   "w": "zwei:",
+   "s": 19.449,
+   "e": 19.569,
+   "who": "bulle"
+  },
+  {
+   "w": "der",
+   "s": 19.498,
+   "e": 19.768,
+   "who": "bulle"
+  },
+  {
+   "w": "Satz.",
+   "s": 19.824,
+   "e": 20.378,
+   "who": "bulle"
+  },
+  {
+   "w": "Meistens",
+   "s": 20.38,
+   "e": 20.913,
+   "who": "bulle"
+  },
+  {
+   "w": "zwei",
+   "s": 20.941,
+   "e": 21.33,
+   "who": "bulle"
+  },
+  {
+   "w": "Prozent",
+   "s": 21.338,
+   "e": 21.521,
+   "who": "bulle"
+  },
+  {
+   "w": "im",
+   "s": 21.53,
+   "e": 21.65,
+   "who": "bulle"
+  },
+  {
+   "w": "Jahr,",
+   "s": 21.584,
+   "e": 21.704,
+   "who": "bulle"
+  },
+  {
+   "w": "bei",
+   "s": 21.694,
+   "e": 22.306,
+   "who": "bulle"
+  },
+  {
+   "w": "Neubauten",
+   "s": 22.327,
+   "e": 22.685,
+   "who": "bulle"
+  },
+  {
+   "w": "ab",
+   "s": 22.693,
+   "e": 22.813,
+   "who": "bulle"
+  },
+  {
+   "w": "2023",
+   "s": 22.772,
+   "e": 23.674,
+   "who": "bulle"
+  },
+  {
+   "w": "drei",
+   "s": 23.681,
+   "e": 24.006,
+   "who": "bulle"
+  },
+  {
+   "w": "Prozent.",
+   "s": 24.042,
+   "e": 25.335,
+   "who": "bulle"
+  },
+  {
+   "w": "Bei",
+   "s": 25.756,
+   "e": 25.876,
+   "who": "bulle"
+  },
+  {
+   "w": "zwei",
+   "s": 25.8,
+   "e": 25.991,
+   "who": "bulle"
+  },
+  {
+   "w": "Prozent",
+   "s": 26.026,
+   "e": 26.572,
+   "who": "bulle"
+  },
+  {
+   "w": "sind",
+   "s": 26.579,
+   "e": 26.699,
+   "who": "bulle"
+  },
+  {
+   "w": "das",
+   "s": 26.668,
+   "e": 26.787,
+   "who": "bulle"
+  },
+  {
+   "w": "4.500 €",
+   "s": 26.815,
+   "e": 28.358,
+   "who": "bulle"
+  },
+  {
+   "w": "jedes",
+   "s": 28.373,
+   "e": 28.62,
+   "who": "bulle"
+  },
+  {
+   "w": "Jahr,",
+   "s": 28.669,
+   "e": 29.214,
+   "who": "bulle"
+  },
+  {
+   "w": "fünfzig",
+   "s": 29.227,
+   "e": 29.518,
+   "who": "bulle"
+  },
+  {
+   "w": "Jahre",
+   "s": 29.531,
+   "e": 29.699,
+   "who": "bulle"
+  },
+  {
+   "w": "lang.",
+   "s": 29.709,
+   "e": 29.829,
+   "who": "bulle"
+  },
+  {
+   "w": "Und",
+   "s": 30.15,
+   "e": 30.27,
+   "who": "bagger"
+  },
+  {
+   "w": "das",
+   "s": 30.25,
+   "e": 30.37,
+   "who": "bagger"
+  },
+  {
+   "w": "bekomme",
+   "s": 30.35,
+   "e": 30.599,
+   "who": "bagger"
+  },
+  {
+   "w": "ich",
+   "s": 30.611,
+   "e": 30.731,
+   "who": "bagger"
+  },
+  {
+   "w": "zurück?",
+   "s": 30.73,
+   "e": 30.92,
+   "who": "bagger"
+  },
+  {
+   "w": "Nummer",
+   "s": 31.358,
+   "e": 31.478,
+   "who": "bulle"
+  },
+  {
+   "w": "drei:",
+   "s": 31.447,
+   "e": 31.592,
+   "who": "bulle"
+  },
+  {
+   "w": "Du",
+   "s": 31.664,
+   "e": 32.232,
+   "who": "bulle"
+  },
+  {
+   "w": "ziehst",
+   "s": 32.246,
+   "e": 32.483,
+   "who": "bulle"
+  },
+  {
+   "w": "es",
+   "s": 32.495,
+   "e": 32.615,
+   "who": "bulle"
+  },
+  {
+   "w": "von",
+   "s": 32.576,
+   "e": 32.696,
+   "who": "bulle"
+  },
+  {
+   "w": "deinen",
+   "s": 32.696,
+   "e": 32.866,
+   "who": "bulle"
+  },
+  {
+   "w": "Mieteinnahmen",
+   "s": 32.876,
+   "e": 33.265,
+   "who": "bulle"
+  },
+  {
+   "w": "ab.",
+   "s": 33.275,
+   "e": 33.395,
+   "who": "bulle"
+  },
+  {
+   "w": "Bei",
+   "s": 33.342,
+   "e": 33.462,
+   "who": "bulle"
+  },
+  {
+   "w": "42 %",
+   "s": 33.441,
+   "e": 34.578,
+   "who": "bulle"
+  },
+  {
+   "w": "Steuersatz",
+   "s": 34.586,
+   "e": 35.781,
+   "who": "bulle"
+  },
+  {
+   "w": "sparst",
+   "s": 35.794,
+   "e": 36.033,
+   "who": "bulle"
+  },
+  {
+   "w": "du",
+   "s": 36.045,
+   "e": 36.165,
+   "who": "bulle"
+  },
+  {
+   "w": "1.890 €.",
+   "s": 36.129,
+   "e": 38.069,
+   "who": "bulle"
+  },
+  {
+   "w": "Beim",
+   "s": 38.437,
+   "e": 38.557,
+   "who": "bulle"
+  },
+  {
+   "w": "Neubau",
+   "s": 38.49,
+   "e": 38.61,
+   "who": "bulle"
+  },
+  {
+   "w": "mit",
+   "s": 38.588,
+   "e": 38.708,
+   "who": "bulle"
+  },
+  {
+   "w": "drei",
+   "s": 38.68,
+   "e": 38.8,
+   "who": "bulle"
+  },
+  {
+   "w": "Prozent",
+   "s": 38.804,
+   "e": 38.995,
+   "who": "bulle"
+  },
+  {
+   "w": "sogar",
+   "s": 39.0,
+   "e": 39.12,
+   "who": "bulle"
+  },
+  {
+   "w": "2.835 €",
+   "s": 39.088,
+   "e": 42.314,
+   "who": "bulle"
+  },
+  {
+   "w": "im",
+   "s": 42.32,
+   "e": 42.44,
+   "who": "bulle"
+  },
+  {
+   "w": "Jahr.",
+   "s": 42.359,
+   "e": 42.479,
+   "who": "bulle"
+  },
+  {
+   "w": "Und",
+   "s": 42.76,
+   "e": 42.88,
+   "who": "bagger"
+  },
+  {
+   "w": "das",
+   "s": 42.861,
+   "e": 42.981,
+   "who": "bagger"
+  },
+  {
+   "w": "Geld",
+   "s": 42.982,
+   "e": 43.148,
+   "who": "bagger"
+  },
+  {
+   "w": "muss",
+   "s": 43.163,
+   "e": 43.348,
+   "who": "bagger"
+  },
+  {
+   "w": "ich",
+   "s": 43.362,
+   "e": 43.488,
+   "who": "bagger"
+  },
+  {
+   "w": "nie",
+   "s": 43.502,
+   "e": 43.628,
+   "who": "bagger"
+  },
+  {
+   "w": "ausgeben?",
+   "s": 43.643,
+   "e": 44.028,
+   "who": "bagger"
+  },
+  {
+   "w": "Richtig.",
+   "s": 44.482,
+   "e": 44.769,
+   "who": "bulle"
+  },
+  {
+   "w": "Die",
+   "s": 45.265,
+   "e": 45.427,
+   "who": "bulle"
+  },
+  {
+   "w": "Abschreibung",
+   "s": 45.441,
+   "e": 45.89,
+   "who": "bulle"
+  },
+  {
+   "w": "kostet",
+   "s": 45.904,
+   "e": 46.208,
+   "who": "bulle"
+  },
+  {
+   "w": "dich",
+   "s": 46.219,
+   "e": 46.339,
+   "who": "bulle"
+  },
+  {
+   "w": "keinen",
+   "s": 46.321,
+   "e": 46.53,
+   "who": "bulle"
+  },
+  {
+   "w": "Euro",
+   "s": 46.548,
+   "e": 46.844,
+   "who": "bulle"
+  },
+  {
+   "w": "extra.",
+   "s": 46.864,
+   "e": 47.127,
+   "who": "bulle"
+  },
+  {
+   "w": "Den",
+   "s": 47.665,
+   "e": 47.827,
+   "who": "bulle"
+  },
+  {
+   "w": "Kaufpreis",
+   "s": 47.844,
+   "e": 48.347,
+   "who": "bulle"
+  },
+  {
+   "w": "hast",
+   "s": 48.36,
+   "e": 48.48,
+   "who": "bulle"
+  },
+  {
+   "w": "du",
+   "s": 48.486,
+   "e": 48.606,
+   "who": "bulle"
+  },
+  {
+   "w": "ja",
+   "s": 48.623,
+   "e": 48.743,
+   "who": "bulle"
+  },
+  {
+   "w": "schon",
+   "s": 48.719,
+   "e": 48.839,
+   "who": "bulle"
+  },
+  {
+   "w": "bezahlt.",
+   "s": 48.845,
+   "e": 49.266,
+   "who": "bulle"
+  },
+  {
+   "w": "Tipp:",
+   "s": 49.579,
+   "e": 50.26,
+   "who": "bulle"
+  },
+  {
+   "w": "Lass",
+   "s": 50.315,
+   "e": 50.536,
+   "who": "bulle"
+  },
+  {
+   "w": "Gebäude",
+   "s": 50.553,
+   "e": 50.852,
+   "who": "bulle"
+  },
+  {
+   "w": "und",
+   "s": 50.866,
+   "e": 50.988,
+   "who": "bulle"
+  },
+  {
+   "w": "Grundstück",
+   "s": 51.002,
+   "e": 51.427,
+   "who": "bulle"
+  },
+  {
+   "w": "im",
+   "s": 51.443,
+   "e": 51.563,
+   "who": "bulle"
+  },
+  {
+   "w": "Kaufvertrag",
+   "s": 51.55,
+   "e": 52.111,
+   "who": "bulle"
+  },
+  {
+   "w": "aufteilen.",
+   "s": 52.125,
+   "e": 52.86,
+   "who": "bulle"
+  },
+  {
+   "w": "Das",
+   "s": 52.873,
+   "e": 52.993,
+   "who": "bulle"
+  },
+  {
+   "w": "hilft",
+   "s": 52.998,
+   "e": 53.175,
+   "who": "bulle"
+  },
+  {
+   "w": "beim",
+   "s": 53.186,
+   "e": 53.333,
+   "who": "bulle"
+  },
+  {
+   "w": "Finanzamt.",
+   "s": 53.349,
+   "e": 53.823,
+   "who": "bulle"
+  },
+  {
+   "w": "Und",
+   "s": 54.201,
+   "e": 54.321,
+   "who": "bagger"
+  },
+  {
+   "w": "wie",
+   "s": 54.303,
+   "e": 54.429,
+   "who": "bagger"
+  },
+  {
+   "w": "viel",
+   "s": 54.443,
+   "e": 54.628,
+   "who": "bagger"
+  },
+  {
+   "w": "wäre",
+   "s": 54.642,
+   "e": 54.79,
+   "who": "bagger"
+  },
+  {
+   "w": "das",
+   "s": 54.808,
+   "e": 55.024,
+   "who": "bagger"
+  },
+  {
+   "w": "bei",
+   "s": 55.044,
+   "e": 55.188,
+   "who": "bagger"
+  },
+  {
+   "w": "meiner",
+   "s": 55.201,
+   "e": 55.41,
+   "who": "bagger"
+  },
+  {
+   "w": "Wohnung?",
+   "s": 55.421,
+   "e": 55.67,
+   "who": "bagger"
+  },
+  {
+   "w": "Rechne",
+   "s": 56.151,
+   "e": 56.429,
+   "who": "bulle"
+  },
+  {
+   "w": "es",
+   "s": 56.444,
+   "e": 56.564,
+   "who": "bulle"
+  },
+  {
+   "w": "mit",
+   "s": 56.552,
+   "e": 56.674,
+   "who": "bulle"
+  },
+  {
+   "w": "immoevaluator.de.",
+   "s": 56.687,
+   "e": 58.494,
+   "who": "bulle"
+  },
+  {
+   "w": "Schreib",
+   "s": 58.505,
+   "e": 58.766,
+   "who": "bulle"
+  },
+  {
+   "w": "RECHNER",
+   "s": 58.779,
+   "e": 59.079,
+   "who": "bulle"
+  },
+  {
+   "w": "in",
+   "s": 59.093,
+   "e": 59.213,
+   "who": "bulle"
+  },
+  {
+   "w": "die",
+   "s": 59.156,
+   "e": 59.276,
+   "who": "bulle"
+  },
+  {
+   "w": "Kommentare.",
+   "s": 59.223,
+   "e": 59.401,
+   "who": "bulle"
+  }
+ ],
+ "beats": [
+  {
+   "head": [
+    "1.890 € Steuern sparen",
+    "ohne zahlen?"
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_crossed",
+   "t": 0
+  },
+  {
+   "head": [
+    "1.890 € Steuern sparen",
+    "ohne zahlen?"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_crossed",
+   "big": {
+    "value": "1.890 €",
+    "label": "Steuern weniger pro Jahr",
+    "tone": "green"
+   },
+   "t": 1.104
+  },
+  {
+   "head": [
+    "Was ist eigentlich",
+    "die AfA?"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_explain",
+   "icons": [
+    {
+     "e": "📉",
+     "label": "Absetzung für Abnutzung",
+     "tone": "blue"
+    }
+   ],
+   "t": 6.122
+  },
+  {
+   "head": [
+    "AfA in",
+    "3 Schritten"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_you",
+   "icons": [
+    {
+     "e": "🏠",
+     "label": "Gebäude",
+     "tone": "blue"
+    },
+    {
+     "e": "📅",
+     "label": "Satz",
+     "tone": "blue"
+    },
+    {
+     "e": "🧾",
+     "label": "Steuer",
+     "tone": "blue"
+    }
+   ],
+   "t": 8.828
+  },
+  {
+   "head": [
+    "Nummer 1",
+    "nur Gebäude"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_point",
+   "icons": [
+    {
+     "e": "🏠",
+     "label": "Gebäude: ja",
+     "tone": "green"
+    },
+    {
+     "e": "🌳",
+     "label": "Grundstück: nein",
+     "tone": "red"
+    }
+   ],
+   "t": 10.354
+  },
+  {
+   "head": [
+    "Nummer 1",
+    "nur Gebäude"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_explain",
+   "icons": [
+    {
+     "e": "💶",
+     "label": "Kaufpreis 300.000 €",
+     "tone": "blue"
+    },
+    {
+     "e": "🌳",
+     "label": "25 % Grundstück",
+     "tone": "red"
+    }
+   ],
+   "t": 14.257
+  },
+  {
+   "head": [
+    "Nummer 1",
+    "nur Gebäude"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_explain",
+   "big": {
+    "value": "225.000 €",
+    "label": "Gebäudeanteil",
+    "tone": "green"
+   },
+   "t": 16.58
+  },
+  {
+   "head": [
+    "Nummer 2",
+    "der Satz"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_point",
+   "icons": [
+    {
+     "e": "🏠",
+     "label": "1925–2022: 2 %",
+     "tone": "blue"
+    },
+    {
+     "e": "🏗️",
+     "label": "ab 2023: 3 %",
+     "tone": "green"
+    }
+   ],
+   "t": 19.326
+  },
+  {
+   "head": [
+    "Nummer 2",
+    "der Satz"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_explain",
+   "big": {
+    "value": "4.500 €",
+    "label": "pro Jahr, 50 Jahre lang",
+    "tone": "green"
+   },
+   "t": 25.706
+  },
+  {
+   "head": [
+    "Nummer 2",
+    "der Satz"
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_talk",
+   "bulle": "bulle_explain",
+   "big": {
+    "value": "4.500 €",
+    "label": "pro Jahr, 50 Jahre lang",
+    "tone": "green"
+   },
+   "t": 30.1
+  },
+  {
+   "head": [
+    "Nummer 3",
+    "Steuer"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_point",
+   "icons": [
+    {
+     "e": "🧾",
+     "label": "von den Mieteinnahmen ab",
+     "tone": "blue"
+    }
+   ],
+   "t": 31.308
+  },
+  {
+   "head": [
+    "Nummer 3",
+    "Steuer"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_explain",
+   "big": {
+    "value": "1.890 €",
+    "label": "weniger Steuer pro Jahr",
+    "tone": "green"
+   },
+   "t": 35.744
+  },
+  {
+   "head": [
+    "Neubau",
+    "3 %"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_talk",
+   "big": {
+    "value": "2.835 €",
+    "label": "weniger Steuer pro Jahr",
+    "tone": "green"
+   },
+   "t": 38.387
+  },
+  {
+   "head": [
+    "Muss ich das",
+    "zahlen?"
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_think",
+   "bulle": "bulle_crossed",
+   "t": 42.71
+  },
+  {
+   "head": [
+    "Aber:",
+    "kostet nichts"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_up",
+   "tone": "green",
+   "icons": [
+    {
+     "e": "💶",
+     "label": "Kaufpreis schon bezahlt",
+     "tone": "green"
+    }
+   ],
+   "t": 44.432
+  },
+  {
+   "head": [
+    "Tipp:",
+    "Kaufvertrag"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_you",
+   "tone": "gold",
+   "icons": [
+    {
+     "e": "📄",
+     "label": "Aufteilung reinschreiben",
+     "tone": "gold"
+    },
+    {
+     "e": "⚠️",
+     "label": "sonst weniger AfA",
+     "tone": "red"
+    }
+   ],
+   "t": 49.529
+  },
+  {
+   "head": [
+    "Und bei meiner",
+    "Wohnung?"
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_talk",
+   "bulle": "bulle_talk",
+   "t": 54.151
+  },
+  {
+   "head": [
+    "Vor dem Kauf rechnen",
+    "immoevaluator.de"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_you",
+   "tone": "blue",
+   "icons": [
+    {
+     "e": "🧮",
+     "label": "kostenlos rechnen",
+     "tone": "blue"
+    }
+   ],
+   "t": 56.101
+  },
+  {
+   "head": [
+    "Kommentiere",
+    "„Rechner“"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_point",
+   "tone": "gold",
+   "icons": [
+    {
+     "e": "💬",
+     "label": "RECHNER",
+     "tone": "gold"
+    }
+   ],
+   "t": 58.455
+  }
+ ]
+}
