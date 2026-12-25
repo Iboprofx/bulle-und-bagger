@@ -1,0 +1,409 @@
+{
+ "lines": [
+  {
+   "who": "bagger",
+   "text": "Ich zahle 1.250 € im Monat. Und nach zehn Jahren sind erst 37.000 € weg?"
+  },
+  {
+   "who": "bulle",
+   "text": "Ganz normal. Du tilgst nur ein Prozent. Schau dir drei Zahlen an."
+  },
+  {
+   "who": "bulle",
+   "text": "Nummer eins: die Rate. 300.000 €, vier Prozent Zins: 1.250 € im Monat."
+  },
+  {
+   "who": "bulle",
+   "text": "Mit drei Prozent Tilgung sind es 1.750 €."
+  },
+  {
+   "who": "bagger",
+   "text": "Also 500 € mehr im Monat. Lohnt sich das?"
+  },
+  {
+   "who": "bulle",
+   "text": "Nummer zwei: Restschuld nach zehn Jahren. Bei einem Prozent noch rund 263.000 €."
+  },
+  {
+   "who": "bulle",
+   "text": "Bei drei Prozent nur 190.000 €. Über 73.000 € weniger Schulden."
+  },
+  {
+   "who": "bulle",
+   "text": "Nummer drei: die Zinsen. Mit einem Prozent zahlst du 40 Jahre ab."
+  },
+  {
+   "who": "bulle",
+   "text": "Das kostet über 300.000 € Zinsen. Mehr als der Kredit!"
+  },
+  {
+   "who": "bagger",
+   "text": "Und mit drei Prozent?"
+  },
+  {
+   "who": "bulle",
+   "text": "21 Jahre, rund 146.000 € Zinsen. Fast 159.000 € gespart."
+  },
+  {
+   "who": "bagger",
+   "text": "Aber 1.750 € kann ich mir nicht leisten."
+  },
+  {
+   "who": "bulle",
+   "text": "Nimm zwei Prozent plus Sondertilgung. So bleibst du flexibel."
+  },
+  {
+   "who": "bulle",
+   "text": "Rechne es mit immoevaluator.de. Schreib RECHNER in die Kommentare."
+  }
+ ],
+ "beats": [
+  {
+   "line": 0,
+   "word": 0,
+   "head": [
+    "1.250 € im Monat und",
+    "kaum getilgt?"
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_crossed"
+  },
+  {
+   "line": 0,
+   "word": 5,
+   "head": [
+    "1.250 € im Monat und",
+    "kaum getilgt?"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_crossed"
+  },
+  {
+   "line": 0,
+   "word": 11,
+   "head": [
+    "1.250 € im Monat und",
+    "kaum getilgt?"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_crossed",
+   "big": {
+    "value": "37.000 €",
+    "label": "getilgt nach 10 Jahren",
+    "tone": "red"
+   }
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "head": [
+    "1 % oder 3 %",
+    "tilgen?"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_explain",
+   "icons": [
+    {
+     "e": "📉",
+     "label": "1 % Tilgung",
+     "tone": "red"
+    },
+    {
+     "e": "📈",
+     "label": "3 % Tilgung",
+     "tone": "green"
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "head": [
+    "Nummer 1",
+    "die Rate"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_point",
+   "icons": [
+    {
+     "e": "🏦",
+     "label": "Kredit 300.000 €",
+     "tone": "blue"
+    },
+    {
+     "e": "📅",
+     "label": "4 % Zins (Beispiel)",
+     "tone": "blue"
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "word": 8,
+   "head": [
+    "Nummer 1",
+    "die Rate"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_explain",
+   "big": {
+    "value": "1.250 €",
+    "label": "pro Monat bei 1 %",
+    "tone": "blue"
+   }
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "head": [
+    "Nummer 1",
+    "die Rate"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_explain",
+   "big": {
+    "value": "1.750 €",
+    "label": "pro Monat bei 3 %",
+    "tone": "blue"
+   }
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "head": [
+    "500 € mehr",
+    "lohnt sich?"
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_talk",
+   "bulle": "bulle_crossed"
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "head": [
+    "Nummer 2",
+    "Restschuld"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_point",
+   "icons": [
+    {
+     "e": "⏳",
+     "label": "nach 10 Jahren",
+     "tone": "blue"
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "word": 6,
+   "head": [
+    "Nummer 2",
+    "Restschuld"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_explain",
+   "big": {
+    "value": "263.188 €",
+    "label": "Restschuld bei 1 %",
+    "tone": "red"
+   }
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "head": [
+    "Nummer 2",
+    "Restschuld"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_explain",
+   "big": {
+    "value": "189.563 €",
+    "label": "Restschuld bei 3 %",
+    "tone": "green"
+   }
+  },
+  {
+   "line": 6,
+   "word": 5,
+   "head": [
+    "Nummer 2",
+    "Restschuld"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_you",
+   "big": {
+    "value": "73.625 €",
+    "label": "weniger Schulden",
+    "tone": "green"
+   }
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "head": [
+    "Nummer 3",
+    "Zinsen gesamt"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_point",
+   "icons": [
+    {
+     "e": "👴",
+     "label": "1 %: 40 Jahre abzahlen",
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "head": [
+    "Nummer 3",
+    "Zinsen gesamt"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_explain",
+   "big": {
+    "value": "304.545 €",
+    "label": "Zinsen bei 1 %",
+    "tone": "red"
+   }
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "head": [
+    "Und mit",
+    "3 %?"
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_talk",
+   "bulle": "bulle_crossed"
+  },
+  {
+   "line": 10,
+   "word": 0,
+   "head": [
+    "Nummer 3",
+    "Zinsen gesamt"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_explain",
+   "big": {
+    "value": "145.573 €",
+    "label": "Zinsen bei 3 %, 21 Jahre",
+    "tone": "green"
+   }
+  },
+  {
+   "line": 10,
+   "word": 5,
+   "head": [
+    "Nummer 3",
+    "Zinsen gesamt"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_you",
+   "big": {
+    "value": "158.972 €",
+    "label": "weniger Zinsen",
+    "tone": "green"
+   }
+  },
+  {
+   "line": 11,
+   "word": 0,
+   "head": [
+    "Zu teuer",
+    "für mich?"
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_think",
+   "bulle": "bulle_crossed"
+  },
+  {
+   "line": 12,
+   "word": 0,
+   "head": [
+    "Aber:",
+    "flexibel bleiben"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_up",
+   "tone": "green",
+   "icons": [
+    {
+     "e": "✅",
+     "label": "2 % Tilgung",
+     "tone": "green"
+    },
+    {
+     "e": "💶",
+     "label": "Sondertilgung",
+     "tone": "green"
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "word": 0,
+   "head": [
+    "Vor dem Kauf rechnen",
+    "immoevaluator.de"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_you",
+   "tone": "blue",
+   "icons": [
+    {
+     "e": "🧮",
+     "label": "kostenlos rechnen",
+     "tone": "blue"
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "word": 4,
+   "head": [
+    "Kommentiere",
+    "„Rechner“"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_point",
+   "tone": "gold",
+   "icons": [
+    {
+     "e": "💬",
+     "label": "RECHNER",
+     "tone": "gold"
+    }
+   ]
+  }
+ ],
+ "note": "Beispiel: 300.000 € Kredit, 4 % Sollzins fest, Annuität · keine Finanzberatung",
+ "musicSrc": "music_story_tension.mp3",
+ "music": 0.06,
+ "musicStart": 0
+}

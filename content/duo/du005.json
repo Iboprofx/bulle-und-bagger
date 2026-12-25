@@ -1,0 +1,1114 @@
+{
+ "audio": "vo/du005.mp3",
+ "musicSrc": "music_story_tension.mp3",
+ "music": 0.06,
+ "musicStart": 0,
+ "note": "Beispiel: 300.000 € Kredit, 4 % Sollzins fest, Annuität · keine Finanzberatung",
+ "end": 62.4,
+ "words": [
+  {
+   "w": "Ich",
+   "s": 0.003,
+   "e": 0.123,
+   "who": "bagger"
+  },
+  {
+   "w": "zahle",
+   "s": 0.062,
+   "e": 0.215,
+   "who": "bagger"
+  },
+  {
+   "w": "1.250 €",
+   "s": 0.228,
+   "e": 2.702,
+   "who": "bagger"
+  },
+  {
+   "w": "im",
+   "s": 2.727,
+   "e": 2.866,
+   "who": "bagger"
+  },
+  {
+   "w": "Monat.",
+   "s": 2.891,
+   "e": 3.011,
+   "who": "bagger"
+  },
+  {
+   "w": "Und",
+   "s": 2.996,
+   "e": 3.116,
+   "who": "bagger"
+  },
+  {
+   "w": "nach",
+   "s": 3.065,
+   "e": 3.185,
+   "who": "bagger"
+  },
+  {
+   "w": "zehn",
+   "s": 3.159,
+   "e": 3.408,
+   "who": "bagger"
+  },
+  {
+   "w": "Jahren",
+   "s": 3.418,
+   "e": 3.607,
+   "who": "bagger"
+  },
+  {
+   "w": "sind",
+   "s": 3.617,
+   "e": 3.74,
+   "who": "bagger"
+  },
+  {
+   "w": "erst",
+   "s": 3.748,
+   "e": 3.868,
+   "who": "bagger"
+  },
+  {
+   "w": "37.000 €",
+   "s": 3.866,
+   "e": 5.589,
+   "who": "bagger"
+  },
+  {
+   "w": "weg?",
+   "s": 5.6,
+   "e": 5.72,
+   "who": "bagger"
+  },
+  {
+   "w": "Ganz",
+   "s": 6.047,
+   "e": 6.167,
+   "who": "bulle"
+  },
+  {
+   "w": "normal.",
+   "s": 6.162,
+   "e": 6.429,
+   "who": "bulle"
+  },
+  {
+   "w": "Du",
+   "s": 6.444,
+   "e": 6.564,
+   "who": "bulle"
+  },
+  {
+   "w": "tilgst",
+   "s": 7.083,
+   "e": 7.426,
+   "who": "bulle"
+  },
+  {
+   "w": "nur",
+   "s": 7.439,
+   "e": 7.559,
+   "who": "bulle"
+  },
+  {
+   "w": "ein",
+   "s": 7.571,
+   "e": 7.691,
+   "who": "bulle"
+  },
+  {
+   "w": "Prozent.",
+   "s": 7.69,
+   "e": 8.892,
+   "who": "bulle"
+  },
+  {
+   "w": "Schau",
+   "s": 8.924,
+   "e": 9.203,
+   "who": "bulle"
+  },
+  {
+   "w": "dir",
+   "s": 9.213,
+   "e": 9.333,
+   "who": "bulle"
+  },
+  {
+   "w": "drei",
+   "s": 9.334,
+   "e": 9.5,
+   "who": "bulle"
+  },
+  {
+   "w": "Zahlen",
+   "s": 9.514,
+   "e": 9.803,
+   "who": "bulle"
+  },
+  {
+   "w": "an.",
+   "s": 9.825,
+   "e": 9.951,
+   "who": "bulle"
+  },
+  {
+   "w": "Nummer",
+   "s": 10.174,
+   "e": 10.294,
+   "who": "bulle"
+  },
+  {
+   "w": "eins:",
+   "s": 10.242,
+   "e": 10.362,
+   "who": "bulle"
+  },
+  {
+   "w": "die",
+   "s": 10.288,
+   "e": 10.408,
+   "who": "bulle"
+  },
+  {
+   "w": "Rate.",
+   "s": 10.432,
+   "e": 11.153,
+   "who": "bulle"
+  },
+  {
+   "w": "300.000 €,",
+   "s": 11.158,
+   "e": 12.744,
+   "who": "bulle"
+  },
+  {
+   "w": "vier",
+   "s": 12.766,
+   "e": 12.958,
+   "who": "bulle"
+  },
+  {
+   "w": "Prozent",
+   "s": 12.969,
+   "e": 13.574,
+   "who": "bulle"
+  },
+  {
+   "w": "Zins:",
+   "s": 13.606,
+   "e": 14.138,
+   "who": "bulle"
+  },
+  {
+   "w": "1.250 €",
+   "s": 14.152,
+   "e": 16.46,
+   "who": "bulle"
+  },
+  {
+   "w": "im",
+   "s": 16.471,
+   "e": 16.591,
+   "who": "bulle"
+  },
+  {
+   "w": "Monat.",
+   "s": 16.541,
+   "e": 16.707,
+   "who": "bulle"
+  },
+  {
+   "w": "Mit",
+   "s": 16.921,
+   "e": 17.041,
+   "who": "bulle"
+  },
+  {
+   "w": "drei",
+   "s": 16.964,
+   "e": 17.084,
+   "who": "bulle"
+  },
+  {
+   "w": "Prozent",
+   "s": 17.038,
+   "e": 17.708,
+   "who": "bulle"
+  },
+  {
+   "w": "Tilgung",
+   "s": 17.717,
+   "e": 17.907,
+   "who": "bulle"
+  },
+  {
+   "w": "sind",
+   "s": 17.915,
+   "e": 18.035,
+   "who": "bulle"
+  },
+  {
+   "w": "es",
+   "s": 18.028,
+   "e": 18.148,
+   "who": "bulle"
+  },
+  {
+   "w": "1.750 €.",
+   "s": 18.06,
+   "e": 19.754,
+   "who": "bulle"
+  },
+  {
+   "w": "Also",
+   "s": 20.225,
+   "e": 20.36,
+   "who": "bagger"
+  },
+  {
+   "w": "500 €",
+   "s": 20.371,
+   "e": 21.563,
+   "who": "bagger"
+  },
+  {
+   "w": "mehr",
+   "s": 21.585,
+   "e": 21.941,
+   "who": "bagger"
+  },
+  {
+   "w": "im",
+   "s": 21.977,
+   "e": 22.181,
+   "who": "bagger"
+  },
+  {
+   "w": "Monat.",
+   "s": 22.217,
+   "e": 22.601,
+   "who": "bagger"
+  },
+  {
+   "w": "Lohnt",
+   "s": 22.614,
+   "e": 22.802,
+   "who": "bagger"
+  },
+  {
+   "w": "sich",
+   "s": 22.811,
+   "e": 22.931,
+   "who": "bagger"
+  },
+  {
+   "w": "das?",
+   "s": 22.937,
+   "e": 23.057,
+   "who": "bagger"
+  },
+  {
+   "w": "Nummer",
+   "s": 23.503,
+   "e": 23.623,
+   "who": "bulle"
+  },
+  {
+   "w": "zwei:",
+   "s": 23.597,
+   "e": 23.856,
+   "who": "bulle"
+  },
+  {
+   "w": "Restschuld",
+   "s": 23.932,
+   "e": 24.873,
+   "who": "bulle"
+  },
+  {
+   "w": "nach",
+   "s": 24.883,
+   "e": 25.006,
+   "who": "bulle"
+  },
+  {
+   "w": "zehn",
+   "s": 25.016,
+   "e": 25.136,
+   "who": "bulle"
+  },
+  {
+   "w": "Jahren.",
+   "s": 25.132,
+   "e": 25.425,
+   "who": "bulle"
+  },
+  {
+   "w": "Bei",
+   "s": 25.451,
+   "e": 25.575,
+   "who": "bulle"
+  },
+  {
+   "w": "einem",
+   "s": 25.587,
+   "e": 25.775,
+   "who": "bulle"
+  },
+  {
+   "w": "Prozent",
+   "s": 25.787,
+   "e": 26.544,
+   "who": "bulle"
+  },
+  {
+   "w": "noch",
+   "s": 26.552,
+   "e": 26.672,
+   "who": "bulle"
+  },
+  {
+   "w": "rund",
+   "s": 26.658,
+   "e": 26.778,
+   "who": "bulle"
+  },
+  {
+   "w": "263.000 €.",
+   "s": 26.778,
+   "e": 29.174,
+   "who": "bulle"
+  },
+  {
+   "w": "Bei",
+   "s": 29.525,
+   "e": 29.645,
+   "who": "bulle"
+  },
+  {
+   "w": "drei",
+   "s": 29.567,
+   "e": 29.743,
+   "who": "bulle"
+  },
+  {
+   "w": "Prozent",
+   "s": 29.781,
+   "e": 30.53,
+   "who": "bulle"
+  },
+  {
+   "w": "nur",
+   "s": 30.561,
+   "e": 30.834,
+   "who": "bulle"
+  },
+  {
+   "w": "190.000 €.",
+   "s": 30.864,
+   "e": 32.914,
+   "who": "bulle"
+  },
+  {
+   "w": "Über",
+   "s": 32.958,
+   "e": 33.361,
+   "who": "bulle"
+  },
+  {
+   "w": "73.000 €",
+   "s": 33.383,
+   "e": 34.307,
+   "who": "bulle"
+  },
+  {
+   "w": "weniger",
+   "s": 34.317,
+   "e": 34.536,
+   "who": "bulle"
+  },
+  {
+   "w": "Schulden.",
+   "s": 34.546,
+   "e": 34.798,
+   "who": "bulle"
+  },
+  {
+   "w": "Nummer",
+   "s": 35.024,
+   "e": 35.144,
+   "who": "bulle"
+  },
+  {
+   "w": "drei:",
+   "s": 35.144,
+   "e": 35.81,
+   "who": "bulle"
+  },
+  {
+   "w": "die",
+   "s": 35.815,
+   "e": 35.935,
+   "who": "bulle"
+  },
+  {
+   "w": "Zinsen.",
+   "s": 35.947,
+   "e": 36.808,
+   "who": "bulle"
+  },
+  {
+   "w": "Mit",
+   "s": 36.82,
+   "e": 36.94,
+   "who": "bulle"
+  },
+  {
+   "w": "einem",
+   "s": 36.94,
+   "e": 37.086,
+   "who": "bulle"
+  },
+  {
+   "w": "Prozent",
+   "s": 37.095,
+   "e": 37.393,
+   "who": "bulle"
+  },
+  {
+   "w": "zahlst",
+   "s": 37.407,
+   "e": 37.733,
+   "who": "bulle"
+  },
+  {
+   "w": "du",
+   "s": 37.751,
+   "e": 37.871,
+   "who": "bulle"
+  },
+  {
+   "w": "40",
+   "s": 37.877,
+   "e": 38.4,
+   "who": "bulle"
+  },
+  {
+   "w": "Jahre",
+   "s": 38.418,
+   "e": 38.694,
+   "who": "bulle"
+  },
+  {
+   "w": "ab.",
+   "s": 38.714,
+   "e": 38.834,
+   "who": "bulle"
+  },
+  {
+   "w": "Das",
+   "s": 39.047,
+   "e": 39.167,
+   "who": "bulle"
+  },
+  {
+   "w": "kostet",
+   "s": 39.11,
+   "e": 39.323,
+   "who": "bulle"
+  },
+  {
+   "w": "über",
+   "s": 39.335,
+   "e": 39.458,
+   "who": "bulle"
+  },
+  {
+   "w": "300.000 €",
+   "s": 39.465,
+   "e": 40.98,
+   "who": "bulle"
+  },
+  {
+   "w": "Zinsen.",
+   "s": 40.999,
+   "e": 41.717,
+   "who": "bulle"
+  },
+  {
+   "w": "Mehr",
+   "s": 41.726,
+   "e": 41.888,
+   "who": "bulle"
+  },
+  {
+   "w": "als",
+   "s": 41.902,
+   "e": 42.022,
+   "who": "bulle"
+  },
+  {
+   "w": "der",
+   "s": 42.031,
+   "e": 42.151,
+   "who": "bulle"
+  },
+  {
+   "w": "Kredit!",
+   "s": 42.157,
+   "e": 42.397,
+   "who": "bulle"
+  },
+  {
+   "w": "Und",
+   "s": 42.824,
+   "e": 42.944,
+   "who": "bagger"
+  },
+  {
+   "w": "mit",
+   "s": 42.865,
+   "e": 42.985,
+   "who": "bagger"
+  },
+  {
+   "w": "drei",
+   "s": 42.906,
+   "e": 43.026,
+   "who": "bagger"
+  },
+  {
+   "w": "Prozent?",
+   "s": 42.969,
+   "e": 43.529,
+   "who": "bagger"
+  },
+  {
+   "w": "21",
+   "s": 44.118,
+   "e": 44.732,
+   "who": "bulle"
+  },
+  {
+   "w": "Jahre,",
+   "s": 44.742,
+   "e": 44.895,
+   "who": "bulle"
+  },
+  {
+   "w": "rund",
+   "s": 44.905,
+   "e": 45.086,
+   "who": "bulle"
+  },
+  {
+   "w": "146.000 €",
+   "s": 45.108,
+   "e": 47.46,
+   "who": "bulle"
+  },
+  {
+   "w": "Zinsen.",
+   "s": 47.472,
+   "e": 47.705,
+   "who": "bulle"
+  },
+  {
+   "w": "Fast",
+   "s": 47.717,
+   "e": 48.306,
+   "who": "bulle"
+  },
+  {
+   "w": "159.000 €",
+   "s": 48.315,
+   "e": 50.298,
+   "who": "bulle"
+  },
+  {
+   "w": "gespart.",
+   "s": 50.306,
+   "e": 50.494,
+   "who": "bulle"
+  },
+  {
+   "w": "Aber",
+   "s": 50.89,
+   "e": 51.01,
+   "who": "bagger"
+  },
+  {
+   "w": "1.750 €",
+   "s": 50.986,
+   "e": 53.246,
+   "who": "bagger"
+  },
+  {
+   "w": "kann",
+   "s": 53.252,
+   "e": 53.372,
+   "who": "bagger"
+  },
+  {
+   "w": "ich",
+   "s": 53.325,
+   "e": 53.445,
+   "who": "bagger"
+  },
+  {
+   "w": "mir",
+   "s": 53.375,
+   "e": 53.495,
+   "who": "bagger"
+  },
+  {
+   "w": "nicht",
+   "s": 53.425,
+   "e": 53.545,
+   "who": "bagger"
+  },
+  {
+   "w": "leisten.",
+   "s": 53.518,
+   "e": 53.644,
+   "who": "bagger"
+  },
+  {
+   "w": "Nimm",
+   "s": 54.241,
+   "e": 54.361,
+   "who": "bulle"
+  },
+  {
+   "w": "zwei",
+   "s": 54.353,
+   "e": 55.075,
+   "who": "bulle"
+  },
+  {
+   "w": "Prozent",
+   "s": 55.09,
+   "e": 55.413,
+   "who": "bulle"
+  },
+  {
+   "w": "plus",
+   "s": 55.427,
+   "e": 55.606,
+   "who": "bulle"
+  },
+  {
+   "w": "Sondertilgung.",
+   "s": 55.62,
+   "e": 56.635,
+   "who": "bulle"
+  },
+  {
+   "w": "So",
+   "s": 56.646,
+   "e": 56.766,
+   "who": "bulle"
+  },
+  {
+   "w": "bleibst",
+   "s": 56.724,
+   "e": 56.97,
+   "who": "bulle"
+  },
+  {
+   "w": "du",
+   "s": 56.982,
+   "e": 57.102,
+   "who": "bulle"
+  },
+  {
+   "w": "flexibel.",
+   "s": 57.086,
+   "e": 57.489,
+   "who": "bulle"
+  },
+  {
+   "w": "Rechne",
+   "s": 57.824,
+   "e": 58.103,
+   "who": "bulle"
+  },
+  {
+   "w": "es",
+   "s": 58.117,
+   "e": 58.237,
+   "who": "bulle"
+  },
+  {
+   "w": "mit",
+   "s": 58.21,
+   "e": 58.33,
+   "who": "bulle"
+  },
+  {
+   "w": "immoevaluator.de.",
+   "s": 58.34,
+   "e": 60.468,
+   "who": "bulle"
+  },
+  {
+   "w": "Schreib",
+   "s": 60.479,
+   "e": 60.744,
+   "who": "bulle"
+  },
+  {
+   "w": "RECHNER",
+   "s": 60.758,
+   "e": 61.094,
+   "who": "bulle"
+  },
+  {
+   "w": "in",
+   "s": 61.114,
+   "e": 61.234,
+   "who": "bulle"
+  },
+  {
+   "w": "die",
+   "s": 61.189,
+   "e": 61.309,
+   "who": "bulle"
+  },
+  {
+   "w": "Kommentare.",
+   "s": 61.266,
+   "e": 61.532,
+   "who": "bulle"
+  }
+ ],
+ "beats": [
+  {
+   "head": [
+    "1.250 € im Monat und",
+    "kaum getilgt?"
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_crossed",
+   "t": 0
+  },
+  {
+   "head": [
+    "1.250 € im Monat und",
+    "kaum getilgt?"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_crossed",
+   "t": 2.946
+  },
+  {
+   "head": [
+    "1.250 € im Monat und",
+    "kaum getilgt?"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_crossed",
+   "big": {
+    "value": "37.000 €",
+    "label": "getilgt nach 10 Jahren",
+    "tone": "red"
+   },
+   "t": 3.816
+  },
+  {
+   "head": [
+    "1 % oder 3 %",
+    "tilgen?"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_explain",
+   "icons": [
+    {
+     "e": "📉",
+     "label": "1 % Tilgung",
+     "tone": "red"
+    },
+    {
+     "e": "📈",
+     "label": "3 % Tilgung",
+     "tone": "green"
+    }
+   ],
+   "t": 5.997
+  },
+  {
+   "head": [
+    "Nummer 1",
+    "die Rate"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_point",
+   "icons": [
+    {
+     "e": "🏦",
+     "label": "Kredit 300.000 €",
+     "tone": "blue"
+    },
+    {
+     "e": "📅",
+     "label": "4 % Zins (Beispiel)",
+     "tone": "blue"
+    }
+   ],
+   "t": 10.124
+  },
+  {
+   "head": [
+    "Nummer 1",
+    "die Rate"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_explain",
+   "big": {
+    "value": "1.250 €",
+    "label": "pro Monat bei 1 %",
+    "tone": "blue"
+   },
+   "t": 14.102
+  },
+  {
+   "head": [
+    "Nummer 1",
+    "die Rate"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_explain",
+   "big": {
+    "value": "1.750 €",
+    "label": "pro Monat bei 3 %",
+    "tone": "blue"
+   },
+   "t": 16.871
+  },
+  {
+   "head": [
+    "500 € mehr",
+    "lohnt sich?"
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_talk",
+   "bulle": "bulle_crossed",
+   "t": 20.175
+  },
+  {
+   "head": [
+    "Nummer 2",
+    "Restschuld"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_point",
+   "icons": [
+    {
+     "e": "⏳",
+     "label": "nach 10 Jahren",
+     "tone": "blue"
+    }
+   ],
+   "t": 23.453
+  },
+  {
+   "head": [
+    "Nummer 2",
+    "Restschuld"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_explain",
+   "big": {
+    "value": "263.188 €",
+    "label": "Restschuld bei 1 %",
+    "tone": "red"
+   },
+   "t": 25.401
+  },
+  {
+   "head": [
+    "Nummer 2",
+    "Restschuld"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_explain",
+   "big": {
+    "value": "189.563 €",
+    "label": "Restschuld bei 3 %",
+    "tone": "green"
+   },
+   "t": 29.475
+  },
+  {
+   "head": [
+    "Nummer 2",
+    "Restschuld"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_you",
+   "big": {
+    "value": "73.625 €",
+    "label": "weniger Schulden",
+    "tone": "green"
+   },
+   "t": 32.908
+  },
+  {
+   "head": [
+    "Nummer 3",
+    "Zinsen gesamt"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_point",
+   "icons": [
+    {
+     "e": "👴",
+     "label": "1 %: 40 Jahre abzahlen",
+     "tone": "red"
+    }
+   ],
+   "t": 34.974
+  },
+  {
+   "head": [
+    "Nummer 3",
+    "Zinsen gesamt"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_explain",
+   "big": {
+    "value": "304.545 €",
+    "label": "Zinsen bei 1 %",
+    "tone": "red"
+   },
+   "t": 38.997
+  },
+  {
+   "head": [
+    "Und mit",
+    "3 %?"
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_talk",
+   "bulle": "bulle_crossed",
+   "t": 42.774
+  },
+  {
+   "head": [
+    "Nummer 3",
+    "Zinsen gesamt"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_explain",
+   "big": {
+    "value": "145.573 €",
+    "label": "Zinsen bei 3 %, 21 Jahre",
+    "tone": "green"
+   },
+   "t": 44.068
+  },
+  {
+   "head": [
+    "Nummer 3",
+    "Zinsen gesamt"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_you",
+   "big": {
+    "value": "158.972 €",
+    "label": "weniger Zinsen",
+    "tone": "green"
+   },
+   "t": 47.667
+  },
+  {
+   "head": [
+    "Zu teuer",
+    "für mich?"
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_think",
+   "bulle": "bulle_crossed",
+   "t": 50.84
+  },
+  {
+   "head": [
+    "Aber:",
+    "flexibel bleiben"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_up",
+   "tone": "green",
+   "icons": [
+    {
+     "e": "✅",
+     "label": "2 % Tilgung",
+     "tone": "green"
+    },
+    {
+     "e": "💶",
+     "label": "Sondertilgung",
+     "tone": "green"
+    }
+   ],
+   "t": 54.191
+  },
+  {
+   "head": [
+    "Vor dem Kauf rechnen",
+    "immoevaluator.de"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_you",
+   "tone": "blue",
+   "icons": [
+    {
+     "e": "🧮",
+     "label": "kostenlos rechnen",
+     "tone": "blue"
+    }
+   ],
+   "t": 57.774
+  },
+  {
+   "head": [
+    "Kommentiere",
+    "„Rechner“"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_point",
+   "tone": "gold",
+   "icons": [
+    {
+     "e": "💬",
+     "label": "RECHNER",
+     "tone": "gold"
+    }
+   ],
+   "t": 60.429
+  }
+ ]
+}
