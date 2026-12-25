@@ -54,7 +54,7 @@ for b in S['beats']:
     b = dict(b); li = b.pop('line'); wi = b.pop('word', 0)
     b['t'] = 0 if (li == 0 and wi == 0) else round(words[li][wi]['s'] - 0.05, 3)
     beats.append(b)
-res = {'audio': f'vo/{slug}.mp3', 'musicSrc': S.get('musicSrc', 'music_story_tension.mp3'), 'music': S.get('music', 0.07), 'musicStart': S.get('musicStart', 0),
+res = {'audio': f'vo/{slug}.mp3', 'musicSrc': S.get('musicSrc', 'music_slowed_lofi.mp3'), 'music': S.get('music', 0), 'musicStart': S.get('musicStart', 0),
        'note': S.get('note'), 'end': round(cur + 0.6, 2), 'words': [w for lw in words for w in lw], 'beats': beats}
 json.dump(res, open(out, 'w'), ensure_ascii=False, indent=1)
 print('Dauer', round(cur, 1), 's →', out)

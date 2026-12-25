@@ -22,3 +22,14 @@ Top: „Warum bin ich sofort im Minus?“ 196.000, „5 Vorteile Altersvorsorged
 - Render: `npx remotion render src/index.ts Duo out/DU-NNN.mp4 --props=content/duo/duNNN.json --browser-executable=/usr/bin/google-chrome --codec=h264 --concurrency=2`
 - Posen Bagger (Fragesteller): bagger_worried (Hook-Nahaufnahme), bagger_think, bagger_talk, bagger_point, bagger_up (am Ende zufrieden). NICHT bagger_shock/serious (unscharf/fehlerhaft).
 - Caption: Frage wiederholen + „Jeden Tag Immo-Wissen. Keine Steuerberatung.“ + 5 Hashtags. Immer als KI-generiert markieren.
+
+## Ab 25.12.2026: Stimme + Musik
+- STIMME (ab 02.01.2027): ElevenLabs statt lokaler Stimme. Bulle = „Lennard“ (HNYELfQMgCeL9N0RGyxo), Bagger = „Finn“ (1J0wWp4zPQIvsK7Xwh34), Modell eleven_v4.
+  1. `python pipeline/tts_lines.py content/duo/duNNN_script.json` → Sprechfassung je Zeile + Zeichensumme.
+  2. ElevenLabs account_get_usage: Restzeichen (character_limit − character_count) müssen Zeichensumme + 100 abdecken, sonst lokale Stimme (tts_dialog.py) als Fallback.
+  3. creative_create_flow, dann je Zeile creative_generate_speech (prompt = Sprechfassung, model_id eleven_v4, voice_id, generations_count 1, flow_id). Warten bis fertig (creative_get_flow_run_status), dann creative_get_generations → preview_url mit curl laden → `ffmpeg -i x.mp3 -ar 24000 -ac 1 work/duNNN/line_XX.wav`. Nie eine Generierung doppelt starten.
+  4. duo_build.py mit Tempo 1.05 (ElevenLabs spricht schon natürlich).
+- MUSIK: lizenzfreie „Slowed“-Lofi-Musik public/music_slowed_lofi.mp3 (selbst generiert, Higgsfield/ElevenLabs Music). Geschützte Songs NIE in die Datei einbauen.
+  - Render IMMER mit `"music": 0` → out/DU-NNN_ig.mp4 (für Instagram).
+  - `sh pipeline/add_music.sh out/DU-NNN_ig.mp4 out/DU-NNN.mp4` → Version mit Lofi für TikTok/YouTube/Facebook.
+  - Instagram bekommt den echten Song „Still Love You (slowed)“ legal über Metricool instagramData.audioConfiguration aus der Instagram-Musikbibliothek.
