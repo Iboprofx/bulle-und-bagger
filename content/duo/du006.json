@@ -1,0 +1,1231 @@
+{
+ "audio": "vo/du006.mp3",
+ "musicSrc": "music_slowed_lofi.mp3",
+ "music": 0,
+ "musicStart": 0,
+ "note": "Beispielrechnung, Grenzsteuersatz 35 % · keine Steuerberatung",
+ "end": 64.66,
+ "words": [
+  {
+   "w": "Ich",
+   "s": 0.004,
+   "e": 0.124,
+   "who": "bagger"
+  },
+  {
+   "w": "muss",
+   "s": 0.088,
+   "e": 0.208,
+   "who": "bagger"
+  },
+  {
+   "w": "1.100 €",
+   "s": 0.204,
+   "e": 1.831,
+   "who": "bagger"
+  },
+  {
+   "w": "Steuern",
+   "s": 1.845,
+   "e": 2.158,
+   "who": "bagger"
+  },
+  {
+   "w": "nachzahlen.",
+   "s": 2.172,
+   "e": 2.942,
+   "who": "bagger"
+  },
+  {
+   "w": "Dabei",
+   "s": 2.954,
+   "e": 3.141,
+   "who": "bagger"
+  },
+  {
+   "w": "vermiete",
+   "s": 3.153,
+   "e": 3.432,
+   "who": "bagger"
+  },
+  {
+   "w": "ich",
+   "s": 3.44,
+   "e": 3.56,
+   "who": "bagger"
+  },
+  {
+   "w": "doch",
+   "s": 3.528,
+   "e": 3.691,
+   "who": "bagger"
+  },
+  {
+   "w": "nur",
+   "s": 3.706,
+   "e": 3.826,
+   "who": "bagger"
+  },
+  {
+   "w": "eine",
+   "s": 3.837,
+   "e": 3.975,
+   "who": "bagger"
+  },
+  {
+   "w": "Wohnung!",
+   "s": 3.984,
+   "e": 4.176,
+   "who": "bagger"
+  },
+  {
+   "w": "Ganz",
+   "s": 4.698,
+   "e": 4.827,
+   "who": "bulle"
+  },
+  {
+   "w": "normal.",
+   "s": 4.841,
+   "e": 5.164,
+   "who": "bulle"
+  },
+  {
+   "w": "Viele",
+   "s": 5.801,
+   "e": 6.083,
+   "who": "bulle"
+  },
+  {
+   "w": "Vermieter",
+   "s": 6.101,
+   "e": 6.564,
+   "who": "bulle"
+  },
+  {
+   "w": "vergessen",
+   "s": 6.576,
+   "e": 6.809,
+   "who": "bulle"
+  },
+  {
+   "w": "Werbungskosten.",
+   "s": 6.821,
+   "e": 7.604,
+   "who": "bulle"
+  },
+  {
+   "w": "Hier",
+   "s": 8.241,
+   "e": 8.444,
+   "who": "bulle"
+  },
+  {
+   "w": "sind",
+   "s": 8.458,
+   "e": 8.607,
+   "who": "bulle"
+  },
+  {
+   "w": "fünf",
+   "s": 8.621,
+   "e": 8.824,
+   "who": "bulle"
+  },
+  {
+   "w": "Beispiele.",
+   "s": 8.841,
+   "e": 9.363,
+   "who": "bulle"
+  },
+  {
+   "w": "Nummer",
+   "s": 9.589,
+   "e": 9.709,
+   "who": "bulle"
+  },
+  {
+   "w": "eins:",
+   "s": 9.713,
+   "e": 10.346,
+   "who": "bulle"
+  },
+  {
+   "w": "Fahrten",
+   "s": 10.38,
+   "e": 11.051,
+   "who": "bulle"
+  },
+  {
+   "w": "zur",
+   "s": 11.064,
+   "e": 11.184,
+   "who": "bulle"
+  },
+  {
+   "w": "Wohnung.",
+   "s": 11.187,
+   "e": 11.459,
+   "who": "bulle"
+  },
+  {
+   "w": "30",
+   "s": 11.52,
+   "e": 12.612,
+   "who": "bulle"
+  },
+  {
+   "w": "Cent",
+   "s": 12.629,
+   "e": 12.835,
+   "who": "bulle"
+  },
+  {
+   "w": "pro",
+   "s": 12.847,
+   "e": 12.967,
+   "who": "bulle"
+  },
+  {
+   "w": "gefahrenem",
+   "s": 12.967,
+   "e": 13.422,
+   "who": "bulle"
+  },
+  {
+   "w": "Kilometer,",
+   "s": 13.439,
+   "e": 14.03,
+   "who": "bulle"
+  },
+  {
+   "w": "hin",
+   "s": 14.07,
+   "e": 14.358,
+   "who": "bulle"
+  },
+  {
+   "w": "und",
+   "s": 14.374,
+   "e": 14.51,
+   "who": "bulle"
+  },
+  {
+   "w": "zurück.",
+   "s": 14.523,
+   "e": 14.759,
+   "who": "bulle"
+  },
+  {
+   "w": "Zwölf",
+   "s": 15.037,
+   "e": 15.295,
+   "who": "bulle"
+  },
+  {
+   "w": "Fahrten,",
+   "s": 15.307,
+   "e": 15.582,
+   "who": "bulle"
+  },
+  {
+   "w": "je",
+   "s": 15.594,
+   "e": 15.714,
+   "who": "bulle"
+  },
+  {
+   "w": "25",
+   "s": 15.676,
+   "e": 16.928,
+   "who": "bulle"
+  },
+  {
+   "w": "Kilometer",
+   "s": 16.941,
+   "e": 17.269,
+   "who": "bulle"
+  },
+  {
+   "w": "einfach.",
+   "s": 17.277,
+   "e": 17.456,
+   "who": "bulle"
+  },
+  {
+   "w": "Das",
+   "s": 17.464,
+   "e": 17.96,
+   "who": "bulle"
+  },
+  {
+   "w": "sind",
+   "s": 17.971,
+   "e": 18.109,
+   "who": "bulle"
+  },
+  {
+   "w": "180 €.",
+   "s": 18.12,
+   "e": 19.158,
+   "who": "bulle"
+  },
+  {
+   "w": "Sogar",
+   "s": 19.641,
+   "e": 19.792,
+   "who": "bagger"
+  },
+  {
+   "w": "die",
+   "s": 19.805,
+   "e": 19.949,
+   "who": "bagger"
+  },
+  {
+   "w": "Fahrten",
+   "s": 19.964,
+   "e": 20.289,
+   "who": "bagger"
+  },
+  {
+   "w": "zählen?",
+   "s": 20.306,
+   "e": 20.667,
+   "who": "bagger"
+  },
+  {
+   "w": "Nummer",
+   "s": 21.038,
+   "e": 21.158,
+   "who": "bulle"
+  },
+  {
+   "w": "zwei:",
+   "s": 21.151,
+   "e": 21.962,
+   "who": "bulle"
+  },
+  {
+   "w": "Finanzierungskosten.",
+   "s": 21.973,
+   "e": 22.706,
+   "who": "bulle"
+  },
+  {
+   "w": "Notar",
+   "s": 22.718,
+   "e": 23.439,
+   "who": "bulle"
+  },
+  {
+   "w": "und",
+   "s": 23.464,
+   "e": 23.691,
+   "who": "bulle"
+  },
+  {
+   "w": "Grundbuch",
+   "s": 23.716,
+   "e": 24.086,
+   "who": "bulle"
+  },
+  {
+   "w": "für",
+   "s": 24.098,
+   "e": 24.218,
+   "who": "bulle"
+  },
+  {
+   "w": "die",
+   "s": 24.216,
+   "e": 24.336,
+   "who": "bulle"
+  },
+  {
+   "w": "Grundschuld,",
+   "s": 24.335,
+   "e": 24.722,
+   "who": "bulle"
+  },
+  {
+   "w": "hier",
+   "s": 24.733,
+   "e": 24.875,
+   "who": "bulle"
+  },
+  {
+   "w": "1.400 €.",
+   "s": 24.886,
+   "e": 26.721,
+   "who": "bulle"
+  },
+  {
+   "w": "Nummer",
+   "s": 27.097,
+   "e": 27.217,
+   "who": "bulle"
+  },
+  {
+   "w": "drei:",
+   "s": 27.193,
+   "e": 28.045,
+   "who": "bulle"
+  },
+  {
+   "w": "Inserate",
+   "s": 28.076,
+   "e": 28.523,
+   "who": "bulle"
+  },
+  {
+   "w": "für",
+   "s": 28.538,
+   "e": 28.672,
+   "who": "bulle"
+  },
+  {
+   "w": "die",
+   "s": 28.686,
+   "e": 28.815,
+   "who": "bulle"
+  },
+  {
+   "w": "Mietersuche.",
+   "s": 28.823,
+   "e": 29.188,
+   "who": "bulle"
+  },
+  {
+   "w": "Zum",
+   "s": 29.199,
+   "e": 29.319,
+   "who": "bulle"
+  },
+  {
+   "w": "Beispiel",
+   "s": 29.312,
+   "e": 30.073,
+   "who": "bulle"
+  },
+  {
+   "w": "120 €.",
+   "s": 30.082,
+   "e": 31.283,
+   "who": "bulle"
+  },
+  {
+   "w": "Nummer",
+   "s": 31.66,
+   "e": 31.797,
+   "who": "bulle"
+  },
+  {
+   "w": "vier:",
+   "s": 31.804,
+   "e": 32.226,
+   "who": "bulle"
+  },
+  {
+   "w": "Leerstand.",
+   "s": 32.25,
+   "e": 32.932,
+   "who": "bulle"
+  },
+  {
+   "w": "Zwei",
+   "s": 32.955,
+   "e": 33.879,
+   "who": "bulle"
+  },
+  {
+   "w": "Monate",
+   "s": 33.957,
+   "e": 34.227,
+   "who": "bulle"
+  },
+  {
+   "w": "laufende",
+   "s": 34.236,
+   "e": 34.528,
+   "who": "bulle"
+  },
+  {
+   "w": "Kosten",
+   "s": 34.541,
+   "e": 34.787,
+   "who": "bulle"
+  },
+  {
+   "w": "ohne",
+   "s": 34.8,
+   "e": 34.933,
+   "who": "bulle"
+  },
+  {
+   "w": "Mieter:",
+   "s": 34.944,
+   "e": 35.175,
+   "who": "bulle"
+  },
+  {
+   "w": "460 €.",
+   "s": 35.191,
+   "e": 37.247,
+   "who": "bulle"
+  },
+  {
+   "w": "Auch",
+   "s": 37.732,
+   "e": 37.861,
+   "who": "bagger"
+  },
+  {
+   "w": "wenn",
+   "s": 37.873,
+   "e": 38.04,
+   "who": "bagger"
+  },
+  {
+   "w": "gar",
+   "s": 38.057,
+   "e": 38.237,
+   "who": "bagger"
+  },
+  {
+   "w": "keiner",
+   "s": 38.253,
+   "e": 38.5,
+   "who": "bagger"
+  },
+  {
+   "w": "drin",
+   "s": 38.516,
+   "e": 38.738,
+   "who": "bagger"
+  },
+  {
+   "w": "wohnt?",
+   "s": 38.757,
+   "e": 39.077,
+   "who": "bagger"
+  },
+  {
+   "w": "Ja,",
+   "s": 39.442,
+   "e": 39.578,
+   "who": "bulle"
+  },
+  {
+   "w": "solange",
+   "s": 39.858,
+   "e": 40.183,
+   "who": "bulle"
+  },
+  {
+   "w": "du",
+   "s": 40.201,
+   "e": 40.321,
+   "who": "bulle"
+  },
+  {
+   "w": "ernsthaft",
+   "s": 40.337,
+   "e": 40.724,
+   "who": "bulle"
+  },
+  {
+   "w": "vermieten",
+   "s": 40.736,
+   "e": 41.045,
+   "who": "bulle"
+  },
+  {
+   "w": "willst.",
+   "s": 41.055,
+   "e": 41.245,
+   "who": "bulle"
+  },
+  {
+   "w": "Nummer",
+   "s": 41.579,
+   "e": 41.699,
+   "who": "bulle"
+  },
+  {
+   "w": "fünf:",
+   "s": 41.686,
+   "e": 42.51,
+   "who": "bulle"
+  },
+  {
+   "w": "Mietkonto,",
+   "s": 42.516,
+   "e": 42.859,
+   "who": "bulle"
+  },
+  {
+   "w": "Porto",
+   "s": 42.876,
+   "e": 43.239,
+   "who": "bulle"
+  },
+  {
+   "w": "und",
+   "s": 43.258,
+   "e": 43.423,
+   "who": "bulle"
+  },
+  {
+   "w": "Telefon.",
+   "s": 43.442,
+   "e": 43.659,
+   "who": "bulle"
+  },
+  {
+   "w": "Zusammen",
+   "s": 43.674,
+   "e": 44.425,
+   "who": "bulle"
+  },
+  {
+   "w": "140 €.",
+   "s": 44.436,
+   "e": 45.647,
+   "who": "bulle"
+  },
+  {
+   "w": "Und",
+   "s": 46.098,
+   "e": 46.218,
+   "who": "bagger"
+  },
+  {
+   "w": "was",
+   "s": 46.2,
+   "e": 46.326,
+   "who": "bagger"
+  },
+  {
+   "w": "bringt",
+   "s": 46.34,
+   "e": 46.587,
+   "who": "bagger"
+  },
+  {
+   "w": "mir",
+   "s": 46.601,
+   "e": 46.745,
+   "who": "bagger"
+  },
+  {
+   "w": "das?",
+   "s": 46.761,
+   "e": 46.905,
+   "who": "bagger"
+  },
+  {
+   "w": "2.300 €",
+   "s": 47.393,
+   "e": 49.073,
+   "who": "bulle"
+  },
+  {
+   "w": "Werbungskosten.",
+   "s": 49.085,
+   "e": 49.878,
+   "who": "bulle"
+  },
+  {
+   "w": "Bei",
+   "s": 49.927,
+   "e": 50.357,
+   "who": "bulle"
+  },
+  {
+   "w": "35",
+   "s": 50.368,
+   "e": 50.876,
+   "who": "bulle"
+  },
+  {
+   "w": "Prozent",
+   "s": 50.888,
+   "e": 51.159,
+   "who": "bulle"
+  },
+  {
+   "w": "Steuersatz",
+   "s": 51.171,
+   "e": 51.605,
+   "who": "bulle"
+  },
+  {
+   "w": "sind",
+   "s": 51.62,
+   "e": 51.776,
+   "who": "bulle"
+  },
+  {
+   "w": "das",
+   "s": 51.786,
+   "e": 51.906,
+   "who": "bulle"
+  },
+  {
+   "w": "805 €",
+   "s": 51.943,
+   "e": 53.191,
+   "who": "bulle"
+  },
+  {
+   "w": "weniger",
+   "s": 53.199,
+   "e": 53.43,
+   "who": "bulle"
+  },
+  {
+   "w": "Steuern.",
+   "s": 53.442,
+   "e": 53.708,
+   "who": "bulle"
+  },
+  {
+   "w": "Aber",
+   "s": 54.034,
+   "e": 54.163,
+   "who": "bagger"
+  },
+  {
+   "w": "mein",
+   "s": 54.175,
+   "e": 54.342,
+   "who": "bagger"
+  },
+  {
+   "w": "Bescheid",
+   "s": 54.356,
+   "e": 54.741,
+   "who": "bagger"
+  },
+  {
+   "w": "ist",
+   "s": 54.754,
+   "e": 54.874,
+   "who": "bagger"
+  },
+  {
+   "w": "schon",
+   "s": 54.855,
+   "e": 55.043,
+   "who": "bagger"
+  },
+  {
+   "w": "da.",
+   "s": 55.065,
+   "e": 55.252,
+   "who": "bagger"
+  },
+  {
+   "w": "Dann",
+   "s": 55.68,
+   "e": 55.8,
+   "who": "bulle"
+  },
+  {
+   "w": "leg",
+   "s": 55.783,
+   "e": 55.909,
+   "who": "bulle"
+  },
+  {
+   "w": "innerhalb",
+   "s": 55.921,
+   "e": 56.23,
+   "who": "bulle"
+  },
+  {
+   "w": "eines",
+   "s": 56.244,
+   "e": 56.507,
+   "who": "bulle"
+  },
+  {
+   "w": "Monats",
+   "s": 56.526,
+   "e": 56.906,
+   "who": "bulle"
+  },
+  {
+   "w": "Einspruch",
+   "s": 56.922,
+   "e": 57.309,
+   "who": "bulle"
+  },
+  {
+   "w": "ein.",
+   "s": 57.329,
+   "e": 57.563,
+   "who": "bulle"
+  },
+  {
+   "w": "Und",
+   "s": 57.622,
+   "e": 58.45,
+   "who": "bulle"
+  },
+  {
+   "w": "sammle",
+   "s": 58.505,
+   "e": 58.866,
+   "who": "bulle"
+  },
+  {
+   "w": "alle",
+   "s": 58.883,
+   "e": 59.049,
+   "who": "bulle"
+  },
+  {
+   "w": "Belege.",
+   "s": 59.064,
+   "e": 59.387,
+   "who": "bulle"
+  },
+  {
+   "w": "Rechne",
+   "s": 59.693,
+   "e": 59.919,
+   "who": "bulle"
+  },
+  {
+   "w": "deine",
+   "s": 59.93,
+   "e": 60.05,
+   "who": "bulle"
+  },
+  {
+   "w": "Wohnung",
+   "s": 60.047,
+   "e": 60.325,
+   "who": "bulle"
+  },
+  {
+   "w": "mit",
+   "s": 60.338,
+   "e": 60.471,
+   "who": "bulle"
+  },
+  {
+   "w": "immoevaluator.de.",
+   "s": 60.487,
+   "e": 62.694,
+   "who": "bulle"
+  },
+  {
+   "w": "Schreib",
+   "s": 62.709,
+   "e": 63.037,
+   "who": "bulle"
+  },
+  {
+   "w": "RECHNER",
+   "s": 63.051,
+   "e": 63.364,
+   "who": "bulle"
+  },
+  {
+   "w": "in",
+   "s": 63.378,
+   "e": 63.498,
+   "who": "bulle"
+  },
+  {
+   "w": "die",
+   "s": 63.44,
+   "e": 63.56,
+   "who": "bulle"
+  },
+  {
+   "w": "Kommentare.",
+   "s": 63.511,
+   "e": 63.723,
+   "who": "bulle"
+  }
+ ],
+ "beats": [
+  {
+   "head": [
+    "1.100 € nachzahlen",
+    "als Vermieter?"
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_crossed",
+   "t": 0
+  },
+  {
+   "head": [
+    "1.100 € nachzahlen",
+    "als Vermieter?"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_crossed",
+   "big": {
+    "value": "1.100 €",
+    "label": "Nachzahlung (Beispiel)",
+    "tone": "red"
+   },
+   "t": 2.122
+  },
+  {
+   "head": [
+    "5 vergessene",
+    "Werbungskosten"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_explain",
+   "icons": [
+    {
+     "e": "🧾",
+     "label": "Anlage V",
+     "tone": "blue"
+    },
+    {
+     "e": "🏠",
+     "label": "Vermietung",
+     "tone": "blue"
+    }
+   ],
+   "t": 4.648
+  },
+  {
+   "head": [
+    "Nummer 1",
+    "Fahrten"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_point",
+   "icons": [
+    {
+     "e": "🚗",
+     "label": "0,30 € je km",
+     "tone": "blue"
+    },
+    {
+     "e": "🔑",
+     "label": "hin + zurück",
+     "tone": "blue"
+    }
+   ],
+   "t": 9.539
+  },
+  {
+   "head": [
+    "Nummer 1",
+    "Fahrten"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_explain",
+   "big": {
+    "value": "180 €",
+    "label": "12 × 50 km × 0,30 €",
+    "tone": "green"
+   },
+   "t": 17.414
+  },
+  {
+   "head": [
+    "Sogar die",
+    "Fahrten?"
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_talk",
+   "bulle": "bulle_crossed",
+   "t": 19.591
+  },
+  {
+   "head": [
+    "Nummer 2",
+    "Finanzierung"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_point",
+   "icons": [
+    {
+     "e": "📝",
+     "label": "Notar Grundschuld",
+     "tone": "blue"
+    },
+    {
+     "e": "🏦",
+     "label": "Grundbuch",
+     "tone": "blue"
+    }
+   ],
+   "t": 20.988
+  },
+  {
+   "head": [
+    "Nummer 2",
+    "Finanzierung"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_explain",
+   "big": {
+    "value": "1.400 €",
+    "label": "Finanzierungskosten",
+    "tone": "green"
+   },
+   "t": 24.683
+  },
+  {
+   "head": [
+    "Nummer 3",
+    "Inserate"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_point",
+   "icons": [
+    {
+     "e": "📰",
+     "label": "Mietersuche",
+     "tone": "blue"
+    }
+   ],
+   "t": 27.047
+  },
+  {
+   "head": [
+    "Nummer 3",
+    "Inserate"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_explain",
+   "big": {
+    "value": "120 €",
+    "label": "Inserate",
+    "tone": "green"
+   },
+   "t": 29.149
+  },
+  {
+   "head": [
+    "Nummer 4",
+    "Leerstand"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_point",
+   "icons": [
+    {
+     "e": "⏰",
+     "label": "2 Monate ohne Mieter",
+     "tone": "blue"
+    }
+   ],
+   "t": 31.61
+  },
+  {
+   "head": [
+    "Nummer 4",
+    "Leerstand"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_explain",
+   "big": {
+    "value": "460 €",
+    "label": "laufende Kosten",
+    "tone": "green"
+   },
+   "t": 35.141
+  },
+  {
+   "head": [
+    "Keiner wohnt",
+    "drin?"
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_talk",
+   "bulle": "bulle_crossed",
+   "t": 37.682
+  },
+  {
+   "head": [
+    "Nummer 4",
+    "Leerstand"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_you",
+   "icons": [
+    {
+     "e": "✅",
+     "label": "ernsthaft vermieten",
+     "tone": "green"
+    }
+   ],
+   "t": 39.392
+  },
+  {
+   "head": [
+    "Nummer 5",
+    "Verwaltung"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_point",
+   "icons": [
+    {
+     "e": "💳",
+     "label": "Mietkonto",
+     "tone": "blue"
+    },
+    {
+     "e": "✉️",
+     "label": "Porto",
+     "tone": "blue"
+    },
+    {
+     "e": "📞",
+     "label": "Telefon",
+     "tone": "blue"
+    }
+   ],
+   "t": 41.529
+  },
+  {
+   "head": [
+    "Nummer 5",
+    "Verwaltung"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_explain",
+   "big": {
+    "value": "140 €",
+    "label": "Verwaltungskosten",
+    "tone": "green"
+   },
+   "t": 43.624
+  },
+  {
+   "head": [
+    "Was bringt",
+    "mir das?"
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_talk",
+   "bulle": "bulle_crossed",
+   "t": 46.048
+  },
+  {
+   "head": [
+    "Zusammen",
+    "2.300 €"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_explain",
+   "big": {
+    "value": "2.300 €",
+    "label": "Werbungskosten",
+    "tone": "blue"
+   },
+   "t": 47.343
+  },
+  {
+   "head": [
+    "Weniger",
+    "Steuern"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_you",
+   "big": {
+    "value": "805 €",
+    "label": "weniger Steuer bei 35 %",
+    "tone": "green"
+   },
+   "t": 49.877
+  },
+  {
+   "head": [
+    "Bescheid",
+    "schon da?"
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_crossed",
+   "t": 53.984
+  },
+  {
+   "head": [
+    "Aber:",
+    "Einspruch"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_up",
+   "tone": "green",
+   "icons": [
+    {
+     "e": "📄",
+     "label": "1 Monat Frist",
+     "tone": "green"
+    },
+    {
+     "e": "🧾",
+     "label": "Belege sammeln",
+     "tone": "green"
+    }
+   ],
+   "t": 55.63
+  },
+  {
+   "head": [
+    "Vor dem Kauf rechnen",
+    "immoevaluator.de"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_you",
+   "tone": "blue",
+   "icons": [
+    {
+     "e": "🧮",
+     "label": "kostenlos rechnen",
+     "tone": "blue"
+    }
+   ],
+   "t": 59.643
+  },
+  {
+   "head": [
+    "Kommentiere",
+    "„Rechner“"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_point",
+   "tone": "gold",
+   "icons": [
+    {
+     "e": "💬",
+     "label": "RECHNER",
+     "tone": "gold"
+    }
+   ],
+   "t": 62.659
+  }
+ ]
+}

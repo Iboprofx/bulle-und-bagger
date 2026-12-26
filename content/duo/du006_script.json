@@ -1,0 +1,470 @@
+{
+ "lines": [
+  {
+   "who": "bagger",
+   "text": "Ich muss 1.100 € Steuern nachzahlen. Dabei vermiete ich doch nur eine Wohnung!"
+  },
+  {
+   "who": "bulle",
+   "text": "Ganz normal. Viele Vermieter vergessen Werbungskosten. Hier sind fünf Beispiele."
+  },
+  {
+   "who": "bulle",
+   "text": "Nummer eins: Fahrten zur Wohnung. 30 Cent pro gefahrenem Kilometer, hin und zurück."
+  },
+  {
+   "who": "bulle",
+   "text": "Zwölf Fahrten, je 25 Kilometer einfach. Das sind 180 €."
+  },
+  {
+   "who": "bagger",
+   "text": "Sogar die Fahrten zählen?"
+  },
+  {
+   "who": "bulle",
+   "text": "Nummer zwei: Finanzierungskosten. Notar und Grundbuch für die Grundschuld, hier 1.400 €."
+  },
+  {
+   "who": "bulle",
+   "text": "Nummer drei: Inserate für die Mietersuche. Zum Beispiel 120 €."
+  },
+  {
+   "who": "bulle",
+   "text": "Nummer vier: Leerstand. Zwei Monate laufende Kosten ohne Mieter: 460 €."
+  },
+  {
+   "who": "bagger",
+   "text": "Auch wenn gar keiner drin wohnt?"
+  },
+  {
+   "who": "bulle",
+   "text": "Ja, solange du ernsthaft vermieten willst."
+  },
+  {
+   "who": "bulle",
+   "text": "Nummer fünf: Mietkonto, Porto und Telefon. Zusammen 140 €."
+  },
+  {
+   "who": "bagger",
+   "text": "Und was bringt mir das?"
+  },
+  {
+   "who": "bulle",
+   "text": "2.300 € Werbungskosten. Bei 35 Prozent Steuersatz sind das 805 € weniger Steuern."
+  },
+  {
+   "who": "bagger",
+   "text": "Aber mein Bescheid ist schon da."
+  },
+  {
+   "who": "bulle",
+   "text": "Dann leg innerhalb eines Monats Einspruch ein. Und sammle alle Belege."
+  },
+  {
+   "who": "bulle",
+   "text": "Rechne deine Wohnung mit immoevaluator.de. Schreib RECHNER in die Kommentare."
+  }
+ ],
+ "beats": [
+  {
+   "line": 0,
+   "word": 0,
+   "head": [
+    "1.100 € nachzahlen",
+    "als Vermieter?"
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_crossed"
+  },
+  {
+   "line": 0,
+   "word": 4,
+   "head": [
+    "1.100 € nachzahlen",
+    "als Vermieter?"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_crossed",
+   "big": {
+    "value": "1.100 €",
+    "label": "Nachzahlung (Beispiel)",
+    "tone": "red"
+   }
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "head": [
+    "5 vergessene",
+    "Werbungskosten"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_explain",
+   "icons": [
+    {
+     "e": "🧾",
+     "label": "Anlage V",
+     "tone": "blue"
+    },
+    {
+     "e": "🏠",
+     "label": "Vermietung",
+     "tone": "blue"
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "head": [
+    "Nummer 1",
+    "Fahrten"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_point",
+   "icons": [
+    {
+     "e": "🚗",
+     "label": "0,30 € je km",
+     "tone": "blue"
+    },
+    {
+     "e": "🔑",
+     "label": "hin + zurück",
+     "tone": "blue"
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "word": 6,
+   "head": [
+    "Nummer 1",
+    "Fahrten"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_explain",
+   "big": {
+    "value": "180 €",
+    "label": "12 × 50 km × 0,30 €",
+    "tone": "green"
+   }
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "head": [
+    "Sogar die",
+    "Fahrten?"
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_talk",
+   "bulle": "bulle_crossed"
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "head": [
+    "Nummer 2",
+    "Finanzierung"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_point",
+   "icons": [
+    {
+     "e": "📝",
+     "label": "Notar Grundschuld",
+     "tone": "blue"
+    },
+    {
+     "e": "🏦",
+     "label": "Grundbuch",
+     "tone": "blue"
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "word": 9,
+   "head": [
+    "Nummer 2",
+    "Finanzierung"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_explain",
+   "big": {
+    "value": "1.400 €",
+    "label": "Finanzierungskosten",
+    "tone": "green"
+   }
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "head": [
+    "Nummer 3",
+    "Inserate"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_point",
+   "icons": [
+    {
+     "e": "📰",
+     "label": "Mietersuche",
+     "tone": "blue"
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "word": 6,
+   "head": [
+    "Nummer 3",
+    "Inserate"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_explain",
+   "big": {
+    "value": "120 €",
+    "label": "Inserate",
+    "tone": "green"
+   }
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "head": [
+    "Nummer 4",
+    "Leerstand"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_point",
+   "icons": [
+    {
+     "e": "⏰",
+     "label": "2 Monate ohne Mieter",
+     "tone": "blue"
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "word": 9,
+   "head": [
+    "Nummer 4",
+    "Leerstand"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_explain",
+   "big": {
+    "value": "460 €",
+    "label": "laufende Kosten",
+    "tone": "green"
+   }
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "head": [
+    "Keiner wohnt",
+    "drin?"
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_talk",
+   "bulle": "bulle_crossed"
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "head": [
+    "Nummer 4",
+    "Leerstand"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_you",
+   "icons": [
+    {
+     "e": "✅",
+     "label": "ernsthaft vermieten",
+     "tone": "green"
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "word": 0,
+   "head": [
+    "Nummer 5",
+    "Verwaltung"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_point",
+   "icons": [
+    {
+     "e": "💳",
+     "label": "Mietkonto",
+     "tone": "blue"
+    },
+    {
+     "e": "✉️",
+     "label": "Porto",
+     "tone": "blue"
+    },
+    {
+     "e": "📞",
+     "label": "Telefon",
+     "tone": "blue"
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "word": 6,
+   "head": [
+    "Nummer 5",
+    "Verwaltung"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_explain",
+   "big": {
+    "value": "140 €",
+    "label": "Verwaltungskosten",
+    "tone": "green"
+   }
+  },
+  {
+   "line": 11,
+   "word": 0,
+   "head": [
+    "Was bringt",
+    "mir das?"
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_talk",
+   "bulle": "bulle_crossed"
+  },
+  {
+   "line": 12,
+   "word": 0,
+   "head": [
+    "Zusammen",
+    "2.300 €"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_explain",
+   "big": {
+    "value": "2.300 €",
+    "label": "Werbungskosten",
+    "tone": "blue"
+   }
+  },
+  {
+   "line": 12,
+   "word": 2,
+   "head": [
+    "Weniger",
+    "Steuern"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_you",
+   "big": {
+    "value": "805 €",
+    "label": "weniger Steuer bei 35 %",
+    "tone": "green"
+   }
+  },
+  {
+   "line": 13,
+   "word": 0,
+   "head": [
+    "Bescheid",
+    "schon da?"
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_crossed"
+  },
+  {
+   "line": 14,
+   "word": 0,
+   "head": [
+    "Aber:",
+    "Einspruch"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_up",
+   "tone": "green",
+   "icons": [
+    {
+     "e": "📄",
+     "label": "1 Monat Frist",
+     "tone": "green"
+    },
+    {
+     "e": "🧾",
+     "label": "Belege sammeln",
+     "tone": "green"
+    }
+   ]
+  },
+  {
+   "line": 15,
+   "word": 0,
+   "head": [
+    "Vor dem Kauf rechnen",
+    "immoevaluator.de"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_you",
+   "tone": "blue",
+   "icons": [
+    {
+     "e": "🧮",
+     "label": "kostenlos rechnen",
+     "tone": "blue"
+    }
+   ]
+  },
+  {
+   "line": 15,
+   "word": 5,
+   "head": [
+    "Kommentiere",
+    "„Rechner“"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_point",
+   "tone": "gold",
+   "icons": [
+    {
+     "e": "💬",
+     "label": "RECHNER",
+     "tone": "gold"
+    }
+   ]
+  }
+ ],
+ "note": "Beispielrechnung, Grenzsteuersatz 35 % · keine Steuerberatung",
+ "musicSrc": "music_slowed_lofi.mp3",
+ "music": 0,
+ "musicStart": 0
+}
