@@ -1,0 +1,427 @@
+{
+ "lines": [
+  {
+   "who": "bagger",
+   "text": "Ich zahle 1.000 € Miete im Monat. Wäre Kaufen nicht viel schlauer?"
+  },
+  {
+   "who": "bulle",
+   "text": "Ganz normal, die Frage. Rechnen wir ein Beispiel über 20 Jahre durch."
+  },
+  {
+   "who": "bulle",
+   "text": "Nummer 1: Kaufen. Wohnung 300.000 €, plus 30.000 € Nebenkosten, 60.000 € Eigenkapital."
+  },
+  {
+   "who": "bulle",
+   "text": "Rate bei 4 Prozent Zins, 2 Prozent Tilgung: 1.350 €. Plus 150 € Rücklage."
+  },
+  {
+   "who": "bagger",
+   "text": "Also 1.500 € im Monat statt 1.000?"
+  },
+  {
+   "who": "bulle",
+   "text": "Nummer 2: Mieten. Du legst 60.000 € und anfangs 500 € Differenz im Monat in ETFs an."
+  },
+  {
+   "who": "bulle",
+   "text": "Nummer 3: Nach 20 Jahren, bei 1,5 Prozent Wertzuwachs pro Jahr: Wohnung 404.000 €."
+  },
+  {
+   "who": "bagger",
+   "text": "Und die Schulden?"
+  },
+  {
+   "who": "bulle",
+   "text": "Noch 105.000 € Restschuld. Bleiben dem Käufer 299.000 €."
+  },
+  {
+   "who": "bulle",
+   "text": "Der Mieter: bei 5 Prozent Rendite nach Steuer rund 271.000 €."
+  },
+  {
+   "who": "bagger",
+   "text": "Dann ist Kaufen doch besser!"
+  },
+  {
+   "who": "bulle",
+   "text": "Aber: Bei 6 Prozent Rendite hat der Mieter 314.000 €. Es ist meistens knapp."
+  },
+  {
+   "who": "bulle",
+   "text": "Und es klappt nur, wenn der Mieter die Differenz wirklich jeden Monat spart."
+  },
+  {
+   "who": "bulle",
+   "text": "Rechne deine Zahlen mit immoevaluator.de. Schreib RECHNER in die Kommentare."
+  }
+ ],
+ "beats": [
+  {
+   "line": 0,
+   "word": 0,
+   "head": [
+    "Mieten oder",
+    "kaufen?"
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_crossed"
+  },
+  {
+   "line": 0,
+   "word": 5,
+   "head": [
+    "Mieten oder",
+    "kaufen?"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_crossed",
+   "big": {
+    "value": "1.000 €",
+    "label": "Kaltmiete (Beispiel)",
+    "tone": "red"
+   }
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "head": [
+    "20 Jahre",
+    "Beispiel"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_explain",
+   "icons": [
+    {
+     "e": "🏠",
+     "label": "Kaufen",
+     "tone": "blue"
+    },
+    {
+     "e": "🔑",
+     "label": "Mieten",
+     "tone": "blue"
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "head": [
+    "Nummer 1",
+    "Kaufen"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_point",
+   "icons": [
+    {
+     "e": "🏠",
+     "label": "300.000 € Kaufpreis",
+     "tone": "blue"
+    },
+    {
+     "e": "🧾",
+     "label": "30.000 € Nebenkosten",
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "word": 8,
+   "head": [
+    "Nummer 1",
+    "Kaufen"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_explain",
+   "big": {
+    "value": "60.000 €",
+    "label": "Eigenkapital",
+    "tone": "blue"
+   }
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "head": [
+    "Nummer 1",
+    "Kaufen"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_point",
+   "icons": [
+    {
+     "e": "🏦",
+     "label": "4 % Zins",
+     "tone": "blue"
+    },
+    {
+     "e": "📉",
+     "label": "2 % Tilgung",
+     "tone": "blue"
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "word": 8,
+   "head": [
+    "Nummer 1",
+    "Kaufen"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_explain",
+   "big": {
+    "value": "1.350 €",
+    "label": "Rate + 150 € Rücklage",
+    "tone": "red"
+   }
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "head": [
+    "1.500 €",
+    "im Monat?"
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_talk",
+   "bulle": "bulle_crossed"
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "head": [
+    "Nummer 2",
+    "Mieten"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_point",
+   "icons": [
+    {
+     "e": "🔑",
+     "label": "1.000 € Miete",
+     "tone": "blue"
+    },
+    {
+     "e": "📈",
+     "label": "ETF-Sparplan",
+     "tone": "green"
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "word": 8,
+   "head": [
+    "Nummer 2",
+    "Mieten"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_explain",
+   "big": {
+    "value": "500 €",
+    "label": "Differenz pro Monat (anfangs)",
+    "tone": "green"
+   }
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "head": [
+    "Nummer 3",
+    "20 Jahre später"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_point",
+   "icons": [
+    {
+     "e": "📈",
+     "label": "+1,5 % pro Jahr",
+     "tone": "blue"
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "word": 12,
+   "head": [
+    "Nummer 3",
+    "20 Jahre später"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_explain",
+   "big": {
+    "value": "404.000 €",
+    "label": "Wert der Wohnung",
+    "tone": "green"
+   }
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "head": [
+    "Und die",
+    "Schulden?"
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_talk",
+   "bulle": "bulle_crossed"
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "head": [
+    "Käufer",
+    "nach 20 Jahren"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_explain",
+   "big": {
+    "value": "−105.000 €",
+    "label": "Restschuld",
+    "tone": "red"
+   }
+  },
+  {
+   "line": 8,
+   "word": 6,
+   "head": [
+    "Käufer",
+    "nach 20 Jahren"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_you",
+   "big": {
+    "value": "299.000 €",
+    "label": "Vermögen Käufer",
+    "tone": "green"
+   }
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "head": [
+    "Mieter",
+    "nach 20 Jahren"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_explain",
+   "big": {
+    "value": "271.000 €",
+    "label": "Depot bei 5 % nach Steuer",
+    "tone": "green"
+   }
+  },
+  {
+   "line": 10,
+   "word": 0,
+   "head": [
+    "Kaufen",
+    "gewinnt?"
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_talk",
+   "bulle": "bulle_crossed"
+  },
+  {
+   "line": 11,
+   "word": 0,
+   "head": [
+    "Aber:",
+    "6 % Rendite"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_point",
+   "tone": "green",
+   "big": {
+    "value": "314.000 €",
+    "label": "Depot Mieter bei 6 %",
+    "tone": "green"
+   }
+  },
+  {
+   "line": 12,
+   "word": 0,
+   "head": [
+    "Nur mit",
+    "Disziplin"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_you",
+   "tone": "green",
+   "icons": [
+    {
+     "e": "📅",
+     "label": "jeden Monat sparen",
+     "tone": "green"
+    },
+    {
+     "e": "⚖️",
+     "label": "meistens knapp",
+     "tone": "green"
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "word": 0,
+   "head": [
+    "Deine Zahlen rechnen",
+    "immoevaluator.de"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_you",
+   "tone": "blue",
+   "icons": [
+    {
+     "e": "🧮",
+     "label": "kostenlos rechnen",
+     "tone": "blue"
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "word": 5,
+   "head": [
+    "Kommentiere",
+    "„Rechner“"
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_point",
+   "tone": "gold",
+   "icons": [
+    {
+     "e": "💬",
+     "label": "RECHNER",
+     "tone": "gold"
+    }
+   ]
+  }
+ ],
+ "note": "Beispielrechnung: Wert +1,5 %/J., Miete +2 %/J., Anschlusszins 4 % · keine Steuer-/Anlageberatung",
+ "musicSrc": "music_slowed_lofi.mp3",
+ "music": 0,
+ "musicStart": 0
+}
