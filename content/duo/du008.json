@@ -1,0 +1,606 @@
+{
+ "audio": "vo/du008.mp3",
+ "musicSrc": "music_slowed_lofi.mp3",
+ "music": 0,
+ "musicStart": 0,
+ "note": "Beispiel: 800 € Kaltmiete, 65 m², Wohnung abbezahlt, Kosten ca. 140 €/Monat, vor Steuern · keine Steuerberatung",
+ "end": 26.51,
+ "words": [
+  {
+   "w": "Ich",
+   "s": 0.004,
+   "e": 0.124,
+   "who": "bagger"
+  },
+  {
+   "w": "zahl",
+   "s": 0.093,
+   "e": 0.314,
+   "who": "bagger"
+  },
+  {
+   "w": "800 €",
+   "s": 0.332,
+   "e": 2.353,
+   "who": "bagger"
+  },
+  {
+   "w": "Miete.",
+   "s": 2.363,
+   "e": 2.524,
+   "who": "bagger"
+  },
+  {
+   "w": "Was",
+   "s": 2.533,
+   "e": 2.653,
+   "who": "bagger"
+  },
+  {
+   "w": "bleibt",
+   "s": 2.631,
+   "e": 2.843,
+   "who": "bagger"
+  },
+  {
+   "w": "davon",
+   "s": 2.854,
+   "e": 2.993,
+   "who": "bagger"
+  },
+  {
+   "w": "eigentlich",
+   "s": 3.001,
+   "e": 3.33,
+   "who": "bagger"
+  },
+  {
+   "w": "bei",
+   "s": 3.348,
+   "e": 3.468,
+   "who": "bagger"
+  },
+  {
+   "w": "meinem",
+   "s": 3.469,
+   "e": 3.673,
+   "who": "bagger"
+  },
+  {
+   "w": "Vermieter?",
+   "s": 3.688,
+   "e": 4.132,
+   "who": "bagger"
+  },
+  {
+   "w": "Nach",
+   "s": 4.46,
+   "e": 4.58,
+   "who": "bulle"
+  },
+  {
+   "w": "Reparaturen",
+   "s": 4.543,
+   "e": 5.066,
+   "who": "bulle"
+  },
+  {
+   "w": "und",
+   "s": 5.082,
+   "e": 5.219,
+   "who": "bulle"
+  },
+  {
+   "w": "Verwaltung",
+   "s": 5.234,
+   "e": 5.505,
+   "who": "bulle"
+  },
+  {
+   "w": "bleiben",
+   "s": 5.516,
+   "e": 5.766,
+   "who": "bulle"
+  },
+  {
+   "w": "ihm",
+   "s": 5.776,
+   "e": 5.896,
+   "who": "bulle"
+  },
+  {
+   "w": "rund",
+   "s": 5.875,
+   "e": 5.997,
+   "who": "bulle"
+  },
+  {
+   "w": "650 €,",
+   "s": 6.007,
+   "e": 8.252,
+   "who": "bulle"
+  },
+  {
+   "w": "wenn",
+   "s": 8.26,
+   "e": 8.38,
+   "who": "bulle"
+  },
+  {
+   "w": "die",
+   "s": 8.365,
+   "e": 8.485,
+   "who": "bulle"
+  },
+  {
+   "w": "Wohnung",
+   "s": 8.436,
+   "e": 8.661,
+   "who": "bulle"
+  },
+  {
+   "w": "abbezahlt",
+   "s": 8.676,
+   "e": 9.121,
+   "who": "bulle"
+  },
+  {
+   "w": "ist.",
+   "s": 9.136,
+   "e": 9.27,
+   "who": "bulle"
+  },
+  {
+   "w": "Jeden",
+   "s": 9.552,
+   "e": 9.813,
+   "who": "bulle"
+  },
+  {
+   "w": "Monat.",
+   "s": 9.829,
+   "e": 10.274,
+   "who": "bulle"
+  },
+  {
+   "w": "Fast",
+   "s": 10.304,
+   "e": 10.914,
+   "who": "bulle"
+  },
+  {
+   "w": "8.000 €",
+   "s": 10.928,
+   "e": 12.184,
+   "who": "bulle"
+  },
+  {
+   "w": "im",
+   "s": 12.199,
+   "e": 12.319,
+   "who": "bulle"
+  },
+  {
+   "w": "Jahr",
+   "s": 12.303,
+   "e": 12.76,
+   "who": "bulle"
+  },
+  {
+   "w": "–",
+   "s": 12.807,
+   "e": 12.927,
+   "who": "bulle"
+  },
+  {
+   "w": "ein",
+   "s": 12.918,
+   "e": 13.038,
+   "who": "bulle"
+  },
+  {
+   "w": "gebrauchter",
+   "s": 13.031,
+   "e": 13.441,
+   "who": "bulle"
+  },
+  {
+   "w": "Kleinwagen!",
+   "s": 13.454,
+   "e": 13.857,
+   "who": "bulle"
+  },
+  {
+   "w": "Echt",
+   "s": 14.298,
+   "e": 14.483,
+   "who": "bagger"
+  },
+  {
+   "w": "jetzt?!",
+   "s": 14.498,
+   "e": 14.742,
+   "who": "bagger"
+  },
+  {
+   "w": "Dann",
+   "s": 15.462,
+   "e": 15.758,
+   "who": "bagger"
+  },
+  {
+   "w": "bin",
+   "s": 15.777,
+   "e": 15.903,
+   "who": "bagger"
+  },
+  {
+   "w": "ich",
+   "s": 15.917,
+   "e": 16.043,
+   "who": "bagger"
+  },
+  {
+   "w": "ja",
+   "s": 16.056,
+   "e": 16.176,
+   "who": "bagger"
+  },
+  {
+   "w": "der",
+   "s": 16.136,
+   "e": 16.256,
+   "who": "bagger"
+  },
+  {
+   "w": "Dumme!",
+   "s": 16.258,
+   "e": 16.502,
+   "who": "bagger"
+  },
+  {
+   "w": "Nicht",
+   "s": 16.881,
+   "e": 17.001,
+   "who": "bulle"
+  },
+  {
+   "w": "ganz.",
+   "s": 16.993,
+   "e": 17.236,
+   "who": "bulle"
+  },
+  {
+   "w": "Hat",
+   "s": 17.691,
+   "e": 17.819,
+   "who": "bulle"
+  },
+  {
+   "w": "er",
+   "s": 17.831,
+   "e": 17.951,
+   "who": "bulle"
+  },
+  {
+   "w": "noch",
+   "s": 17.91,
+   "e": 18.042,
+   "who": "bulle"
+  },
+  {
+   "w": "einen",
+   "s": 18.053,
+   "e": 18.228,
+   "who": "bulle"
+  },
+  {
+   "w": "Kredit,",
+   "s": 18.246,
+   "e": 18.91,
+   "who": "bulle"
+  },
+  {
+   "w": "geht",
+   "s": 18.926,
+   "e": 19.108,
+   "who": "bulle"
+  },
+  {
+   "w": "das",
+   "s": 19.118,
+   "e": 19.238,
+   "who": "bulle"
+  },
+  {
+   "w": "meiste",
+   "s": 19.228,
+   "e": 19.492,
+   "who": "bulle"
+  },
+  {
+   "w": "an",
+   "s": 19.506,
+   "e": 19.626,
+   "who": "bulle"
+  },
+  {
+   "w": "die",
+   "s": 19.623,
+   "e": 19.743,
+   "who": "bulle"
+  },
+  {
+   "w": "Bank.",
+   "s": 19.713,
+   "e": 19.878,
+   "who": "bulle"
+  },
+  {
+   "w": "Du",
+   "s": 19.891,
+   "e": 20.477,
+   "who": "bulle"
+  },
+  {
+   "w": "zahlst",
+   "s": 20.492,
+   "e": 20.818,
+   "who": "bulle"
+  },
+  {
+   "w": "ihm",
+   "s": 20.836,
+   "e": 20.956,
+   "who": "bulle"
+  },
+  {
+   "w": "die",
+   "s": 20.918,
+   "e": 21.038,
+   "who": "bulle"
+  },
+  {
+   "w": "Wohnung",
+   "s": 21.019,
+   "e": 21.213,
+   "who": "bulle"
+  },
+  {
+   "w": "ab.",
+   "s": 21.23,
+   "e": 21.385,
+   "who": "bulle"
+  },
+  {
+   "w": "Rechne",
+   "s": 21.621,
+   "e": 21.867,
+   "who": "bulle"
+  },
+  {
+   "w": "es",
+   "s": 21.88,
+   "e": 22.0,
+   "who": "bulle"
+  },
+  {
+   "w": "selbst",
+   "s": 21.971,
+   "e": 22.138,
+   "who": "bulle"
+  },
+  {
+   "w": "aus:",
+   "s": 22.147,
+   "e": 22.353,
+   "who": "bulle"
+  },
+  {
+   "w": "immoevaluator.de.",
+   "s": 22.384,
+   "e": 24.535,
+   "who": "bulle"
+  },
+  {
+   "w": "Schreib",
+   "s": 24.549,
+   "e": 24.877,
+   "who": "bulle"
+  },
+  {
+   "w": "RECHNER",
+   "s": 24.892,
+   "e": 25.224,
+   "who": "bulle"
+  },
+  {
+   "w": "in",
+   "s": 25.238,
+   "e": 25.358,
+   "who": "bulle"
+  },
+  {
+   "w": "die",
+   "s": 25.304,
+   "e": 25.424,
+   "who": "bulle"
+  },
+  {
+   "w": "Kommentare.",
+   "s": 25.372,
+   "e": 25.552,
+   "who": "bulle"
+  }
+ ],
+ "beats": [
+  {
+   "head": [
+    "Was verdient dein",
+    "Vermieter an dir?"
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_crossed",
+   "t": 0
+  },
+  {
+   "head": [
+    "Was verdient dein",
+    "Vermieter an dir?"
+   ],
+   "big": {
+    "value": "800 €",
+    "label": "deine Kaltmiete (Beispiel)",
+    "tone": "red"
+   },
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_crossed",
+   "t": 2.581
+  },
+  {
+   "head": [
+    "Was bleibt ihm",
+    "übrig?"
+   ],
+   "icons": [
+    {
+     "e": "🔧",
+     "label": "Reparaturen"
+    },
+    {
+     "e": "🗂️",
+     "label": "Verwaltung"
+    }
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_explain",
+   "t": 4.41
+  },
+  {
+   "head": [
+    "Was bleibt ihm",
+    "übrig?"
+   ],
+   "big": {
+    "value": "≈ 650 €",
+    "label": "bleiben ihm jeden Monat",
+    "tone": "gold"
+   },
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_point",
+   "t": 5.825
+  },
+  {
+   "head": [
+    "Im Jahr fast",
+    "8.000 €"
+   ],
+   "tone": "gold",
+   "icons": [
+    {
+     "e": "🚗",
+     "label": "ein gebrauchter Kleinwagen",
+     "tone": "gold"
+    }
+   ],
+   "cam": "duo",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_you",
+   "t": 9.502
+  },
+  {
+   "head": [
+    "Bin ich der",
+    "Dumme?"
+   ],
+   "tone": "red",
+   "icons": [
+    {
+     "e": "🚗",
+     "label": "ein gebrauchter Kleinwagen",
+     "tone": "gold"
+    }
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_you",
+   "t": 14.248
+  },
+  {
+   "head": [
+    "Meist hat er",
+    "einen Kredit"
+   ],
+   "tone": "blue",
+   "icons": [
+    {
+     "e": "🏦",
+     "label": "das meiste geht an die Bank",
+     "tone": "blue"
+    }
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_explain",
+   "t": 16.831
+  },
+  {
+   "head": [
+    "Du zahlst ihm die",
+    "Wohnung ab"
+   ],
+   "tone": "red",
+   "icons": [
+    {
+     "e": "🏠",
+     "label": "mit deiner Miete",
+     "tone": "red"
+    }
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_you",
+   "t": 19.841
+  },
+  {
+   "head": [
+    "Rechne selbst:",
+    "immoevaluator.de"
+   ],
+   "tone": "blue",
+   "icons": [
+    {
+     "e": "🧮",
+     "label": "kostenlos rechnen",
+     "tone": "blue"
+    }
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_point",
+   "t": 21.571
+  },
+  {
+   "head": [
+    "Kommentiere",
+    "„Rechner“"
+   ],
+   "tone": "gold",
+   "icons": [
+    {
+     "e": "💬",
+     "label": "RECHNER",
+     "tone": "gold"
+    }
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_point",
+   "t": 24.499
+  }
+ ]
+}

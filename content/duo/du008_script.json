@@ -1,0 +1,212 @@
+{
+ "lines": [
+  {
+   "who": "bagger",
+   "text": "Ich zahl 800 € Miete. Was bleibt davon eigentlich bei meinem Vermieter?"
+  },
+  {
+   "who": "bulle",
+   "text": "Nach Reparaturen und Verwaltung bleiben ihm rund 650 €, wenn die Wohnung abbezahlt ist."
+  },
+  {
+   "who": "bulle",
+   "text": "Jeden Monat. Fast 8.000 € im Jahr – ein gebrauchter Kleinwagen!"
+  },
+  {
+   "who": "bagger",
+   "text": "Echt jetzt?! Dann bin ich ja der Dumme!"
+  },
+  {
+   "who": "bulle",
+   "text": "Nicht ganz. Hat er noch einen Kredit, geht das meiste an die Bank. Du zahlst ihm die Wohnung ab."
+  },
+  {
+   "who": "bulle",
+   "text": "Rechne es selbst aus: immoevaluator.de. Schreib RECHNER in die Kommentare."
+  }
+ ],
+ "beats": [
+  {
+   "line": 0,
+   "word": 0,
+   "head": [
+    "Was verdient dein",
+    "Vermieter an dir?"
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_crossed"
+  },
+  {
+   "line": 0,
+   "word": 5,
+   "head": [
+    "Was verdient dein",
+    "Vermieter an dir?"
+   ],
+   "big": {
+    "value": "800 €",
+    "label": "deine Kaltmiete (Beispiel)",
+    "tone": "red"
+   },
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_crossed"
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "head": [
+    "Was bleibt ihm",
+    "übrig?"
+   ],
+   "icons": [
+    {
+     "e": "🔧",
+     "label": "Reparaturen"
+    },
+    {
+     "e": "🗂️",
+     "label": "Verwaltung"
+    }
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_explain"
+  },
+  {
+   "line": 1,
+   "word": 6,
+   "head": [
+    "Was bleibt ihm",
+    "übrig?"
+   ],
+   "big": {
+    "value": "≈ 650 €",
+    "label": "bleiben ihm jeden Monat",
+    "tone": "gold"
+   },
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_point"
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "head": [
+    "Im Jahr fast",
+    "8.000 €"
+   ],
+   "tone": "gold",
+   "icons": [
+    {
+     "e": "🚗",
+     "label": "ein gebrauchter Kleinwagen",
+     "tone": "gold"
+    }
+   ],
+   "cam": "duo",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_you"
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "head": [
+    "Bin ich der",
+    "Dumme?"
+   ],
+   "tone": "red",
+   "icons": [
+    {
+     "e": "🚗",
+     "label": "ein gebrauchter Kleinwagen",
+     "tone": "gold"
+    }
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_you"
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "head": [
+    "Meist hat er",
+    "einen Kredit"
+   ],
+   "tone": "blue",
+   "icons": [
+    {
+     "e": "🏦",
+     "label": "das meiste geht an die Bank",
+     "tone": "blue"
+    }
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_explain"
+  },
+  {
+   "line": 4,
+   "word": 13,
+   "head": [
+    "Du zahlst ihm die",
+    "Wohnung ab"
+   ],
+   "tone": "red",
+   "icons": [
+    {
+     "e": "🏠",
+     "label": "mit deiner Miete",
+     "tone": "red"
+    }
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_you"
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "head": [
+    "Rechne selbst:",
+    "immoevaluator.de"
+   ],
+   "tone": "blue",
+   "icons": [
+    {
+     "e": "🧮",
+     "label": "kostenlos rechnen",
+     "tone": "blue"
+    }
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_point"
+  },
+  {
+   "line": 5,
+   "word": 5,
+   "head": [
+    "Kommentiere",
+    "„Rechner“"
+   ],
+   "tone": "gold",
+   "icons": [
+    {
+     "e": "💬",
+     "label": "RECHNER",
+     "tone": "gold"
+    }
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_point"
+  }
+ ],
+ "note": "Beispiel: 800 € Kaltmiete, 65 m², Wohnung abbezahlt, Kosten ca. 140 €/Monat, vor Steuern · keine Steuerberatung",
+ "musicSrc": "music_slowed_lofi.mp3",
+ "music": 0,
+ "musicStart": 0
+}

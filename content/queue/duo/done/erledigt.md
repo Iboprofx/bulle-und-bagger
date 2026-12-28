@@ -5,3 +5,5 @@
 - 2026-12-25 | DU-005 | 1 % oder 3 % tilgen – was kostet mich mehr? (300.000 €, 4 % Sollzins Beispiel: Restschuld nach 10 J. 263.188 vs. 189.563 €, Zinsen gesamt 304.545 vs. 145.573 €)
 - 2026-12-26 | DU-006 | Warum ist mein Steuerbescheid plötzlich so hoch? Vermieter vergessen Werbungskosten (Beispiel: Fahrten 180 €, Finanzierung 1.400 €, Inserate 120 €, Leerstand 460 €, Verwaltung 140 € = 2.300 € → 805 € weniger Steuer bei 35 %)
 - 2026-12-27 | DU-007 | Mieten oder kaufen – wer hat nach 20 Jahren mehr? (Beispiel: 300.000 € + 30.000 € NK, 60.000 € EK, 4 % Zins/2 % Tilgung = 1.350 € + 150 € Rücklage vs. 1.000 € Miete; Käufer 299.000 € vs. Mieter-Depot 271.000 € bei 5 % / 314.000 € bei 6 % nach Steuer)
+
+- 2026-12-28 | DU-008 | Was verdient dein Vermieter eigentlich an dir? (Beispiel: 800 € Kaltmiete, 65 m², abbezahlt, Kosten ca. 140 €/Monat → rund 650 €/Monat vor Steuern, fast 8.000 €/Jahr = gebrauchter Kleinwagen; Wendung: mit Kredit geht das meiste an die Bank)
