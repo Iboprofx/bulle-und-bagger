@@ -2,21 +2,33 @@
 Analyse 19.12. (finanz.lehre, 92.600 Follower): letzte 24 Reels 33.000–196.000 Aufrufe, typisch 90.000–140.000. Länge 88–93 s.
 Top: „Warum bin ich sofort im Minus?“ 196.000, „5 Vorteile Altersvorsorgedepot“ 181.000.
 
-## Der Aufbau (genau so übernehmen)
-1. Sek. 0: NAHAUFNAHME auf den Ahnungslosen (Bagger, verwirrte Pose) + oben große Frage, 2 Zeilen, letzte Zeile = 1 Wort in Gold („SOFORT 26.000 € IM / MINUS?“). Kein Logo, kein Intro.
-2. Bagger stellt die Frage, die der Zuschauer hat (Ich-Form, konkrete Zahl). Bei ca. 1,5–2 s fährt die Kamera raus → beide Figuren.
-3. Bulle (Experte mit Mikro) antwortet: erst 1 Satz Einordnung („Ganz normal. Das sind die …“), dann NUMMERIERT („Nummer 1 … Nummer 2 … Nummer 3“) – Überschrift oben wechselt auf „NUMMER 1 / STICHWORT“.
-4. Zu jeder Nummer: Icon mit Label, danach große rote/grüne Zahl. Bagger reagiert dazwischen mit kurzen Fragen („Zwölftausend nur für eine Steuer?“) – jeweils Nahaufnahme.
-5. Wendung („Aber: …“, grün) → Auflösung → CTA: „Schreib RECHNER in die Kommentare“ + immoevaluator.de.
-6. Look: heller grauer Verlauf, Oswald fett in Großbuchstaben, Untertitel 1 Wort, schwarz, schräg, über dem Kopf des Sprechers.
+## REGEL NR. 1 (ab 28.12.2026): Für ALLE verständlich, nicht für Immo-Profis
+Problem: Fachthemen (Tilgung, AfA, Grunderwerbsteuer) versteht der Durchschnittsmensch nicht in 2 Sekunden → er wischt weg → kurze Watchtime → Algorithmus zeigt das Video kaum. DU-001 bis DU-007 waren zu fachlich und zu lang (50–66 s).
+Test für jedes Skript: Würde es ein 17-Jähriger oder deine Oma beim ersten Hören verstehen? Wenn nein → umschreiben.
 
-## Themen-Formeln (wie finanz.lehre)
-- „Warum bin ich sofort im Minus?“-Typ: Frage des Anfängers in Ich-Form mit Betrag
-- „X Vorteile / X Fehler / X Kosten von …“ (Listicle, Zahl in der Überschrift)
-- Begriffs-Frage: „Was ist eigentlich die AfA?“, „Grundsteuer?“, „Sondertilgung?“
+1. THEMA = Alltag, nicht Immobilien-Technik: Miete, Gehalt, Inflation, Vermieter, „Warum kann ich mir nichts leisten?“, Wohnung finden, Nebenkosten, Sparen. Immobilien/App sind die Pointe am Ende, nicht der Einstieg.
+2. HOOK OHNE FACHWORT, mit Gefühl („Bin ich der Dumme?“, Neid, Ungerechtigkeit, Neugier) und Bezug zum Zuschauer („du/dein“): z. B. „Warum zahlt dein Vermieter weniger Steuern als du?“, „Was verdient dein Vermieter eigentlich an dir?“. Verbotene Wörter im Hook: AfA, Tilgung, Grunderwerbsteuer, Zinsbindung, Cashflow, Rendite, Werbungskosten, Kaufpreisfaktor.
+3. EINE Erkenntnis, EINE runde Zahl (z. B. „rund 300 € im Monat“). Keine Listen mit 3–5 Punkten, keine Prozente mit Komma, keine Rechenwege. Max. 2–3 Zahlen im ganzen Video.
+4. ALLTAGSVERGLEICH für jede Zahl: „so viel wie ein Netflix-Abo jeden Monat“, „ein Urlaub pro Jahr“, „ein Kleinwagen“.
+5. LÄNGE 20–30 s (max. 32 s), 50–75 gesprochene Wörter, 5–7 Zeilen.
+6. Bagger spricht wie ein normaler Mensch (umgangssprachlich, emotional: „Moment… heißt das, ich bin der Dumme?“, „Echt jetzt?!“). Bulle erklärt wie einem Kumpel, kurze Sätze, keine Fachbegriffe (falls unvermeidbar: sofort in 3 Wörtern erklären).
+7. Schluss: kurze Auflösung + CTA „Schreib RECHNER in die Kommentare“ (oder „Rechne es selbst aus: immoevaluator.de“). Details/Fachwissen gehören in die App, nicht ins Video.
+
+## Der Aufbau (Look wie bisher, Inhalt nach Regel Nr. 1)
+1. Sek. 0: NAHAUFNAHME auf Bagger (verwirrt) + oben große Frage, 2 Zeilen, letztes Wort in Gold. Kein Logo, kein Intro.
+2. Bagger stellt die Alltagsfrage (Ich-/Du-Form, Gefühl, ggf. 1 runde Zahl). Bei ca. 1,5–2 s Kamera raus → beide Figuren.
+3. Bulle: 1 Satz Einordnung („Ganz einfach:“ / „Weil …“), dann die EINE Erkenntnis mit großer Zahl + Alltagsvergleich (Icon).
+4. Bagger reagiert 1× emotional (Nahaufnahme), Bulle löst auf/Wendung („Aber: das kannst du auch.“, grün).
+5. CTA. Look: heller grauer Verlauf, Oswald fett, Untertitel 1 Wort, schwarz, schräg, über dem Sprecher.
+
+## Hook-Formeln
+- „Warum [jemand anderes] [Vorteil] – und du nicht?“ („Warum wird dein Vermieter reicher, während du Miete zahlst?“)
+- „Was [Person aus dem Alltag] dir nicht sagt“ („Was dir dein Vermieter nicht sagt“)
+- „Bin ich dumm, wenn ich [Alltagsentscheidung]?“ („Bin ich dumm, weil ich zur Miete wohne?“)
+- „Wie viel [Alltagsding] kostet dich wirklich?“ („Wie viel kostet dich Miete in 10 Jahren?“)
 
 ## Produktion
-- Skript: content/duo/duNNN_script.json (lines[{who,text}] + beats[{line,word,head,icons|big,cam,bagger,bulle}]), Vorlage du001. Zeilen max. ~110 Zeichen (sonst Endlosschleife der Stimme), 45–60 s gesamt.
+- Skript: content/duo/duNNN_script.json (lines[{who,text}] + beats[{line,word,head,icons|big,cam,bagger,bulle}]), Vorlage du001. Zeilen max. ~110 Zeichen (sonst Endlosschleife der Stimme), 20–30 s gesamt (siehe Regel Nr. 1).
 - Stimmen: `python pipeline/tts_dialog.py content/duo/duNNN_script.json work/duNNN` (1.7B-Modell, Aussprache automatisch über normalize_de)
 - Montage: `python pipeline/duo_build.py content/duo/duNNN_script.json work/duNNN content/duo/duNNN.json 1.1`
 - Render: `npx remotion render src/index.ts Duo out/DU-NNN.mp4 --props=content/duo/duNNN.json --browser-executable=/usr/bin/google-chrome --codec=h264 --concurrency=2`
