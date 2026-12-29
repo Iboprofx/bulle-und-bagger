@@ -1,0 +1,611 @@
+{
+ "audio": "vo/du009.mp3",
+ "musicSrc": "music_slowed_lofi.mp3",
+ "music": 0,
+ "musicStart": 0,
+ "note": "Beispiel: 300.000 € Kaufpreis, davon 250.000 € Gebäude, 2 % Abschreibung = 5.000 €/Jahr, 40 % Steuersatz · keine Steuerberatung",
+ "end": 25.34,
+ "words": [
+  {
+   "w": "Ich",
+   "s": 0.004,
+   "e": 0.124,
+   "who": "bagger"
+  },
+  {
+   "w": "zahl",
+   "s": 0.09,
+   "e": 0.33,
+   "who": "bagger"
+  },
+  {
+   "w": "so",
+   "s": 0.354,
+   "e": 0.506,
+   "who": "bagger"
+  },
+  {
+   "w": "viele",
+   "s": 0.526,
+   "e": 0.714,
+   "who": "bagger"
+  },
+  {
+   "w": "Steuern.",
+   "s": 0.73,
+   "e": 1.17,
+   "who": "bagger"
+  },
+  {
+   "w": "Warum",
+   "s": 1.467,
+   "e": 1.693,
+   "who": "bagger"
+  },
+  {
+   "w": "zahlt",
+   "s": 1.711,
+   "e": 2.049,
+   "who": "bagger"
+  },
+  {
+   "w": "mein",
+   "s": 2.066,
+   "e": 2.214,
+   "who": "bagger"
+  },
+  {
+   "w": "Vermieter",
+   "s": 2.227,
+   "e": 2.653,
+   "who": "bagger"
+  },
+  {
+   "w": "weniger",
+   "s": 2.664,
+   "e": 2.836,
+   "who": "bagger"
+  },
+  {
+   "w": "als",
+   "s": 2.854,
+   "e": 3.106,
+   "who": "bagger"
+  },
+  {
+   "w": "ich?",
+   "s": 3.131,
+   "e": 3.329,
+   "who": "bagger"
+  },
+  {
+   "w": "Weil",
+   "s": 3.711,
+   "e": 3.831,
+   "who": "bulle"
+  },
+  {
+   "w": "er",
+   "s": 3.833,
+   "e": 3.953,
+   "who": "bulle"
+  },
+  {
+   "w": "jedes",
+   "s": 3.914,
+   "e": 4.139,
+   "who": "bulle"
+  },
+  {
+   "w": "Jahr",
+   "s": 4.156,
+   "e": 4.397,
+   "who": "bulle"
+  },
+  {
+   "w": "einen",
+   "s": 4.412,
+   "e": 4.581,
+   "who": "bulle"
+  },
+  {
+   "w": "Teil",
+   "s": 4.596,
+   "e": 4.818,
+   "who": "bulle"
+  },
+  {
+   "w": "vom",
+   "s": 4.837,
+   "e": 5.017,
+   "who": "bulle"
+  },
+  {
+   "w": "Kaufpreis",
+   "s": 5.035,
+   "e": 5.558,
+   "who": "bulle"
+  },
+  {
+   "w": "abziehen",
+   "s": 5.573,
+   "e": 5.92,
+   "who": "bulle"
+  },
+  {
+   "w": "darf.",
+   "s": 5.936,
+   "e": 6.177,
+   "who": "bulle"
+  },
+  {
+   "w": "So,",
+   "s": 6.586,
+   "e": 6.807,
+   "who": "bulle"
+  },
+  {
+   "w": "als",
+   "s": 6.837,
+   "e": 7.017,
+   "who": "bulle"
+  },
+  {
+   "w": "hätte",
+   "s": 7.031,
+   "e": 7.182,
+   "who": "bulle"
+  },
+  {
+   "w": "er",
+   "s": 7.196,
+   "e": 7.316,
+   "who": "bulle"
+  },
+  {
+   "w": "das",
+   "s": 7.314,
+   "e": 7.44,
+   "who": "bulle"
+  },
+  {
+   "w": "Geld",
+   "s": 7.453,
+   "e": 7.601,
+   "who": "bulle"
+  },
+  {
+   "w": "ausgegeben.",
+   "s": 7.615,
+   "e": 8.138,
+   "who": "bulle"
+  },
+  {
+   "w": "Bei",
+   "s": 8.406,
+   "e": 8.526,
+   "who": "bulle"
+  },
+  {
+   "w": "300.000 €",
+   "s": 8.469,
+   "e": 10.152,
+   "who": "bulle"
+  },
+  {
+   "w": "Kaufpreis",
+   "s": 10.169,
+   "e": 10.586,
+   "who": "bulle"
+  },
+  {
+   "w": "spart",
+   "s": 10.599,
+   "e": 10.838,
+   "who": "bulle"
+  },
+  {
+   "w": "er",
+   "s": 10.854,
+   "e": 10.974,
+   "who": "bulle"
+  },
+  {
+   "w": "so",
+   "s": 10.914,
+   "e": 11.034,
+   "who": "bulle"
+  },
+  {
+   "w": "rund",
+   "s": 10.969,
+   "e": 11.424,
+   "who": "bulle"
+  },
+  {
+   "w": "2.000 €",
+   "s": 11.454,
+   "e": 12.36,
+   "who": "bulle"
+  },
+  {
+   "w": "Steuern",
+   "s": 12.376,
+   "e": 12.661,
+   "who": "bulle"
+  },
+  {
+   "w": "im",
+   "s": 12.675,
+   "e": 12.795,
+   "who": "bulle"
+  },
+  {
+   "w": "Jahr.",
+   "s": 13.213,
+   "e": 13.445,
+   "who": "bulle"
+  },
+  {
+   "w": "Ein",
+   "s": 13.46,
+   "e": 13.595,
+   "who": "bulle"
+  },
+  {
+   "w": "ganzer",
+   "s": 13.61,
+   "e": 13.884,
+   "who": "bulle"
+  },
+  {
+   "w": "Urlaub!",
+   "s": 13.896,
+   "e": 14.136,
+   "who": "bulle"
+  },
+  {
+   "w": "Moment…",
+   "s": 14.459,
+   "e": 14.763,
+   "who": "bagger"
+  },
+  {
+   "w": "und",
+   "s": 15.275,
+   "e": 15.395,
+   "who": "bagger"
+  },
+  {
+   "w": "ich",
+   "s": 15.357,
+   "e": 15.477,
+   "who": "bagger"
+  },
+  {
+   "w": "krieg",
+   "s": 15.477,
+   "e": 15.665,
+   "who": "bagger"
+  },
+  {
+   "w": "davon",
+   "s": 15.676,
+   "e": 15.846,
+   "who": "bagger"
+  },
+  {
+   "w": "gar",
+   "s": 15.863,
+   "e": 16.079,
+   "who": "bagger"
+  },
+  {
+   "w": "nichts?",
+   "s": 16.096,
+   "e": 16.286,
+   "who": "bagger"
+  },
+  {
+   "w": "Doch!",
+   "s": 16.736,
+   "e": 16.856,
+   "who": "bulle"
+  },
+  {
+   "w": "Sobald",
+   "s": 17.345,
+   "e": 17.82,
+   "who": "bulle"
+  },
+  {
+   "w": "du",
+   "s": 17.832,
+   "e": 17.952,
+   "who": "bulle"
+  },
+  {
+   "w": "selbst",
+   "s": 17.836,
+   "e": 17.988,
+   "who": "bulle"
+  },
+  {
+   "w": "eine",
+   "s": 18.0,
+   "e": 18.185,
+   "who": "bulle"
+  },
+  {
+   "w": "Wohnung",
+   "s": 18.196,
+   "e": 18.388,
+   "who": "bulle"
+  },
+  {
+   "w": "vermietest,",
+   "s": 18.4,
+   "e": 18.904,
+   "who": "bulle"
+  },
+  {
+   "w": "gilt",
+   "s": 18.977,
+   "e": 19.097,
+   "who": "bulle"
+  },
+  {
+   "w": "das",
+   "s": 19.101,
+   "e": 19.263,
+   "who": "bulle"
+  },
+  {
+   "w": "auch",
+   "s": 19.279,
+   "e": 19.445,
+   "who": "bulle"
+  },
+  {
+   "w": "für",
+   "s": 19.46,
+   "e": 19.604,
+   "who": "bulle"
+  },
+  {
+   "w": "dich.",
+   "s": 19.617,
+   "e": 19.747,
+   "who": "bulle"
+  },
+  {
+   "w": "Rechne",
+   "s": 20.037,
+   "e": 20.296,
+   "who": "bulle"
+  },
+  {
+   "w": "es",
+   "s": 20.309,
+   "e": 20.429,
+   "who": "bulle"
+  },
+  {
+   "w": "selbst",
+   "s": 20.414,
+   "e": 20.603,
+   "who": "bulle"
+  },
+  {
+   "w": "aus:",
+   "s": 20.612,
+   "e": 20.817,
+   "who": "bulle"
+  },
+  {
+   "w": "immoevaluator.de.",
+   "s": 20.851,
+   "e": 23.284,
+   "who": "bulle"
+  },
+  {
+   "w": "Schreib",
+   "s": 23.296,
+   "e": 23.607,
+   "who": "bulle"
+  },
+  {
+   "w": "RECHNER",
+   "s": 23.624,
+   "e": 23.979,
+   "who": "bulle"
+  },
+  {
+   "w": "in",
+   "s": 23.99,
+   "e": 24.11,
+   "who": "bulle"
+  },
+  {
+   "w": "die",
+   "s": 24.045,
+   "e": 24.165,
+   "who": "bulle"
+  },
+  {
+   "w": "Kommentare.",
+   "s": 24.123,
+   "e": 24.405,
+   "who": "bulle"
+  }
+ ],
+ "beats": [
+  {
+   "head": [
+    "Vermieter zahlt",
+    "weniger Steuern?"
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_crossed",
+   "t": 0
+  },
+  {
+   "head": [
+    "Vermieter zahlt",
+    "weniger Steuern?"
+   ],
+   "icons": [
+    {
+     "e": "🧾",
+     "label": "deine Steuern",
+     "tone": "red"
+    }
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_crossed",
+   "t": 1.417
+  },
+  {
+   "head": [
+    "Der Trick:",
+    "Abziehen"
+   ],
+   "icons": [
+    {
+     "e": "🏠",
+     "label": "Teil vom Kaufpreis"
+    },
+    {
+     "e": "✂️",
+     "label": "jedes Jahr abziehen"
+    }
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_explain",
+   "t": 3.661
+  },
+  {
+   "head": [
+    "Wie viel spart",
+    "er im Jahr?"
+   ],
+   "big": {
+    "value": "300.000 €",
+    "label": "Kaufpreis (Beispiel)",
+    "tone": "blue"
+   },
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_point",
+   "t": 8.356
+  },
+  {
+   "head": [
+    "Wie viel spart",
+    "er im Jahr?"
+   ],
+   "big": {
+    "value": "≈ 2.000 €",
+    "label": "weniger Steuern pro Jahr",
+    "tone": "gold"
+   },
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_you",
+   "t": 10.919
+  },
+  {
+   "head": [
+    "Jedes Jahr ein",
+    "Urlaub"
+   ],
+   "tone": "gold",
+   "icons": [
+    {
+     "e": "🏖️",
+     "label": "ein ganzer Urlaub",
+     "tone": "gold"
+    }
+   ],
+   "cam": "duo",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_you",
+   "t": 13.41
+  },
+  {
+   "head": [
+    "Und ich krieg",
+    "nichts?"
+   ],
+   "tone": "red",
+   "icons": [
+    {
+     "e": "🏖️",
+     "label": "ein ganzer Urlaub",
+     "tone": "gold"
+    }
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_crossed",
+   "t": 14.409
+  },
+  {
+   "head": [
+    "Das geht",
+    "auch für dich"
+   ],
+   "tone": "green",
+   "icons": [
+    {
+     "e": "🔑",
+     "label": "wenn du selbst vermietest",
+     "tone": "green"
+    }
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_explain",
+   "t": 16.686
+  },
+  {
+   "head": [
+    "Rechne selbst:",
+    "immoevaluator.de"
+   ],
+   "tone": "blue",
+   "icons": [
+    {
+     "e": "🧮",
+     "label": "kostenlos rechnen",
+     "tone": "blue"
+    }
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_point",
+   "t": 19.987
+  },
+  {
+   "head": [
+    "Kommentiere",
+    "„Rechner“"
+   ],
+   "tone": "gold",
+   "icons": [
+    {
+     "e": "💬",
+     "label": "RECHNER",
+     "tone": "gold"
+    }
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_point",
+   "t": 23.246
+  }
+ ]
+}

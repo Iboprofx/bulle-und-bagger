@@ -7,3 +7,4 @@
 - 2026-12-27 | DU-007 | Mieten oder kaufen – wer hat nach 20 Jahren mehr? (Beispiel: 300.000 € + 30.000 € NK, 60.000 € EK, 4 % Zins/2 % Tilgung = 1.350 € + 150 € Rücklage vs. 1.000 € Miete; Käufer 299.000 € vs. Mieter-Depot 271.000 € bei 5 % / 314.000 € bei 6 % nach Steuer)
 
 - 2026-12-28 | DU-008 | Was verdient dein Vermieter eigentlich an dir? (Beispiel: 800 € Kaltmiete, 65 m², abbezahlt, Kosten ca. 140 €/Monat → rund 650 €/Monat vor Steuern, fast 8.000 €/Jahr = gebrauchter Kleinwagen; Wendung: mit Kredit geht das meiste an die Bank)
+- 2026-12-29 | DU-009 | Warum zahlt dein Vermieter weniger Steuern als du? (Beispiel: 300.000 € Kaufpreis, 250.000 € Gebäude, 2 % Abschreibung = 5.000 €/Jahr, 40 % Steuersatz → rund 2.000 € weniger Steuern/Jahr = ein Urlaub; Wendung: gilt auch für dich, sobald du vermietest)
