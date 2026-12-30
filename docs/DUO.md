@@ -22,6 +22,7 @@ Test für jedes Skript: Würde es ein 17-Jähriger oder deine Oma beim ersten H�
 5. CTA. Look: heller grauer Verlauf, Oswald fett, Untertitel 1 Wort, schwarz, schräg, über dem Sprecher.
 
 ## Hook-Formeln
+- ZUKUNFT/FOMO (wie ki.wissenswert, ~1.000 Likes/Tag): „In 10 Jahren zahlst du …“, „In 5 Jahren ist das ganz normal – und wer jetzt anfängt, …“, „Wer 2027 noch zur Miete wohnt, …“
 - „Warum [jemand anderes] [Vorteil] – und du nicht?“ („Warum wird dein Vermieter reicher, während du Miete zahlst?“)
 - „Was [Person aus dem Alltag] dir nicht sagt“ („Was dir dein Vermieter nicht sagt“)
 - „Bin ich dumm, wenn ich [Alltagsentscheidung]?“ („Bin ich dumm, weil ich zur Miete wohne?“)
@@ -45,3 +46,9 @@ Test für jedes Skript: Würde es ein 17-Jähriger oder deine Oma beim ersten H�
   - Render IMMER mit `"music": 0` → out/DU-NNN_ig.mp4 (für Instagram).
   - `sh pipeline/add_music.sh out/DU-NNN_ig.mp4 out/DU-NNN.mp4` → Version mit Lofi für TikTok/YouTube/Facebook.
   - Instagram bekommt den echten Song „Still Love You (slowed)“ legal über Metricool instagramData.audioConfiguration aus der Instagram-Musikbibliothek.
+
+## Ab 30.12.2026: Viral-Elemente (Pflicht in jedem Video)
+- ZÄHLER: Jede große Zahl ("big") zählt automatisch von 0 hoch und ploppt am Ende (count: false nur bei Jahreszahlen/Prozent ohne Effekt). Die Zahl ist der Höhepunkt → als "big" setzen, nicht nur als Icon-Label.
+- SCHLOSS-VORSCHAU (wie echtpreis): Bei Themen mit 2–3 Teilaspekten direkt nach dem Hook ein Beat mit "locks": [{title, sub, value}] → Karten mit 🔒. In den folgenden Beats dieselbe Liste wiederholen und die jeweils besprochene Karte mit "open": true (+ "tone": "red"/"green") aufdecken. Hält Zuschauer bis zum Ende („ich will das letzte Schloss sehen“). Max. 3 Karten, Titel 1–2 Wörter, value kurz (z. B. „+6 %“, „120 €“, „✓“).
+- Bei nur EINER Erkenntnis: statt Schlössern Zukunfts-Hook + Zähler.
+- CTA: „Schreib RECHNER in die Kommentare“ – ManyChat schickt automatisch den Link (Einrichtung: docs/MANYCHAT.md).

@@ -16,7 +16,8 @@ const GOLD = '#f2b200';
 const TONES: Record<string, string> = {gold: GOLD, red: '#e03a3a', green: '#16a34a', ink: INK, blue: '#2563eb'};
 
 export type DuoIcon = {e: string; label?: string; tone?: string};
-export type DuoBeat = {t: number; head: [string, string?]; tone?: string; icons?: DuoIcon[]; big?: {value: string; label?: string; tone?: string}; cam?: 'bagger' | 'bulle' | 'duo'; bagger: string; bulle: string};
+export type DuoBeat = {t: number; head: [string, string?]; tone?: string; icons?: DuoIcon[]; big?: {value: string; label?: string; tone?: string; count?: boolean}; locks?: DuoLock[]; cam?: 'bagger' | 'bulle' | 'duo'; bagger: string; bulle: string};
+export type DuoLock = {title: string; sub?: string; value?: string; open?: boolean; tone?: string};
 export type DuoWord = {w: string; s: number; e: number; who: 'bagger' | 'bulle'};
 export type DuoProps = {audio: string; musicSrc?: string; music?: number; musicStart?: number; words: DuoWord[]; beats: DuoBeat[]; end: number; note?: string};
 export const duoDuration = (p: DuoProps) => Math.ceil(p.end * FPS) + 15;
@@ -92,14 +93,53 @@ const Icons: React.FC<{icons: DuoIcon[]; since: number; instant: boolean}> = ({i
   );
 };
 
+// Zahl zählt hoch (Standard). "count": false schaltet es ab.
+const countUp = (value: string, k: number) => {
+  const m = value.match(/^([^0-9]*)([0-9][0-9.]*)(,[0-9]+)?(.*)$/);
+  if (!m || k >= 1) return value;
+  const n = parseInt(m[2].replace(/\./g, ''), 10);
+  const cur = Math.round(n * k);
+  return m[1] + cur.toLocaleString('de-DE') + (m[3] && k >= 1 ? m[3] : '') + m[4];
+};
+
 const BigValue: React.FC<{big: NonNullable<DuoBeat['big']>; since: number}> = ({big, since}) => {
   const {fps} = useVideoConfig();
   const p = spring({frame: since, fps, config: {damping: 9, stiffness: 200}});
   const col = TONES[big.tone ?? 'red'] ?? big.tone ?? TONES.red;
+  const k = big.count === false ? 1 : Math.min(1, 1 - Math.pow(1 - Math.min(1, since / 24), 3));
+  const shown = countUp(big.value, k);
+  const done = k >= 1 ? spring({frame: since - 24, fps, config: {damping: 8, stiffness: 260}}) : 0;
   return (
-    <div style={{position: 'absolute', top: 520, left: 0, right: 0, textAlign: 'center', fontFamily: OSWALD, transform: `scale(${0.6 + 0.4 * p})`, opacity: Math.min(1, p * 1.5)}}>
-      <div style={{fontSize: Math.min(230, Math.floor(1700 / Math.max(4, big.value.length))), color: col, lineHeight: 1}}>{big.value}</div>
+    <div style={{position: 'absolute', top: 520, left: 0, right: 0, textAlign: 'center', fontFamily: OSWALD, transform: `scale(${0.6 + 0.4 * p + 0.06 * Math.sin(done * Math.PI)})`, opacity: Math.min(1, p * 1.5)}}>
+      <div style={{fontSize: Math.min(230, Math.floor(1700 / Math.max(4, big.value.length))), color: col, lineHeight: 1, fontVariantNumeric: 'tabular-nums'}}>{shown}</div>
       {big.label && <div style={{fontSize: 52, color: INK, textTransform: 'uppercase', marginTop: 8}}>{big.label}</div>}
+    </div>
+  );
+};
+
+// Schloss-Vorschau: Karten mit Schloss, die nacheinander "aufgeschlossen" werden (open: true im späteren Beat)
+const Locks: React.FC<{locks: DuoLock[]; since: number; openSince: number; prevOpen: boolean[]}> = ({locks, since, openSince, prevOpen}) => {
+  const {fps} = useVideoConfig();
+  return (
+    <div style={{position: 'absolute', top: 470, left: 70, right: 70, display: 'flex', flexDirection: 'column', gap: 22}}>
+      {locks.map((l, i) => {
+        const enter = spring({frame: since - i * 6, fps, config: {damping: 12, stiffness: 200}});
+        const justOpened = l.open && !prevOpen[i];
+        const o = l.open ? (justOpened ? spring({frame: openSince, fps, config: {damping: 10, stiffness: 220}}) : 1) : 0;
+        const col = TONES[l.tone ?? 'gold'] ?? GOLD;
+        return (
+          <div key={i} style={{display: 'flex', alignItems: 'center', background: '#fff', borderRadius: 22, padding: '18px 26px', borderLeft: `14px solid ${col}`, boxShadow: '0 12px 26px rgba(30,30,40,0.14)', transform: `translateX(${(1 - enter) * 120}px) scale(${1 + 0.05 * Math.sin(o * Math.PI)})`, opacity: enter}}>
+            <div style={{flex: 1}}>
+              <div style={{fontFamily: OSWALD, fontSize: 54, color: INK, textTransform: 'uppercase', lineHeight: 1.05}}>{l.title}</div>
+              {l.sub && <div style={{fontFamily: '"Inter", sans-serif', fontWeight: 600, fontSize: 30, color: '#666', marginTop: 4}}>{l.sub}</div>}
+            </div>
+            <div style={{position: 'relative', width: 190, height: 90, display: 'flex', alignItems: 'center', justifyContent: 'flex-end'}}>
+              <div style={{position: 'absolute', right: 0, fontFamily: OSWALD, fontSize: 64, color: col, opacity: o, transform: `scale(${0.6 + 0.4 * o})`, whiteSpace: 'nowrap'}}>{l.value ?? '✓'}</div>
+              <div style={{position: 'absolute', right: 0, fontSize: 70, opacity: 1 - o, transform: `translateY(${-o * 40}px) rotate(${o * 25}deg)`}}>🔒</div>
+            </div>
+          </div>
+        );
+      })}
     </div>
   );
 };
@@ -142,6 +182,10 @@ export const Duo: React.FC<DuoProps> = (p) => {
   while (ij > 0 && JSON.stringify(p.beats[ij - 1].icons) === JSON.stringify(beat.icons) && !beat.big) ij--;
   const iconSince = f - toF(p.beats[ij].t);
 
+  let lj = bi;
+  while (lj > 0 && p.beats[lj - 1].locks && beat.locks) lj--;
+  const lockSince = (beat.locks && prev?.locks) ? bStart - 60 : toF(p.beats[lj].t);
+
   // Untertitel über dem Kopf des Sprechers
   let cap: React.ReactNode = null;
   if (word) {
@@ -174,7 +218,7 @@ export const Duo: React.FC<DuoProps> = (p) => {
           </Sequence>
         ) : null;
       })}
-      {beat.big ? <BigValue big={beat.big} since={f - bStart} /> : beat.icons ? <Icons icons={beat.icons} since={iconSince} instant={ij === 0 && bi === 0} /> : null}
+      {beat.locks ? <Locks locks={beat.locks} since={f - lockSince} openSince={f - bStart} prevOpen={(prev?.locks ?? []).map((x) => !!x.open)} /> : beat.big ? <BigValue big={beat.big} since={f - bStart} /> : beat.icons ? <Icons icons={beat.icons} since={iconSince} instant={ij === 0 && bi === 0} /> : null}
       {cap}
       <div style={{position: 'absolute', top: 120, right: 50, fontFamily: '"Inter", sans-serif', fontSize: 24, fontWeight: 700, color: '#777'}}>KI-generiert</div>
       {p.note && bi === p.beats.length - 1 && <div style={{position: 'absolute', bottom: 70, left: 60, right: 60, textAlign: 'center', fontFamily: '"Inter", sans-serif', fontSize: 26, fontWeight: 600, color: '#fff'}}><span style={{background: 'rgba(30,30,40,0.7)', padding: '6px 14px', borderRadius: 10}}>{p.note}</span></div>}
