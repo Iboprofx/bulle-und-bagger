@@ -1,0 +1,567 @@
+{
+ "audio": "vo/du010.mp3",
+ "musicSrc": "music_slowed_lofi.mp3",
+ "music": 0,
+ "musicStart": 0,
+ "note": "Beispiel: 900 € Miete × 12 Monate × 10 Jahre = 108.000 € (ohne Mieterhöhungen) · ein Gebrauchtwagen ≈ 10.800 € · keine Steuer- oder Finanzberatung",
+ "end": 25.17,
+ "words": [
+  {
+   "w": "Ich",
+   "s": 0.005,
+   "e": 0.125,
+   "who": "bagger"
+  },
+  {
+   "w": "zahl",
+   "s": 0.112,
+   "e": 0.321,
+   "who": "bagger"
+  },
+  {
+   "w": "jeden",
+   "s": 0.338,
+   "e": 0.55,
+   "who": "bagger"
+  },
+  {
+   "w": "Monat",
+   "s": 0.562,
+   "e": 0.906,
+   "who": "bagger"
+  },
+  {
+   "w": "900 €",
+   "s": 0.931,
+   "e": 2.225,
+   "who": "bagger"
+  },
+  {
+   "w": "Miete.",
+   "s": 2.246,
+   "e": 2.882,
+   "who": "bagger"
+  },
+  {
+   "w": "Wie",
+   "s": 2.896,
+   "e": 3.028,
+   "who": "bagger"
+  },
+  {
+   "w": "viel",
+   "s": 3.043,
+   "e": 3.199,
+   "who": "bagger"
+  },
+  {
+   "w": "ist",
+   "s": 3.21,
+   "e": 3.33,
+   "who": "bagger"
+  },
+  {
+   "w": "das",
+   "s": 3.316,
+   "e": 3.436,
+   "who": "bagger"
+  },
+  {
+   "w": "eigentlich",
+   "s": 3.392,
+   "e": 3.744,
+   "who": "bagger"
+  },
+  {
+   "w": "in",
+   "s": 3.776,
+   "e": 3.896,
+   "who": "bagger"
+  },
+  {
+   "w": "10",
+   "s": 3.908,
+   "e": 4.085,
+   "who": "bagger"
+  },
+  {
+   "w": "Jahren?",
+   "s": 4.097,
+   "e": 4.334,
+   "who": "bagger"
+  },
+  {
+   "w": "Halt",
+   "s": 4.842,
+   "e": 4.962,
+   "who": "bulle"
+  },
+  {
+   "w": "dich",
+   "s": 4.951,
+   "e": 5.071,
+   "who": "bulle"
+  },
+  {
+   "w": "fest:",
+   "s": 5.045,
+   "e": 5.165,
+   "who": "bulle"
+  },
+  {
+   "w": "rund",
+   "s": 5.138,
+   "e": 5.303,
+   "who": "bulle"
+  },
+  {
+   "w": "108.000 €.",
+   "s": 5.316,
+   "e": 7.252,
+   "who": "bulle"
+  },
+  {
+   "w": "Das",
+   "s": 7.619,
+   "e": 7.739,
+   "who": "bulle"
+  },
+  {
+   "w": "sind",
+   "s": 7.699,
+   "e": 7.819,
+   "who": "bulle"
+  },
+  {
+   "w": "zehn",
+   "s": 7.806,
+   "e": 8.065,
+   "who": "bulle"
+  },
+  {
+   "w": "gebrauchte",
+   "s": 8.084,
+   "e": 8.607,
+   "who": "bulle"
+  },
+  {
+   "w": "Autos.",
+   "s": 8.629,
+   "e": 9.062,
+   "who": "bulle"
+  },
+  {
+   "w": "Und",
+   "s": 9.381,
+   "e": 9.502,
+   "who": "bulle"
+  },
+  {
+   "w": "die",
+   "s": 9.5,
+   "e": 9.62,
+   "who": "bulle"
+  },
+  {
+   "w": "Wohnung",
+   "s": 9.6,
+   "e": 9.791,
+   "who": "bulle"
+  },
+  {
+   "w": "gehört",
+   "s": 9.802,
+   "e": 10.049,
+   "who": "bulle"
+  },
+  {
+   "w": "danach",
+   "s": 10.061,
+   "e": 10.27,
+   "who": "bulle"
+  },
+  {
+   "w": "trotzdem",
+   "s": 10.281,
+   "e": 10.589,
+   "who": "bulle"
+  },
+  {
+   "w": "nicht",
+   "s": 10.603,
+   "e": 10.848,
+   "who": "bulle"
+  },
+  {
+   "w": "dir.",
+   "s": 10.862,
+   "e": 10.988,
+   "who": "bulle"
+  },
+  {
+   "w": "Echt",
+   "s": 11.443,
+   "e": 12.296,
+   "who": "bagger"
+  },
+  {
+   "w": "jetzt?!",
+   "s": 12.337,
+   "e": 12.96,
+   "who": "bagger"
+  },
+  {
+   "w": "Ich",
+   "s": 12.972,
+   "e": 13.092,
+   "who": "bagger"
+  },
+  {
+   "w": "hab",
+   "s": 13.087,
+   "e": 13.207,
+   "who": "bagger"
+  },
+  {
+   "w": "dem",
+   "s": 13.208,
+   "e": 13.328,
+   "who": "bagger"
+  },
+  {
+   "w": "Vermieter",
+   "s": 13.328,
+   "e": 13.712,
+   "who": "bagger"
+  },
+  {
+   "w": "zehn",
+   "s": 13.727,
+   "e": 13.995,
+   "who": "bagger"
+  },
+  {
+   "w": "Autos",
+   "s": 14.018,
+   "e": 14.303,
+   "who": "bagger"
+  },
+  {
+   "w": "geschenkt?",
+   "s": 14.313,
+   "e": 14.583,
+   "who": "bagger"
+  },
+  {
+   "w": "Geschenkt",
+   "s": 14.893,
+   "e": 15.207,
+   "who": "bulle"
+  },
+  {
+   "w": "nicht,",
+   "s": 15.215,
+   "e": 15.77,
+   "who": "bulle"
+  },
+  {
+   "w": "du",
+   "s": 15.788,
+   "e": 15.908,
+   "who": "bulle"
+  },
+  {
+   "w": "hast",
+   "s": 15.903,
+   "e": 16.055,
+   "who": "bulle"
+  },
+  {
+   "w": "ja",
+   "s": 16.074,
+   "e": 16.194,
+   "who": "bulle"
+  },
+  {
+   "w": "dort",
+   "s": 16.186,
+   "e": 16.344,
+   "who": "bulle"
+  },
+  {
+   "w": "gewohnt.",
+   "s": 16.368,
+   "e": 17.326,
+   "who": "bulle"
+  },
+  {
+   "w": "Aber",
+   "s": 17.345,
+   "e": 17.575,
+   "who": "bulle"
+  },
+  {
+   "w": "prüf",
+   "s": 17.598,
+   "e": 17.876,
+   "who": "bulle"
+  },
+  {
+   "w": "mal,",
+   "s": 17.896,
+   "e": 18.182,
+   "who": "bulle"
+  },
+  {
+   "w": "ob",
+   "s": 18.191,
+   "e": 18.311,
+   "who": "bulle"
+  },
+  {
+   "w": "Kaufen",
+   "s": 18.265,
+   "e": 18.55,
+   "who": "bulle"
+  },
+  {
+   "w": "für",
+   "s": 18.572,
+   "e": 18.749,
+   "who": "bulle"
+  },
+  {
+   "w": "dich",
+   "s": 18.76,
+   "e": 18.907,
+   "who": "bulle"
+  },
+  {
+   "w": "günstiger",
+   "s": 18.924,
+   "e": 19.424,
+   "who": "bulle"
+  },
+  {
+   "w": "wär.",
+   "s": 19.437,
+   "e": 19.561,
+   "who": "bulle"
+  },
+  {
+   "w": "Rechne",
+   "s": 19.886,
+   "e": 20.127,
+   "who": "bulle"
+  },
+  {
+   "w": "es",
+   "s": 20.14,
+   "e": 20.26,
+   "who": "bulle"
+  },
+  {
+   "w": "selbst",
+   "s": 20.23,
+   "e": 20.443,
+   "who": "bulle"
+  },
+  {
+   "w": "aus:",
+   "s": 20.454,
+   "e": 20.649,
+   "who": "bulle"
+  },
+  {
+   "w": "immoevaluator.de.",
+   "s": 20.68,
+   "e": 23.226,
+   "who": "bulle"
+  },
+  {
+   "w": "Schreib",
+   "s": 23.238,
+   "e": 23.515,
+   "who": "bulle"
+  },
+  {
+   "w": "RECHNER",
+   "s": 23.529,
+   "e": 23.853,
+   "who": "bulle"
+  },
+  {
+   "w": "in",
+   "s": 23.869,
+   "e": 23.989,
+   "who": "bulle"
+  },
+  {
+   "w": "die",
+   "s": 23.934,
+   "e": 24.054,
+   "who": "bulle"
+  },
+  {
+   "w": "Kommentare.",
+   "s": 24.009,
+   "e": 24.255,
+   "who": "bulle"
+  }
+ ],
+ "beats": [
+  {
+   "head": [
+    "Deine Miete in",
+    "10 Jahren?"
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_crossed",
+   "t": 0
+  },
+  {
+   "head": [
+    "Deine Miete in",
+    "10 Jahren?"
+   ],
+   "big": {
+    "value": "900 €",
+    "label": "Miete pro Monat (Beispiel)",
+    "tone": "blue"
+   },
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_crossed",
+   "t": 2.993
+  },
+  {
+   "head": [
+    "In 10 Jahren",
+    "zahlst du …"
+   ],
+   "big": {
+    "value": "108.000 €",
+    "label": "Miete in 10 Jahren",
+    "tone": "gold"
+   },
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_point",
+   "t": 4.792
+  },
+  {
+   "head": [
+    "So viel wie",
+    "10 Autos"
+   ],
+   "tone": "gold",
+   "icons": [
+    {
+     "e": "🚗",
+     "label": "10 gebrauchte Autos",
+     "tone": "gold"
+    }
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_you",
+   "t": 7.569
+  },
+  {
+   "head": [
+    "Und die Wohnung?",
+    "Nicht deine"
+   ],
+   "tone": "red",
+   "icons": [
+    {
+     "e": "🚗",
+     "label": "10 gebrauchte Autos",
+     "tone": "gold"
+    },
+    {
+     "e": "🏠",
+     "label": "gehört nicht dir",
+     "tone": "red"
+    }
+   ],
+   "cam": "duo",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_explain",
+   "t": 9.331
+  },
+  {
+   "head": [
+    "Alles für den",
+    "Vermieter?"
+   ],
+   "tone": "red",
+   "icons": [
+    {
+     "e": "💸",
+     "label": "10 Autos weg?",
+     "tone": "red"
+    }
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_crossed",
+   "t": 11.393
+  },
+  {
+   "head": [
+    "Prüf mal:",
+    "Kaufen?"
+   ],
+   "tone": "green",
+   "icons": [
+    {
+     "e": "🔑",
+     "label": "vielleicht günstiger",
+     "tone": "green"
+    }
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_explain",
+   "t": 14.843
+  },
+  {
+   "head": [
+    "Rechne selbst:",
+    "immoevaluator.de"
+   ],
+   "tone": "blue",
+   "icons": [
+    {
+     "e": "🧮",
+     "label": "kostenlos rechnen",
+     "tone": "blue"
+    }
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_point",
+   "t": 19.836
+  },
+  {
+   "head": [
+    "Kommentiere",
+    "„Rechner“"
+   ],
+   "tone": "gold",
+   "icons": [
+    {
+     "e": "💬",
+     "label": "RECHNER",
+     "tone": "gold"
+    }
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_point",
+   "t": 23.188
+  }
+ ]
+}

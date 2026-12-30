@@ -8,3 +8,4 @@
 
 - 2026-12-28 | DU-008 | Was verdient dein Vermieter eigentlich an dir? (Beispiel: 800 € Kaltmiete, 65 m², abbezahlt, Kosten ca. 140 €/Monat → rund 650 €/Monat vor Steuern, fast 8.000 €/Jahr = gebrauchter Kleinwagen; Wendung: mit Kredit geht das meiste an die Bank)
 - 2026-12-29 | DU-009 | Warum zahlt dein Vermieter weniger Steuern als du? (Beispiel: 300.000 € Kaufpreis, 250.000 € Gebäude, 2 % Abschreibung = 5.000 €/Jahr, 40 % Steuersatz → rund 2.000 € weniger Steuern/Jahr = ein Urlaub; Wendung: gilt auch für dich, sobald du vermietest)
+- 2026-12-30 | DU-010 | Wie viel Miete zahlst du in 10 Jahren? (Beispiel: 900 € × 12 × 10 = 108.000 € ohne Mieterhöhungen = 10 gebrauchte Autos à ~10.800 €; Wendung: geschenkt nicht, du hast gewohnt – prüf, ob Kaufen günstiger wär)

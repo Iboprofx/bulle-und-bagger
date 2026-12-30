@@ -1,0 +1,25 @@
+{
+ "lines": [
+  {"who": "bagger", "text": "Ich zahl jeden Monat 900 € Miete. Wie viel ist das eigentlich in 10 Jahren?"},
+  {"who": "bulle", "text": "Halt dich fest: rund 108.000 €."},
+  {"who": "bulle", "text": "Das sind zehn gebrauchte Autos. Und die Wohnung gehört danach trotzdem nicht dir."},
+  {"who": "bagger", "text": "Echt jetzt?! Ich hab dem Vermieter zehn Autos geschenkt?"},
+  {"who": "bulle", "text": "Geschenkt nicht, du hast ja dort gewohnt. Aber prüf mal, ob Kaufen für dich günstiger wär."},
+  {"who": "bulle", "text": "Rechne es selbst aus: immoevaluator.de. Schreib RECHNER in die Kommentare."}
+ ],
+ "beats": [
+  {"line": 0, "word": 0, "head": ["Deine Miete in", "10 Jahren?"], "cam": "bagger", "bagger": "bagger_worried", "bulle": "bulle_crossed"},
+  {"line": 0, "word": 7, "head": ["Deine Miete in", "10 Jahren?"], "big": {"value": "900 €", "label": "Miete pro Monat (Beispiel)", "tone": "blue"}, "cam": "duo", "bagger": "bagger_think", "bulle": "bulle_crossed"},
+  {"line": 1, "word": 0, "head": ["In 10 Jahren", "zahlst du …"], "big": {"value": "108.000 €", "label": "Miete in 10 Jahren", "tone": "gold"}, "cam": "duo", "bagger": "bagger_think", "bulle": "bulle_point"},
+  {"line": 2, "word": 0, "head": ["So viel wie", "10 Autos"], "tone": "gold", "icons": [{"e": "🚗", "label": "10 gebrauchte Autos", "tone": "gold"}], "cam": "duo", "bagger": "bagger_think", "bulle": "bulle_you"},
+  {"line": 2, "word": 5, "head": ["Und die Wohnung?", "Nicht deine"], "tone": "red", "icons": [{"e": "🚗", "label": "10 gebrauchte Autos", "tone": "gold"}, {"e": "🏠", "label": "gehört nicht dir", "tone": "red"}], "cam": "duo", "bagger": "bagger_worried", "bulle": "bulle_explain"},
+  {"line": 3, "word": 0, "head": ["Alles für den", "Vermieter?"], "tone": "red", "icons": [{"e": "💸", "label": "10 Autos weg?", "tone": "red"}], "cam": "bagger", "bagger": "bagger_worried", "bulle": "bulle_crossed"},
+  {"line": 4, "word": 0, "head": ["Prüf mal:", "Kaufen?"], "tone": "green", "icons": [{"e": "🔑", "label": "vielleicht günstiger", "tone": "green"}], "cam": "duo", "bagger": "bagger_think", "bulle": "bulle_explain"},
+  {"line": 5, "word": 0, "head": ["Rechne selbst:", "immoevaluator.de"], "tone": "blue", "icons": [{"e": "🧮", "label": "kostenlos rechnen", "tone": "blue"}], "cam": "duo", "bagger": "bagger_up", "bulle": "bulle_point"},
+  {"line": 5, "word": 5, "head": ["Kommentiere", "„Rechner“"], "tone": "gold", "icons": [{"e": "💬", "label": "RECHNER", "tone": "gold"}], "cam": "duo", "bagger": "bagger_up", "bulle": "bulle_point"}
+ ],
+ "note": "Beispiel: 900 € Miete × 12 Monate × 10 Jahre = 108.000 € (ohne Mieterhöhungen) · ein Gebrauchtwagen ≈ 10.800 € · keine Steuer- oder Finanzberatung",
+ "musicSrc": "music_slowed_lofi.mp3",
+ "music": 0,
+ "musicStart": 0
+}
