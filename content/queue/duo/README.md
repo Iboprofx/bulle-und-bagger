@@ -2,7 +2,6 @@
 Nach Veröffentlichung die erledigte Zeile hier löschen und in done/erledigt.md mit Datum + DU-Nummer anhängen.
 Ab 28.12.2026 gilt REGEL NR. 1 aus docs/DUO.md: Alltagsthemen, Hook ohne Fachwort, EINE runde Zahl mit Alltagsvergleich, 20–30 s. Zahlen trotzdem mit Python rechnen und per Websuche prüfen, als Beispiel kennzeichnen.
 
-- Bin ich dumm, weil ich zur Miete wohne? (ehrlich: nein, aber dein Vermieter baut mit deiner Miete Vermögen auf)
 - Warum werden Wohnungen immer teurer? (Inflation, wenig Neubau, eine Ursache + Zahl)
 - Was passiert mit 10.000 € auf dem Sparkonto in 10 Jahren? (Kaufkraftverlust, runde Zahl)
 - Warum sind deine Nebenkosten so hoch – und was davon ist eigentlich erlaubt?

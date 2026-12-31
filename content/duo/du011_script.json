@@ -1,0 +1,25 @@
+{
+ "lines": [
+  {"who": "bagger", "text": "Alle sagen, Miete ist rausgeschmissenes Geld. Bin ich dumm, weil ich zur Miete wohne?"},
+  {"who": "bulle", "text": "Nein! Mieten ist oft sogar günstiger als Kaufen. Aber es gibt einen Haken."},
+  {"who": "bulle", "text": "Mit deinen 900 € Miete zahlt dein Vermieter seinen Kredit ab. In 30 Jahren rund 180.000 €."},
+  {"who": "bagger", "text": "Echt jetzt?! Ich bezahl ihm seine Wohnung?"},
+  {"who": "bulle", "text": "Zum Teil, ja. Darum: Spar jeden Monat etwas. Dann baust du auch Vermögen auf."},
+  {"who": "bulle", "text": "Rechne es selbst aus: immoevaluator.de. Schreib RECHNER in die Kommentare."}
+ ],
+ "beats": [
+  {"line": 0, "word": 0, "head": ["Bin ich dumm, weil", "ich miete?"], "cam": "bagger", "bagger": "bagger_worried", "bulle": "bulle_crossed"},
+  {"line": 0, "word": 6, "head": ["Bin ich dumm, weil", "ich miete?"], "locks": [{"title": "Mieten", "sub": "dumm?"}, {"title": "Vermieter", "sub": "kriegt?"}, {"title": "Du", "sub": "tust?"}], "cam": "duo", "bagger": "bagger_think", "bulle": "bulle_crossed"},
+  {"line": 1, "word": 0, "head": ["Mieten ist", "nicht dumm"], "tone": "green", "locks": [{"title": "Mieten", "sub": "oft günstiger", "value": "✓", "open": true, "tone": "green"}, {"title": "Vermieter", "sub": "kriegt?"}, {"title": "Du", "sub": "tust?"}], "cam": "duo", "bagger": "bagger_think", "bulle": "bulle_explain"},
+  {"line": 2, "word": 0, "head": ["Wohin geht", "deine Miete?"], "big": {"value": "900 €", "label": "Miete pro Monat (Beispiel)", "tone": "blue"}, "cam": "duo", "bagger": "bagger_think", "bulle": "bulle_point"},
+  {"line": 2, "word": 11, "head": ["In 30 Jahren", "abbezahlt"], "tone": "gold", "big": {"value": "180.000 €", "label": "Kredit, den deine Miete abzahlt", "tone": "gold"}, "cam": "duo", "bagger": "bagger_worried", "bulle": "bulle_you"},
+  {"line": 3, "word": 0, "head": ["Ich zahl seine", "Wohnung?"], "tone": "red", "locks": [{"title": "Mieten", "sub": "oft günstiger", "value": "✓", "open": true, "tone": "green"}, {"title": "Vermieter", "sub": "eine Wohnung", "value": "180.000 €", "open": true, "tone": "red"}, {"title": "Du", "sub": "tust?"}], "cam": "bagger", "bagger": "bagger_worried", "bulle": "bulle_crossed"},
+  {"line": 4, "word": 4, "head": ["Darum:", "Sparen"], "tone": "green", "locks": [{"title": "Mieten", "sub": "oft günstiger", "value": "✓", "open": true, "tone": "green"}, {"title": "Vermieter", "sub": "eine Wohnung", "value": "180.000 €", "open": true, "tone": "red"}, {"title": "Du", "sub": "jeden Monat sparen", "value": "✓", "open": true, "tone": "green"}], "cam": "duo", "bagger": "bagger_think", "bulle": "bulle_explain"},
+  {"line": 5, "word": 0, "head": ["Rechne selbst:", "immoevaluator.de"], "tone": "blue", "icons": [{"e": "🧮", "label": "kostenlos rechnen", "tone": "blue"}], "cam": "duo", "bagger": "bagger_up", "bulle": "bulle_point"},
+  {"line": 5, "word": 5, "head": ["Kommentiere", "„Rechner“"], "tone": "gold", "icons": [{"e": "💬", "label": "RECHNER", "tone": "gold"}], "cam": "duo", "bagger": "bagger_up", "bulle": "bulle_point"}
+ ],
+ "note": "Beispiel: 900 € Miete/Monat als Kreditrate, 30 Jahre, ca. 4,5 % Zins (Baufi24 Dez. 2026: 10-Jahres-Zins 4,46 %) → abbezahlter Kredit ≈ 178.000 € (bei 4 % ≈ 189.000 €), Kosten des Vermieters vereinfacht ignoriert · keine Steuer- oder Finanzberatung",
+ "musicSrc": "music_slowed_lofi.mp3",
+ "music": 0,
+ "musicStart": 0
+}

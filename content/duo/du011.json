@@ -1,0 +1,644 @@
+{
+ "audio": "vo/du011.mp3",
+ "musicSrc": "music_slowed_lofi.mp3",
+ "music": 0,
+ "musicStart": 0,
+ "note": "Beispiel: 900 € Miete/Monat als Kreditrate, 30 Jahre, ca. 4,5 % Zins (Baufi24 Dez. 2026: 10-Jahres-Zins 4,46 %) → abbezahlter Kredit ≈ 178.000 € (bei 4 % ≈ 189.000 €), Kosten des Vermieters vereinfacht ignoriert · keine Steuer- oder Finanzberatung",
+ "end": 28.65,
+ "words": [
+  {
+   "w": "Alle",
+   "s": 0.007,
+   "e": 0.193,
+   "who": "bagger"
+  },
+  {
+   "w": "sagen,",
+   "s": 0.21,
+   "e": 0.53,
+   "who": "bagger"
+  },
+  {
+   "w": "Miete",
+   "s": 0.871,
+   "e": 1.209,
+   "who": "bagger"
+  },
+  {
+   "w": "ist",
+   "s": 1.228,
+   "e": 1.372,
+   "who": "bagger"
+  },
+  {
+   "w": "rausgeschmissenes",
+   "s": 1.387,
+   "e": 2.193,
+   "who": "bagger"
+  },
+  {
+   "w": "Geld.",
+   "s": 2.208,
+   "e": 2.393,
+   "who": "bagger"
+  },
+  {
+   "w": "Bin",
+   "s": 2.753,
+   "e": 2.987,
+   "who": "bagger"
+  },
+  {
+   "w": "ich",
+   "s": 3.006,
+   "e": 3.126,
+   "who": "bagger"
+  },
+  {
+   "w": "dumm,",
+   "s": 3.146,
+   "e": 3.794,
+   "who": "bagger"
+  },
+  {
+   "w": "weil",
+   "s": 3.865,
+   "e": 3.985,
+   "who": "bagger"
+  },
+  {
+   "w": "ich",
+   "s": 3.986,
+   "e": 4.106,
+   "who": "bagger"
+  },
+  {
+   "w": "zur",
+   "s": 4.108,
+   "e": 4.252,
+   "who": "bagger"
+  },
+  {
+   "w": "Miete",
+   "s": 4.268,
+   "e": 4.512,
+   "who": "bagger"
+  },
+  {
+   "w": "wohne?",
+   "s": 4.53,
+   "e": 4.83,
+   "who": "bagger"
+  },
+  {
+   "w": "Nein!",
+   "s": 5.193,
+   "e": 5.396,
+   "who": "bulle"
+  },
+  {
+   "w": "Mieten",
+   "s": 5.874,
+   "e": 6.235,
+   "who": "bulle"
+  },
+  {
+   "w": "ist",
+   "s": 6.252,
+   "e": 6.396,
+   "who": "bulle"
+  },
+  {
+   "w": "oft",
+   "s": 6.413,
+   "e": 6.575,
+   "who": "bulle"
+  },
+  {
+   "w": "sogar",
+   "s": 6.59,
+   "e": 6.778,
+   "who": "bulle"
+  },
+  {
+   "w": "günstiger",
+   "s": 6.792,
+   "e": 7.256,
+   "who": "bulle"
+  },
+  {
+   "w": "als",
+   "s": 7.271,
+   "e": 7.397,
+   "who": "bulle"
+  },
+  {
+   "w": "Kaufen.",
+   "s": 7.411,
+   "e": 7.658,
+   "who": "bulle"
+  },
+  {
+   "w": "Aber",
+   "s": 8.132,
+   "e": 8.317,
+   "who": "bulle"
+  },
+  {
+   "w": "es",
+   "s": 8.335,
+   "e": 8.455,
+   "who": "bulle"
+  },
+  {
+   "w": "gibt",
+   "s": 8.469,
+   "e": 8.589,
+   "who": "bulle"
+  },
+  {
+   "w": "einen",
+   "s": 8.591,
+   "e": 8.798,
+   "who": "bulle"
+  },
+  {
+   "w": "Haken.",
+   "s": 8.814,
+   "e": 9.115,
+   "who": "bulle"
+  },
+  {
+   "w": "Mit",
+   "s": 9.398,
+   "e": 9.518,
+   "who": "bulle"
+  },
+  {
+   "w": "deinen",
+   "s": 9.456,
+   "e": 9.6,
+   "who": "bulle"
+  },
+  {
+   "w": "900 €",
+   "s": 9.608,
+   "e": 10.561,
+   "who": "bulle"
+  },
+  {
+   "w": "Miete",
+   "s": 10.579,
+   "e": 10.865,
+   "who": "bulle"
+  },
+  {
+   "w": "zahlt",
+   "s": 10.882,
+   "e": 11.141,
+   "who": "bulle"
+  },
+  {
+   "w": "dein",
+   "s": 11.157,
+   "e": 11.301,
+   "who": "bulle"
+  },
+  {
+   "w": "Vermieter",
+   "s": 11.309,
+   "e": 11.617,
+   "who": "bulle"
+  },
+  {
+   "w": "seinen",
+   "s": 11.628,
+   "e": 11.841,
+   "who": "bulle"
+  },
+  {
+   "w": "Kredit",
+   "s": 11.846,
+   "e": 11.966,
+   "who": "bulle"
+  },
+  {
+   "w": "ab.",
+   "s": 11.947,
+   "e": 12.067,
+   "who": "bulle"
+  },
+  {
+   "w": "In",
+   "s": 11.991,
+   "e": 12.111,
+   "who": "bulle"
+  },
+  {
+   "w": "30",
+   "s": 12.077,
+   "e": 12.402,
+   "who": "bulle"
+  },
+  {
+   "w": "Jahren",
+   "s": 12.428,
+   "e": 13.29,
+   "who": "bulle"
+  },
+  {
+   "w": "rund",
+   "s": 13.323,
+   "e": 13.569,
+   "who": "bulle"
+  },
+  {
+   "w": "180.000 €.",
+   "s": 13.582,
+   "e": 15.288,
+   "who": "bulle"
+  },
+  {
+   "w": "Echt",
+   "s": 15.728,
+   "e": 15.919,
+   "who": "bagger"
+  },
+  {
+   "w": "jetzt?!",
+   "s": 15.936,
+   "e": 16.825,
+   "who": "bagger"
+  },
+  {
+   "w": "Ich",
+   "s": 16.837,
+   "e": 16.957,
+   "who": "bagger"
+  },
+  {
+   "w": "bezahl",
+   "s": 16.97,
+   "e": 17.305,
+   "who": "bagger"
+  },
+  {
+   "w": "ihm",
+   "s": 17.323,
+   "e": 17.443,
+   "who": "bagger"
+  },
+  {
+   "w": "seine",
+   "s": 17.415,
+   "e": 17.587,
+   "who": "bagger"
+  },
+  {
+   "w": "Wohnung?",
+   "s": 17.598,
+   "e": 17.874,
+   "who": "bagger"
+  },
+  {
+   "w": "Zum",
+   "s": 18.349,
+   "e": 18.469,
+   "who": "bulle"
+  },
+  {
+   "w": "Teil,",
+   "s": 18.458,
+   "e": 18.721,
+   "who": "bulle"
+  },
+  {
+   "w": "ja.",
+   "s": 18.92,
+   "e": 19.504,
+   "who": "bulle"
+  },
+  {
+   "w": "Darum:",
+   "s": 19.524,
+   "e": 20.128,
+   "who": "bulle"
+  },
+  {
+   "w": "Spar",
+   "s": 20.144,
+   "e": 20.339,
+   "who": "bulle"
+  },
+  {
+   "w": "jeden",
+   "s": 20.355,
+   "e": 20.604,
+   "who": "bulle"
+  },
+  {
+   "w": "Monat",
+   "s": 20.62,
+   "e": 20.972,
+   "who": "bulle"
+  },
+  {
+   "w": "etwas.",
+   "s": 20.995,
+   "e": 21.217,
+   "who": "bulle"
+  },
+  {
+   "w": "Dann",
+   "s": 21.231,
+   "e": 21.952,
+   "who": "bulle"
+  },
+  {
+   "w": "baust",
+   "s": 21.97,
+   "e": 22.239,
+   "who": "bulle"
+  },
+  {
+   "w": "du",
+   "s": 22.256,
+   "e": 22.376,
+   "who": "bulle"
+  },
+  {
+   "w": "auch",
+   "s": 22.358,
+   "e": 22.478,
+   "who": "bulle"
+  },
+  {
+   "w": "Vermögen",
+   "s": 22.463,
+   "e": 22.873,
+   "who": "bulle"
+  },
+  {
+   "w": "auf.",
+   "s": 22.89,
+   "e": 23.054,
+   "who": "bulle"
+  },
+  {
+   "w": "Rechne",
+   "s": 23.277,
+   "e": 23.536,
+   "who": "bulle"
+  },
+  {
+   "w": "es",
+   "s": 23.549,
+   "e": 23.669,
+   "who": "bulle"
+  },
+  {
+   "w": "selbst",
+   "s": 23.654,
+   "e": 23.858,
+   "who": "bulle"
+  },
+  {
+   "w": "aus:",
+   "s": 23.868,
+   "e": 24.05,
+   "who": "bulle"
+  },
+  {
+   "w": "immoevaluator.de.",
+   "s": 24.079,
+   "e": 26.457,
+   "who": "bulle"
+  },
+  {
+   "w": "Schreib",
+   "s": 26.48,
+   "e": 26.947,
+   "who": "bulle"
+  },
+  {
+   "w": "RECHNER",
+   "s": 26.964,
+   "e": 27.331,
+   "who": "bulle"
+  },
+  {
+   "w": "in",
+   "s": 27.345,
+   "e": 27.465,
+   "who": "bulle"
+  },
+  {
+   "w": "die",
+   "s": 27.405,
+   "e": 27.525,
+   "who": "bulle"
+  },
+  {
+   "w": "Kommentare.",
+   "s": 27.471,
+   "e": 27.647,
+   "who": "bulle"
+  }
+ ],
+ "beats": [
+  {
+   "head": [
+    "Bin ich dumm, weil",
+    "ich miete?"
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_crossed",
+   "t": 0
+  },
+  {
+   "head": [
+    "Bin ich dumm, weil",
+    "ich miete?"
+   ],
+   "locks": [
+    {
+     "title": "Mieten",
+     "sub": "dumm?"
+    },
+    {
+     "title": "Vermieter",
+     "sub": "kriegt?"
+    },
+    {
+     "title": "Du",
+     "sub": "tust?"
+    }
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_crossed",
+   "t": 2.703
+  },
+  {
+   "head": [
+    "Mieten ist",
+    "nicht dumm"
+   ],
+   "tone": "green",
+   "locks": [
+    {
+     "title": "Mieten",
+     "sub": "oft günstiger",
+     "value": "✓",
+     "open": true,
+     "tone": "green"
+    },
+    {
+     "title": "Vermieter",
+     "sub": "kriegt?"
+    },
+    {
+     "title": "Du",
+     "sub": "tust?"
+    }
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_explain",
+   "t": 5.143
+  },
+  {
+   "head": [
+    "Wohin geht",
+    "deine Miete?"
+   ],
+   "big": {
+    "value": "900 €",
+    "label": "Miete pro Monat (Beispiel)",
+    "tone": "blue"
+   },
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_point",
+   "t": 9.348
+  },
+  {
+   "head": [
+    "In 30 Jahren",
+    "abbezahlt"
+   ],
+   "tone": "gold",
+   "big": {
+    "value": "180.000 €",
+    "label": "Kredit, den deine Miete abzahlt",
+    "tone": "gold"
+   },
+   "cam": "duo",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_you",
+   "t": 12.027
+  },
+  {
+   "head": [
+    "Ich zahl seine",
+    "Wohnung?"
+   ],
+   "tone": "red",
+   "locks": [
+    {
+     "title": "Mieten",
+     "sub": "oft günstiger",
+     "value": "✓",
+     "open": true,
+     "tone": "green"
+    },
+    {
+     "title": "Vermieter",
+     "sub": "eine Wohnung",
+     "value": "180.000 €",
+     "open": true,
+     "tone": "red"
+    },
+    {
+     "title": "Du",
+     "sub": "tust?"
+    }
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_crossed",
+   "t": 15.678
+  },
+  {
+   "head": [
+    "Darum:",
+    "Sparen"
+   ],
+   "tone": "green",
+   "locks": [
+    {
+     "title": "Mieten",
+     "sub": "oft günstiger",
+     "value": "✓",
+     "open": true,
+     "tone": "green"
+    },
+    {
+     "title": "Vermieter",
+     "sub": "eine Wohnung",
+     "value": "180.000 €",
+     "open": true,
+     "tone": "red"
+    },
+    {
+     "title": "Du",
+     "sub": "jeden Monat sparen",
+     "value": "✓",
+     "open": true,
+     "tone": "green"
+    }
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_explain",
+   "t": 20.094
+  },
+  {
+   "head": [
+    "Rechne selbst:",
+    "immoevaluator.de"
+   ],
+   "tone": "blue",
+   "icons": [
+    {
+     "e": "🧮",
+     "label": "kostenlos rechnen",
+     "tone": "blue"
+    }
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_point",
+   "t": 23.227
+  },
+  {
+   "head": [
+    "Kommentiere",
+    "„Rechner“"
+   ],
+   "tone": "gold",
+   "icons": [
+    {
+     "e": "💬",
+     "label": "RECHNER",
+     "tone": "gold"
+    }
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_point",
+   "t": 26.43
+  }
+ ]
+}
