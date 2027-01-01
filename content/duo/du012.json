@@ -1,0 +1,671 @@
+{
+ "audio": "vo/du012.mp3",
+ "musicSrc": "music_slowed_lofi.mp3",
+ "music": 0,
+ "musicStart": 0,
+ "note": "Beispiel/vereinfacht: Ziel der Bundesregierung (Koalitionsvertrag 2021) 400.000 neue Wohnungen pro Jahr; Destatis: 2025 nur 206.600 fertiggestellt (≈ 52 %, rund die Hälfte) · Miete hängt auch von Zinsen, Lage, Nachfrage ab · keine Steuer- oder Finanzberatung",
+ "end": 28.06,
+ "words": [
+  {
+   "w": "Meine",
+   "s": 0.005,
+   "e": 0.175,
+   "who": "bagger"
+  },
+  {
+   "w": "Miete",
+   "s": 0.189,
+   "e": 0.471,
+   "who": "bagger"
+  },
+  {
+   "w": "steigt",
+   "s": 0.488,
+   "e": 0.792,
+   "who": "bagger"
+  },
+  {
+   "w": "jedes",
+   "s": 0.805,
+   "e": 0.955,
+   "who": "bagger"
+  },
+  {
+   "w": "Jahr.",
+   "s": 0.973,
+   "e": 1.307,
+   "who": "bagger"
+  },
+  {
+   "w": "Warum",
+   "s": 1.608,
+   "e": 1.852,
+   "who": "bagger"
+  },
+  {
+   "w": "werden",
+   "s": 1.866,
+   "e": 2.094,
+   "who": "bagger"
+  },
+  {
+   "w": "Wohnungen",
+   "s": 2.107,
+   "e": 2.533,
+   "who": "bagger"
+  },
+  {
+   "w": "eigentlich",
+   "s": 2.544,
+   "e": 2.796,
+   "who": "bagger"
+  },
+  {
+   "w": "immer",
+   "s": 2.809,
+   "e": 3.091,
+   "who": "bagger"
+  },
+  {
+   "w": "teurer?",
+   "s": 3.11,
+   "e": 3.49,
+   "who": "bagger"
+  },
+  {
+   "w": "Ganz",
+   "s": 3.924,
+   "e": 4.044,
+   "who": "bulle"
+  },
+  {
+   "w": "einfach:",
+   "s": 4.026,
+   "e": 4.293,
+   "who": "bulle"
+  },
+  {
+   "w": "Es",
+   "s": 4.305,
+   "e": 4.425,
+   "who": "bulle"
+  },
+  {
+   "w": "gibt",
+   "s": 4.829,
+   "e": 4.992,
+   "who": "bulle"
+  },
+  {
+   "w": "zu",
+   "s": 5.002,
+   "e": 5.122,
+   "who": "bulle"
+  },
+  {
+   "w": "wenige.",
+   "s": 5.07,
+   "e": 5.405,
+   "who": "bulle"
+  },
+  {
+   "w": "Die",
+   "s": 5.423,
+   "e": 5.584,
+   "who": "bulle"
+  },
+  {
+   "w": "Politik",
+   "s": 5.601,
+   "e": 6.365,
+   "who": "bulle"
+  },
+  {
+   "w": "wollte",
+   "s": 6.378,
+   "e": 6.641,
+   "who": "bulle"
+  },
+  {
+   "w": "400.000",
+   "s": 6.655,
+   "e": 7.846,
+   "who": "bulle"
+  },
+  {
+   "w": "neue",
+   "s": 7.858,
+   "e": 8.018,
+   "who": "bulle"
+  },
+  {
+   "w": "Wohnungen",
+   "s": 8.031,
+   "e": 8.423,
+   "who": "bulle"
+  },
+  {
+   "w": "pro",
+   "s": 8.44,
+   "e": 8.587,
+   "who": "bulle"
+  },
+  {
+   "w": "Jahr.",
+   "s": 8.601,
+   "e": 8.773,
+   "who": "bulle"
+  },
+  {
+   "w": "Gebaut",
+   "s": 8.995,
+   "e": 9.209,
+   "who": "bulle"
+  },
+  {
+   "w": "wurden",
+   "s": 9.22,
+   "e": 9.405,
+   "who": "bulle"
+  },
+  {
+   "w": "zuletzt",
+   "s": 9.415,
+   "e": 9.678,
+   "who": "bulle"
+  },
+  {
+   "w": "nur",
+   "s": 9.69,
+   "e": 9.81,
+   "who": "bulle"
+  },
+  {
+   "w": "rund",
+   "s": 9.815,
+   "e": 9.948,
+   "who": "bulle"
+  },
+  {
+   "w": "200.000.",
+   "s": 9.962,
+   "e": 11.62,
+   "who": "bulle"
+  },
+  {
+   "w": "Wie",
+   "s": 11.637,
+   "e": 11.758,
+   "who": "bulle"
+  },
+  {
+   "w": "bei",
+   "s": 11.771,
+   "e": 11.891,
+   "who": "bulle"
+  },
+  {
+   "w": "Reise",
+   "s": 11.899,
+   "e": 12.029,
+   "who": "bulle"
+  },
+  {
+   "w": "nach",
+   "s": 12.042,
+   "e": 12.205,
+   "who": "bulle"
+  },
+  {
+   "w": "Jerusalem:",
+   "s": 12.219,
+   "e": 13.276,
+   "who": "bulle"
+  },
+  {
+   "w": "zu",
+   "s": 13.287,
+   "e": 13.407,
+   "who": "bulle"
+  },
+  {
+   "w": "wenig",
+   "s": 13.363,
+   "e": 13.579,
+   "who": "bulle"
+  },
+  {
+   "w": "Stühle",
+   "s": 13.597,
+   "e": 13.908,
+   "who": "bulle"
+  },
+  {
+   "w": "für",
+   "s": 13.92,
+   "e": 14.04,
+   "who": "bulle"
+  },
+  {
+   "w": "alle.",
+   "s": 14.04,
+   "e": 14.184,
+   "who": "bulle"
+  },
+  {
+   "w": "Echt",
+   "s": 14.573,
+   "e": 14.758,
+   "who": "bagger"
+  },
+  {
+   "w": "jetzt?!",
+   "s": 14.772,
+   "e": 14.979,
+   "who": "bagger"
+  },
+  {
+   "w": "Und",
+   "s": 15.511,
+   "e": 15.631,
+   "who": "bagger"
+  },
+  {
+   "w": "wer",
+   "s": 15.616,
+   "e": 15.796,
+   "who": "bagger"
+  },
+  {
+   "w": "keinen",
+   "s": 15.813,
+   "e": 16.098,
+   "who": "bagger"
+  },
+  {
+   "w": "Stuhl",
+   "s": 16.117,
+   "e": 16.474,
+   "who": "bagger"
+  },
+  {
+   "w": "hat,",
+   "s": 16.493,
+   "e": 16.619,
+   "who": "bagger"
+  },
+  {
+   "w": "zahlt",
+   "s": 16.935,
+   "e": 17.236,
+   "who": "bagger"
+  },
+  {
+   "w": "einfach",
+   "s": 17.251,
+   "e": 17.481,
+   "who": "bagger"
+  },
+  {
+   "w": "mehr?",
+   "s": 17.496,
+   "e": 17.755,
+   "who": "bagger"
+  },
+  {
+   "w": "Genau.",
+   "s": 18.197,
+   "e": 18.479,
+   "who": "bulle"
+  },
+  {
+   "w": "Darum",
+   "s": 19.063,
+   "e": 19.552,
+   "who": "bulle"
+  },
+  {
+   "w": "rechne",
+   "s": 19.576,
+   "e": 19.88,
+   "who": "bulle"
+  },
+  {
+   "w": "früh,",
+   "s": 19.899,
+   "e": 20.176,
+   "who": "bulle"
+  },
+  {
+   "w": "ob",
+   "s": 20.355,
+   "e": 20.475,
+   "who": "bulle"
+  },
+  {
+   "w": "Kaufen",
+   "s": 20.457,
+   "e": 20.799,
+   "who": "bulle"
+  },
+  {
+   "w": "für",
+   "s": 20.82,
+   "e": 21.036,
+   "who": "bulle"
+  },
+  {
+   "w": "dich",
+   "s": 21.052,
+   "e": 21.172,
+   "who": "bulle"
+  },
+  {
+   "w": "günstiger",
+   "s": 21.176,
+   "e": 21.64,
+   "who": "bulle"
+  },
+  {
+   "w": "ist",
+   "s": 21.657,
+   "e": 21.819,
+   "who": "bulle"
+  },
+  {
+   "w": "als",
+   "s": 21.835,
+   "e": 21.961,
+   "who": "bulle"
+  },
+  {
+   "w": "Mieten.",
+   "s": 21.976,
+   "e": 22.28,
+   "who": "bulle"
+  },
+  {
+   "w": "Rechne",
+   "s": 22.61,
+   "e": 22.851,
+   "who": "bulle"
+  },
+  {
+   "w": "es",
+   "s": 22.864,
+   "e": 22.984,
+   "who": "bulle"
+  },
+  {
+   "w": "selbst",
+   "s": 22.961,
+   "e": 23.178,
+   "who": "bulle"
+  },
+  {
+   "w": "aus:",
+   "s": 23.186,
+   "e": 23.313,
+   "who": "bulle"
+  },
+  {
+   "w": "immoevaluator.de.",
+   "s": 23.346,
+   "e": 25.687,
+   "who": "bulle"
+  },
+  {
+   "w": "Schreib",
+   "s": 25.717,
+   "e": 26.32,
+   "who": "bulle"
+  },
+  {
+   "w": "RECHNER",
+   "s": 26.337,
+   "e": 26.724,
+   "who": "bulle"
+  },
+  {
+   "w": "in",
+   "s": 26.74,
+   "e": 26.86,
+   "who": "bulle"
+  },
+  {
+   "w": "die",
+   "s": 26.814,
+   "e": 26.934,
+   "who": "bulle"
+  },
+  {
+   "w": "Kommentare.",
+   "s": 26.887,
+   "e": 27.12,
+   "who": "bulle"
+  }
+ ],
+ "beats": [
+  {
+   "head": [
+    "Warum wird Wohnen",
+    "immer teurer?"
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_crossed",
+   "t": 0
+  },
+  {
+   "head": [
+    "Warum wird Wohnen",
+    "immer teurer?"
+   ],
+   "locks": [
+    {
+     "title": "Geplant",
+     "sub": "pro Jahr?"
+    },
+    {
+     "title": "Gebaut",
+     "sub": "wirklich?"
+    },
+    {
+     "title": "Folge",
+     "sub": "für dich?"
+    }
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_crossed",
+   "t": 1.558
+  },
+  {
+   "head": [
+    "Es gibt zu",
+    "wenige"
+   ],
+   "tone": "gold",
+   "icons": [
+    {
+     "e": "🏠",
+     "label": "zu wenige Wohnungen",
+     "tone": "gold"
+    }
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_explain",
+   "t": 3.874
+  },
+  {
+   "head": [
+    "Geplant",
+    "pro Jahr"
+   ],
+   "tone": "green",
+   "big": {
+    "value": "400.000",
+    "label": "neue Wohnungen geplant",
+    "tone": "green"
+   },
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_point",
+   "t": 6.328
+  },
+  {
+   "head": [
+    "Gebaut: nur",
+    "die Hälfte"
+   ],
+   "tone": "red",
+   "big": {
+    "value": "200.000",
+    "label": "wirklich gebaut (2025)",
+    "tone": "red"
+   },
+   "cam": "duo",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_you",
+   "t": 8.945
+  },
+  {
+   "head": [
+    "Zu wenig",
+    "Stühle"
+   ],
+   "tone": "gold",
+   "icons": [
+    {
+     "e": "🪑",
+     "label": "Reise nach Jerusalem",
+     "tone": "gold"
+    }
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_explain",
+   "t": 11.587
+  },
+  {
+   "head": [
+    "Wer zahlt",
+    "mehr?"
+   ],
+   "tone": "red",
+   "locks": [
+    {
+     "title": "Geplant",
+     "sub": "pro Jahr",
+     "value": "400.000",
+     "open": true,
+     "tone": "green"
+    },
+    {
+     "title": "Gebaut",
+     "sub": "nur die Hälfte",
+     "value": "200.000",
+     "open": true,
+     "tone": "red"
+    },
+    {
+     "title": "Folge",
+     "sub": "für dich?"
+    }
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_crossed",
+   "t": 14.523
+  },
+  {
+   "head": [
+    "Wer zahlt",
+    "mehr?"
+   ],
+   "tone": "red",
+   "locks": [
+    {
+     "title": "Geplant",
+     "sub": "pro Jahr",
+     "value": "400.000",
+     "open": true,
+     "tone": "green"
+    },
+    {
+     "title": "Gebaut",
+     "sub": "nur die Hälfte",
+     "value": "200.000",
+     "open": true,
+     "tone": "red"
+    },
+    {
+     "title": "Folge",
+     "sub": "Miete steigt",
+     "value": "mehr €",
+     "open": true,
+     "tone": "red"
+    }
+   ],
+   "cam": "bagger",
+   "bagger": "bagger_worried",
+   "bulle": "bulle_crossed",
+   "t": 16.885
+  },
+  {
+   "head": [
+    "Rechne früh:",
+    "Kaufen?"
+   ],
+   "tone": "green",
+   "icons": [
+    {
+     "e": "🔑",
+     "label": "vielleicht günstiger",
+     "tone": "green"
+    }
+   ],
+   "cam": "duo",
+   "bagger": "bagger_think",
+   "bulle": "bulle_explain",
+   "t": 18.147
+  },
+  {
+   "head": [
+    "Rechne selbst:",
+    "immoevaluator.de"
+   ],
+   "tone": "blue",
+   "icons": [
+    {
+     "e": "🧮",
+     "label": "kostenlos rechnen",
+     "tone": "blue"
+    }
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_point",
+   "t": 22.56
+  },
+  {
+   "head": [
+    "Kommentiere",
+    "„Rechner“"
+   ],
+   "tone": "gold",
+   "icons": [
+    {
+     "e": "💬",
+     "label": "RECHNER",
+     "tone": "gold"
+    }
+   ],
+   "cam": "duo",
+   "bagger": "bagger_up",
+   "bulle": "bulle_point",
+   "t": 25.667
+  }
+ ]
+}
