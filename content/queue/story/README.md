@@ -1,0 +1,5 @@
+# STORY-Queue (gesichtslose Mini-Geschichte mit Chat/Rechnung, oberste Zeile zuerst; erledigt → done.md)
+- „Mein Vermieter hat mir zum 01.01. die Miete erhöht – darf der das?“ (Kappungsgrenze einfach erklärt, Pointe: Rechner)
+- „Der Grundsteuer-Bescheid kam – 400 € mehr?!“ (was tun, Einspruchsfrist 1 Monat)
+- „Nebenkostenabrechnung: 600 € Nachzahlung“ (3 Dinge prüfen)
+- „Mein Kumpel kauft mit 28 eine Wohnung – und ich zahle Miete“ (wie das geht, einfach)

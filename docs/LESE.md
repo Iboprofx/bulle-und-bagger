@@ -10,3 +10,10 @@ Zuschauer schaffen es nicht in 7 s → pausieren, schauen mehrfach, speichern, t
 - Render: `npx remotion render src/index.ts LeseReel out/LE-NNN.mp4 --props=content/lese/leNNN.json --browser-executable=/usr/bin/google-chrome --codec=h264 --concurrency=2`
 - Caption: Hook wiederholen, 1 Satz Erklärung, „Kommentiere RECHNER und ich schick dir den Link zum Durchrechnen“ bzw. „Rechne dein Objekt durch: immoevaluator.de“, Hinweis Beispielrechnung, 6–8 Hashtags.
 - Themen-Ideen: Tilgung 1 % vs. 3 %, Zinsbindung 10 vs. 15 J., Altbau vs. Neubau (AfA), Bundesland A vs. B (Grunderwerbsteuer), Mieten vs. Kaufen, Makler mit/ohne, Sondertilgung vs. ETF, WG-Zimmer vs. ganze Wohnung vermieten, Kaufpreis-Faktor 20 vs. 25.
+
+## Ab 02.01.2027 (Testwoche): Alltags-Version
+- Themen für ALLE (nicht nur Investoren): zwei Optionen, die jeder kennt, gegenübergestellt. Queue: content/queue/lese/README.md.
+- Hook oben rot/weiß, Warnung + Betrag, Du-Form („Du zahlst 38.000 € zu viel, wenn …“).
+- Tabelle max. 8–10 Zeilen, runde Beträge, letzte Zeile = Pointe (highlight).
+- Musik: "musicSrc": "music_slowed_lofi.mp3", "musicStart": 0, "music": 0.5. Dauer 8 s ("seconds": 8).
+- Render: `npx remotion render src/index.ts LeseReel out/LE-NNN.mp4 --props=content/lese/leNNN.json --browser-executable=/usr/bin/google-chrome --codec=h264 --concurrency=2`
