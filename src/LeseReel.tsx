@@ -31,6 +31,10 @@ export const LeseReel: React.FC<LeseProps> = (p) => {
   const f = useCurrentFrame();
   const total = leseDuration(p);
   const zoom = interpolate(f, [0, total], [1.04, 1.12]);
+  // Sofort Bewegung: Hook knallt in den ersten 6 Frames rein, kurzer Wackler, danach Puls auf der Pointe
+  const hookScale = interpolate(f, [0, 6], [1.28, 1], {extrapolateRight: 'clamp'});
+  const hookShake = f < 18 ? Math.sin(f * 1.9) * interpolate(f, [0, 18], [10, 0]) : 0;
+  const pulse = 1 + 0.04 * Math.max(0, Math.sin(f / 6));
   const col = (side: 0 | 1) => (
     <div style={{flex: 1, display: 'flex', flexDirection: 'column', gap: 14}}>
       <div style={{background: side === 0 ? RED : BLUE, color: '#fff', textAlign: 'center', fontSize: 44, fontWeight: 900, padding: '10px 8px', borderRadius: 10}}>{side === 0 ? p.left : p.right}</div>
@@ -42,7 +46,7 @@ export const LeseReel: React.FC<LeseProps> = (p) => {
             return (
               <div key={ri} style={{display: 'flex', justifyContent: 'space-between', gap: 10, background: hl ? (side === 0 ? '#fde2e2' : '#dfe8ff') : undefined, margin: hl ? '0 -8px' : 0, padding: hl ? '0 8px' : 0, borderRadius: 6}}>
                 <Cell>{r[0]}</Cell>
-                <Cell align="right" bold={hl} color={hl ? (side === 0 ? RED : BLUE) : undefined}>{r[side + 1]}</Cell>
+                <div style={{transform: hl ? `scale(${pulse})` : undefined, transformOrigin: 'right center'}}><Cell align="right" bold={hl} color={hl ? (side === 0 ? RED : BLUE) : undefined}>{r[side + 1]}</Cell></div>
               </div>
             );
           })}
@@ -56,7 +60,7 @@ export const LeseReel: React.FC<LeseProps> = (p) => {
         {p.bgIsVideo ? <OffthreadVideo src={staticFile(p.bg)} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} /> : <Img src={staticFile(p.bg)} style={{width: '100%', height: '100%', objectFit: 'cover'}} />}
       </AbsoluteFill>
       {/* Hook */}
-      <div style={{position: 'absolute', top: 250, left: 70, right: 70, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 0}}>
+      <div style={{position: 'absolute', top: 250, left: 70, right: 70, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 0, transform: `translateX(${hookShake}px) scale(${hookScale})`}}>
         <div style={{background: '#fff', padding: '10px 22px', fontSize: 56, fontWeight: 900, color: '#111', textAlign: 'center', lineHeight: 1.15}}>
           <span style={{color: RED}}>{p.hook[0]}</span> {p.hook[1]}
         </div>
