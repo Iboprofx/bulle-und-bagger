@@ -1,0 +1,516 @@
+{
+ "audio": "vo/story/st008.mp3",
+ "musicSrc": "music_story_tension.mp3",
+ "music": 0.2,
+ "sentences": [
+  {
+   "text": "Dein Vermieter will ab Januar *150 €* mehr Miete.",
+   "words": [
+    {
+     "w": "Dein",
+     "s": 0.0,
+     "e": 0.303
+    },
+    {
+     "w": "Vermieter",
+     "s": 0.03,
+     "e": 0.91
+    },
+    {
+     "w": "will",
+     "s": 0.06,
+     "e": 1.214
+    },
+    {
+     "w": "ab",
+     "s": 0.09,
+     "e": 1.396
+    },
+    {
+     "w": "Januar",
+     "s": 0.12,
+     "e": 1.82
+    },
+    {
+     "w": "*150 €*",
+     "s": 0.15,
+     "e": 2.306
+    },
+    {
+     "w": "mehr",
+     "s": 0.18,
+     "e": 2.609
+    },
+    {
+     "w": "Miete.",
+     "s": 0.21,
+     "e": 3.034
+    }
+   ]
+  },
+  {
+   "text": "Der Brief kam Mitte *Dezember.*",
+   "words": [
+    {
+     "w": "Der",
+     "s": 3.601,
+     "e": 3.755
+    },
+    {
+     "w": "Brief",
+     "s": 3.755,
+     "e": 3.985
+    },
+    {
+     "w": "kam",
+     "s": 3.985,
+     "e": 4.138
+    },
+    {
+     "w": "Mitte",
+     "s": 4.138,
+     "e": 4.369
+    },
+    {
+     "w": "*Dezember.*",
+     "s": 4.369,
+     "e": 4.83
+    }
+   ]
+  },
+  {
+   "text": "Bisher zahlst du *600 €* kalt.",
+   "words": [
+    {
+     "w": "Bisher",
+     "s": 5.404,
+     "e": 5.8
+    },
+    {
+     "w": "zahlst",
+     "s": 5.8,
+     "e": 6.196
+    },
+    {
+     "w": "du",
+     "s": 6.196,
+     "e": 6.367
+    },
+    {
+     "w": "*600 €*",
+     "s": 6.367,
+     "e": 6.819
+    },
+    {
+     "w": "kalt.",
+     "s": 6.819,
+     "e": 7.158
+    }
+   ]
+  },
+  {
+   "text": "*Stopp.*",
+   "words": [
+    {
+     "w": "*Stopp.*",
+     "s": 7.871,
+     "e": 8.442
+    }
+   ]
+  },
+  {
+   "text": "Erlaubt sind *20 %* in drei Jahren, in vielen Städten nur *15 %.*",
+   "words": [
+    {
+     "w": "Erlaubt",
+     "s": 8.976,
+     "e": 9.453
+    },
+    {
+     "w": "sind",
+     "s": 9.453,
+     "e": 9.75
+    },
+    {
+     "w": "*20 %*",
+     "s": 9.75,
+     "e": 10.168
+    },
+    {
+     "w": "in",
+     "s": 10.168,
+     "e": 10.347
+    },
+    {
+     "w": "drei",
+     "s": 10.347,
+     "e": 10.644
+    },
+    {
+     "w": "Jahren,",
+     "s": 10.644,
+     "e": 11.122
+    },
+    {
+     "w": "in",
+     "s": 11.122,
+     "e": 11.3
+    },
+    {
+     "w": "vielen",
+     "s": 11.3,
+     "e": 11.717
+    },
+    {
+     "w": "Städten",
+     "s": 11.717,
+     "e": 12.194
+    },
+    {
+     "w": "nur",
+     "s": 12.194,
+     "e": 12.433
+    },
+    {
+     "w": "*15 %.*",
+     "s": 12.433,
+     "e": 12.91
+    }
+   ]
+  },
+  {
+   "text": "In der Stadt also maximal *90 €.*",
+   "words": [
+    {
+     "w": "In",
+     "s": 13.632,
+     "e": 13.838
+    },
+    {
+     "w": "der",
+     "s": 13.838,
+     "e": 14.111
+    },
+    {
+     "w": "Stadt",
+     "s": 14.111,
+     "e": 14.522
+    },
+    {
+     "w": "also",
+     "s": 14.522,
+     "e": 14.864
+    },
+    {
+     "w": "maximal",
+     "s": 14.864,
+     "e": 15.412
+    },
+    {
+     "w": "*90 €.*",
+     "s": 15.412,
+     "e": 15.959
+    }
+   ]
+  },
+  {
+   "text": "Und zahlen musst du erst ab *März*, nicht ab Januar.",
+   "words": [
+    {
+     "w": "Und",
+     "s": 16.824,
+     "e": 17.013
+    },
+    {
+     "w": "zahlen",
+     "s": 17.013,
+     "e": 17.344
+    },
+    {
+     "w": "musst",
+     "s": 17.344,
+     "e": 17.628
+    },
+    {
+     "w": "du",
+     "s": 17.628,
+     "e": 17.771
+    },
+    {
+     "w": "erst",
+     "s": 17.771,
+     "e": 18.007
+    },
+    {
+     "w": "ab",
+     "s": 18.007,
+     "e": 18.15
+    },
+    {
+     "w": "*März*,",
+     "s": 18.15,
+     "e": 18.528
+    },
+    {
+     "w": "nicht",
+     "s": 18.528,
+     "e": 18.812
+    },
+    {
+     "w": "ab",
+     "s": 18.812,
+     "e": 18.954
+    },
+    {
+     "w": "Januar.",
+     "s": 18.954,
+     "e": 19.333
+    }
+   ]
+  },
+  {
+   "text": "Das sind *60 €* weniger im Monat.",
+   "words": [
+    {
+     "w": "Das",
+     "s": 20.057,
+     "e": 20.299
+    },
+    {
+     "w": "sind",
+     "s": 20.299,
+     "e": 20.601
+    },
+    {
+     "w": "*60 €*",
+     "s": 20.601,
+     "e": 21.024
+    },
+    {
+     "w": "weniger",
+     "s": 21.024,
+     "e": 21.507
+    },
+    {
+     "w": "im",
+     "s": 21.507,
+     "e": 21.689
+    },
+    {
+     "w": "Monat.",
+     "s": 21.689,
+     "e": 22.112
+    }
+   ]
+  },
+  {
+   "text": "Prüf deine Miete mit *immoevaluator*, bevor du unterschreibst.",
+   "words": [
+    {
+     "w": "Prüf",
+     "s": 22.949,
+     "e": 23.195
+    },
+    {
+     "w": "deine",
+     "s": 23.195,
+     "e": 23.491
+    },
+    {
+     "w": "Miete",
+     "s": 23.491,
+     "e": 23.786
+    },
+    {
+     "w": "mit",
+     "s": 23.786,
+     "e": 23.983
+    },
+    {
+     "w": "*immoevaluator*,",
+     "s": 23.983,
+     "e": 24.82
+    },
+    {
+     "w": "bevor",
+     "s": 24.82,
+     "e": 25.115
+    },
+    {
+     "w": "du",
+     "s": 25.115,
+     "e": 25.263
+    },
+    {
+     "w": "unterschreibst.",
+     "s": 25.263,
+     "e": 26.051
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "from": 0,
+   "to": 1,
+   "type": "listing",
+   "data": {
+    "emoji": "📩",
+    "kind": "BRIEF VOM VERMIETER",
+    "title": "Mieterhöhung ab 01.01.",
+    "price": "+150 €",
+    "unit": "im Monat",
+    "cta": "Mitte Dezember"
+   }
+  },
+  {
+   "from": 2,
+   "to": 3,
+   "type": "chat",
+   "data": {
+    "label": "DU DENKST",
+    "msg": "600 € → 750 € 😩",
+    "reply": "Stopp.",
+    "replyAt": 3,
+    "chips": [
+     "Pech gehabt?"
+    ]
+   }
+  },
+  {
+   "from": 4,
+   "to": 4,
+   "type": "check",
+   "data": {
+    "title": "KAPPUNGSGRENZE (3 JAHRE)",
+    "footnote": true,
+    "items": [
+     {
+      "label": "Höchstens 20 %",
+      "ok": true,
+      "at": 4,
+      "sub": "bundesweit"
+     },
+     {
+      "label": "In vielen Städten 15 %",
+      "ok": true,
+      "at": 4,
+      "sub": "angespannter Wohnungsmarkt"
+     }
+    ]
+   }
+  },
+  {
+   "from": 5,
+   "to": 5,
+   "type": "calc",
+   "data": {
+    "chips": [
+     "Deine Miete, Beispiel"
+    ],
+    "rows": [
+     {
+      "label": "Kaltmiete bisher",
+      "value": "600 €",
+      "at": 5
+     },
+     {
+      "label": "Verlangt",
+      "value": "+150 €",
+      "at": 5
+     },
+     {
+      "label": "Erlaubt (15 %)",
+      "value": "+90 €",
+      "color": "#d93636",
+      "bold": true,
+      "big": true,
+      "at": 5
+     }
+    ]
+   }
+  },
+  {
+   "from": 6,
+   "to": 6,
+   "type": "check",
+   "data": {
+    "title": "AB WANN ZAHLST DU?",
+    "items": [
+     {
+      "label": "Ab Januar",
+      "ok": false,
+      "at": 6,
+      "sub": "Brief kam erst im Dezember"
+     },
+     {
+      "label": "Ab 1. März",
+      "ok": true,
+      "at": 6,
+      "sub": "3. Monat nach Eingang"
+     }
+    ]
+   }
+  },
+  {
+   "from": 7,
+   "to": 7,
+   "type": "reveal",
+   "data": {
+    "old": "+150 €",
+    "value": "−60 €",
+    "sub": "weniger – jeden Monat",
+    "hitAt": 618,
+    "color": "#22c97a"
+   }
+  },
+  {
+   "from": 8,
+   "to": 8,
+   "type": "app",
+   "data": {
+    "footnote": true,
+    "tiles": [
+     [
+      "Kaltmiete bisher",
+      "600 €",
+      "#111827"
+     ],
+     [
+      "Verlangt",
+      "+150 €",
+      "#d93636"
+     ],
+     [
+      "Erlaubt (15 %)",
+      "+90 €",
+      "#139a5b"
+     ],
+     [
+      "Fällig ab",
+      "1. März",
+      "#111827"
+     ]
+    ],
+    "bigLabel": "Neue Miete höchstens",
+    "bigValue": "690 €",
+    "bigUnit": "kalt"
+   }
+  }
+ ],
+ "end": 27.251,
+ "footnote": "Beispiel: 600 € kalt, Stadt mit 15 % Kappungsgrenze, keine Erhöhung in den letzten 3 Jahren. Nie über die ortsübliche Vergleichsmiete (Mietspiegel); fällig ab dem 3. Monat nach Zugang (§§ 558, 558b BGB). Nicht bei Index-/Staffelmiete. Keine Rechtsberatung.",
+ "musicDelay": -27.4,
+ "sfx": [
+  {
+   "at": 618,
+   "src": "sfx/hit.mp3",
+   "volume": 0.7
+  },
+  {
+   "at": 0,
+   "src": "sfx/intro_boom.mp3",
+   "volume": 0.35
+  }
+ ]
+}
